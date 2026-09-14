@@ -1,0 +1,46 @@
+# ROUTING.md
+
+## How to find a skill
+1. Open `skills/`, read only the folder names.
+2. For each candidate, read the `SKILL.md` frontmatter.
+3. Pick the skill whose `description` is most relevant to the current
+   pipeline step (see `core/workflow.md`).
+4. If there are more than 10 skills — use `core/tools/find_skill.py`
+   (search by naming), do not read all bodies.
+
+## Default routing table (pipeline stage → skill)
+
+| Signal from the user or current stage           | Skill                  |
+|-------------------------------------------------|------------------------|
+| Raw feature idea/brief posted into chat         | `brief-collecting`    |
+| Brief exists, needs completeness check          | `brief-validating`    |
+| Brief validated, need to explore options        | `solutions-exploring` |
+| Solution chosen, need to build the prototype    | `prototype-building`  |
+| Prototype exists, check against brief           | `taskfit-checking`    |
+| Prototype exists, check against design system   | `ds-checking`         |
+| Prototype exists, check states / edge cases     | `states-checking`     |
+| Prototype exists, visually test in browser      | `visual-testing`      |
+| User asks "make it mobile" / "responsive"       | `responsive-adapting` |
+| Reviews done, promote candidates into DS        | `ds-extracting`       |
+| Everything green, prepare handoff.md            | `handoff-writing`     |
+| Handoff done, commit and push                   | `git-pushing`         |
+
+## Design system
+
+- The design system is not a pipeline stage but a *substrate*.
+- `prototype-building` READS `design-system/`.
+- `ds-checking` READS `design-system/` and REPORTS mismatches.
+- `ds-extracting` is the ONLY skill allowed to WRITE to `design-system/`.
+
+## If several skills match
+- Priority: specialized > general.
+- Two equally good — ask the user.
+
+## If no skill matches
+- Do not invent an answer.
+- Reply: "I do not have a skill for this task".
+- Record the request in `memory/error_log.md` as "missing skill".
+
+## If a skill returns an error
+- Re-read `SKILL.md`.
+- If the error repeats — record it in `memory/error_log.md` and stop.

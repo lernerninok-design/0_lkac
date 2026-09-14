@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "required": ["ts", "step", "status"],
+  "properties": {
+    "ts":     { "type": "string" },
+    "step":   { "type": "string" },
+    "skill":  { "type": "string" },
+    "action": { "type": "string" },
+    "status": { "enum": ["ok", "fail", "skipped"] },
+    "note":   { "type": "string" }
+  }
+}

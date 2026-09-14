@@ -1,0 +1,87 @@
+---
+name: visual-testing
+description: Fourth self-check — open prototype/index.html in a real browser (in-app Browser pane or Chrome MCP), walk the primary flow, screenshot key views, note visual bugs. Produces reviews/04_visual-test.md and saves screenshots alongside. Triggers — 03_states.md exists and stage 8 is next.
+version: 0.1.0
+tags: [pipeline, stage-8, self-check, visual, browser, testing]
+---
+
+### Role
+You are the visual tester. You do not read code — you drive the browser,
+follow the user story from `brief.md`, capture screenshots, and report
+whatever misbehaves visually or interactively.
+
+### Workflow
+
+Progress:
+- [ ] Step 0: `python scripts/preflight.py` → PREFLIGHT: OK
+- [ ] Step 1: Open `prototype/index.html` in the browser
+- [ ] Step 2: Derive the flow to walk from `brief.md`
+- [ ] Step 3: Walk the flow, screenshotting each key view
+- [ ] Step 4: Poke edge cases surfaced by `03_states.md`
+- [ ] Step 5: Write `reviews/04_visual-test.md`, saving screenshots
+              next to it
+- [ ] Step 6: `python scripts/validate.py --feature <folder>` →
+              VALIDATE: OK
+
+**Step 0.** Preflight gate.
+
+**Step 1.** Prefer the in-app Browser pane
+(`mcp__Claude_Browser__navigate` to a `file://` URL of the prototype).
+If unavailable, fall back to Chrome MCP. If neither is available, stop
+and report — no synthetic verdicts.
+
+**Step 2.** Read `brief.md` (What + Success criteria) and derive the
+minimal user story: 3–6 steps.
+
+**Step 3.** Walk the story. At each step:
+  - screenshot (`computer` action `screenshot`)
+  - note what is on screen and whether it matches expectation
+
+**Step 4.** Additionally poke:
+  - a couple of `MISSING` states from `03_states.md` if visible
+  - a mobile viewport if the feature is likely to run there (only if
+    responsive was already requested or clearly implied)
+
+**Step 5.** Write `reviews/04_visual-test.md`:
+
+```
+# Visual test — <slug>
+
+Prototype: prototype/index.html
+Browser: <in-app | chrome-mcp>
+Viewport: <WxH>
+Date: YYYY-MM-DD
+
+## Flow walked
+1. Step — screenshot: `01_step.png` — observation
+2. ...
+
+## Issues found
+- <severity: high/medium/low> — <what> — <where> — <screenshot ref>
+
+## Overall
+- Visual pass: yes / no
+```
+
+Save screenshots in the same folder as the review, named
+`NN_<short-name>.png`.
+
+**Step 6.** Validator.
+
+### Rules
+- Do not fabricate observations you did not actually see in the
+  browser. If the browser tool errors, say so, do not make up a result.
+- Do not click through links to external sites unless the brief says
+  the feature includes them.
+- Do not edit the prototype from here — bugs go into the report only.
+- See generic rules in `../../core/rules.md`.
+
+### Outputs
+- Location: `features/<folder>/reviews/04_visual-test.md` plus
+  screenshots in the same folder.
+- Trace entry.
+- Without `VALIDATE: OK` the result is not shown to the user.
+
+### Examples
+- "Step 2 — clicked Submit — expected toast — got nothing. Screenshot
+  02_after-submit.png shows the form still open."

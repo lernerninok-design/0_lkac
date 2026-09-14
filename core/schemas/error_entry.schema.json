@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "required": ["date", "skill", "error"],
+  "properties": {
+    "date":   { "type": "string" },
+    "skill":  { "type": "string" },
+    "step":   { "type": "string" },
+    "error":  { "type": "string" },
+    "fix":    { "type": "string" },
+    "status": { "enum": ["open", "resolved"] }
+  }
+}

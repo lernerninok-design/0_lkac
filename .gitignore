@@ -1,0 +1,21 @@
+# secrets
+config/
+!config/README.md
+
+# rag index (rebuildable)
+.rag/
+!.rag/README.md
+
+# traces
+memory/trace.log
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/

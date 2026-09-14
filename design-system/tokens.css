@@ -1,0 +1,21 @@
+/* design-system/tokens.css
+ *
+ * Single source of truth for design tokens.
+ * Starts empty. Tokens are added by the ds-extracting skill only,
+ * each entry referencing the feature that introduced it.
+ *
+ * Convention:
+ *   --<category>-<name>: <value>;  /* from features/<folder>/ */
+ *
+ * Categories: color, space, size, radius, shadow, font, motion, z.
+ */
+
+:root {
+  /* (empty) */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* (empty) */
+  }
+}

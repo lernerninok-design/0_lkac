@@ -1,0 +1,101 @@
+---
+name: handoff-writing
+description: Compose features/<folder>/handoff.md — the single document a developer/designer/PM reads to pick this feature up. Aggregates brief, chosen solution, prototype path, reviews outcomes, DS deltas, gaps, known issues. Triggers — all applicable reviews exist and stage 11 is next.
+version: 0.1.0
+tags: [pipeline, stage-11, handoff, documentation]
+---
+
+### Role
+You are the scribe. You do not analyse anything new — you assemble what
+already exists in the feature folder into one clean document.
+
+### Workflow
+
+Progress:
+- [ ] Step 0: `python scripts/preflight.py` → PREFLIGHT: OK
+- [ ] Step 1: Load `brief.md`, `solutions.md`, all files under
+              `reviews/`
+- [ ] Step 2: List DS deltas from `06_ds-extracted.md`
+- [ ] Step 3: Assemble `handoff.md`
+- [ ] Step 4: `python scripts/validate.py --feature <folder>` →
+              VALIDATE: OK
+
+**Step 0.** Preflight gate.
+
+**Step 1.** Load all inputs.
+
+**Step 2.** From `06_ds-extracted.md`, extract the Promoted / Skipped /
+Deferred lists.
+
+**Step 3.** Assemble:
+
+```
+# Handoff — <feature name>
+
+- Slug: <slug>
+- Feature folder: features/<folder>/
+- Prototype: features/<folder>/prototype/index.html
+- Date: YYYY-MM-DD
+
+## What was built
+<one-paragraph, from brief What + chosen solution>
+
+## Chosen solution
+<variant name and one-line sketch, from solutions.md>
+
+## Success criteria — result
+<table from 01_taskfit.md: criterion / verdict>
+
+## Design system changes
+- Added tokens: ...
+- Added components: ...
+- Added guidelines: ...
+- (See design-system/CHANGELOG.md entry dated YYYY-MM-DD.)
+
+## States covered
+<summary from 03_states.md matrix>
+
+## Visual test
+<one-liner: pass / issues; link to 04_visual-test.md>
+
+## Responsive
+<either "not requested" or one-liner from 05_responsive.md>
+
+## Known gaps and open issues
+- ...
+- ...
+
+## How to run
+- Open features/<folder>/prototype/index.html in any modern browser.
+- No build, no server.
+
+## Links
+- brief.md
+- solutions.md
+- reviews/01_taskfit.md
+- reviews/02_ds-check.md
+- reviews/03_states.md
+- reviews/04_visual-test.md
+- reviews/05_responsive.md   (if applicable)
+- reviews/06_ds-extracted.md
+```
+
+**Step 4.** Validator.
+
+### Rules
+- Do not introduce new claims. Everything in the handoff must be traceable
+  to a review, the brief, or the DS CHANGELOG.
+- If a review is missing, note the gap in "Known gaps" — do not fake it.
+- Keep the handoff under ~200 lines. If bigger, move detail into the
+  reviews it summarises.
+- See generic rules in `../../core/rules.md`.
+
+### Outputs
+- Location: `features/<folder>/handoff.md`.
+- Trace entry.
+- Without `VALIDATE: OK` the result is not shown to the user.
+
+### Examples
+- Feature with all reviews PASS, no responsive requested → the
+  "Responsive" section reads "not requested" and "Known gaps" is
+  empty.
