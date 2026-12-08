@@ -1,7 +1,15 @@
-<!-- Auth field; Figma Label text field 2442:5556, text field 2442:9889.
-     States: visual default. First used: 2026-12-08_welcome-ds-rebuild. -->
-<style>
-  .ds-auth-field__label { display:block; font-size:var(--font-size-14); line-height:21px; margin-bottom:2px; }
-  .ds-auth-field__control { display:flex; align-items:center; width:344px; height:44px; padding:0 15px; border:1px solid var(--color-grey-100); border-radius:var(--radius-12); background:var(--auth-field-bg); color:var(--auth-placeholder); font-size:var(--font-size-14); }
-</style>
-<label class="ds-auth-field"><span class="ds-auth-field__label">Логин</span><span class="ds-auth-field__control">helloworld@mail.com</span></label>
+<!-- Auth field; Figma Label text field 2442:5556 / text field 2442:9889. Styles: auth.css. -->
+<label class="ds-auth-field" for="email">
+  <span class="ds-auth-field__label">Логин</span>
+  <input class="ds-auth-field__control" id="email" name="email" type="email" placeholder="test@example.com" autocomplete="username" required>
+</label>
+<!-- Password variant: wrap the input and visibility button in .ds-auth-field__password. -->
+
+<!-- Error variant from Figma text field / state=error (2442:9889). -->
+<label class="ds-auth-field" for="email-error-example">
+  <span class="ds-auth-field__label">Логин</span>
+  <input class="ds-auth-field__control" id="email-error-example" type="text" aria-invalid="true" aria-describedby="email-error-message">
+  <span class="ds-auth-field__error" id="email-error-message"><img src="../assets/field-error-info.svg" width="16" height="16" alt=""><span class="ds-auth-field__error-text">Неверный логин.</span></span>
+</label>
+
+<!-- Filled state: place the clear button inside .ds-auth-field__input or .ds-auth-field__password. Toggle hidden as the value changes. -->
