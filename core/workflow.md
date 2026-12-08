@@ -1,8 +1,9 @@
 # WORKFLOW.md
 
 The pipeline that turns a raw feature brief into a working single-file HTML
-prototype and a local feature commit, with push after approval. Each stage is delegated to a matching skill in
-`skills/`. Do not skip stages. Do not merge stages.
+prototype saved in the local project folder, with publication through the
+GitHub plugin after approval. Each stage is delegated to a matching skill
+in `skills/`. Do not skip stages. Do not merge stages.
 
 ## Step 0. Initialization (once per session)
 1. Read `AGENTS.md`.
@@ -11,10 +12,10 @@ prototype and a local feature commit, with push after approval. Each stage is de
 
 ## Step 1. Feature start
 - User sends a raw brief into the chat.
-- Check that the working tree has no unrelated changes. Start from the
-  latest local `main`; create a unique `feature/YYYY-MM-DD_<slug>` branch
-  before writing any feature files. Do not write a hypothesis on `main`.
-- Create the feature folder: `features/experiments/YYYY-MM-DD_<slug>/` on that branch.
+- Identify the accepted prototype and keep unrelated local edits out of
+  this feature. Record a unique `feature/YYYY-MM-DD_<slug>` name for later
+  publication. Do not change GitHub `main` or require a local branch.
+- Create the local feature folder: `features/experiments/YYYY-MM-DD_<slug>/`.
   - `<slug>` = short kebab-case name derived from the brief; confirm with
     the user if ambiguous.
 - Route to skill: **`brief-collecting`**.
@@ -42,8 +43,8 @@ prototype and a local feature commit, with push after approval. Each stage is de
 - Load current state of `design-system/` (tokens.css, components/).
 - Assemble a single self-contained `index.html`: HTML + inline CSS +
   inline JS in one file. No external assets unless the user allows.
-- Save the complete candidate to `features/main/index.html` on this
-  branch and its tested snapshot to `features/experiments/<folder>/prototype/index.html`.
+- Save the complete candidate to local `features/main/index.html` and
+  its tested snapshot to `features/experiments/<folder>/prototype/index.html`.
   These two files must contain the same tested candidate at handoff.
 
 ## Step 5. Task-fit self-check
@@ -105,20 +106,22 @@ prototype and a local feature commit, with push after approval. Each stage is de
   the branch name, and what will enter `main` if approved.
 - Output: `features/experiments/<folder>/handoff.md`.
 
-## Step 12. Commit and push
+## Step 12. Publish to GitHub
 - Route to skill: **`git-pushing`**.
-- Confirm the feature branch was created at Step 1 and the candidate
-  `features/main/index.html` matches the tested dated snapshot.
-- Commit only this feature's dated folder, its candidate product prototype
-  and any approved DS updates on the feature branch; never commit the
-  hypothesis on `main`.
-- Show the diff and commit locally. Request explicit confirmation before
-  pushing to `origin` and opening a PR into `main`.
-- Never merge or delete the branch automatically. After the user approves
-  a PR merge, `main` becomes the new accepted version; future branches
-  start from that updated base. Preserve rejected branches as history;
+- Confirm the local candidate matches the tested dated snapshot and the
+  feature branch name was recorded. Show a diff against the intended GitHub
+  base, limited to the feature folder, candidate prototype, approved DS
+  updates, and related approved trace or error entries.
+- With explicit approval, use the GitHub plugin to create or update only
+  the feature branch and commit the selected files directly there. A local
+  Git commit is not required. Ask for explicit approval before opening a PR
+  into `main`. Never commit a hypothesis directly to GitHub `main`.
+- Never merge or delete the branch automatically. After a user-approved PR
+  merge, `main` becomes the accepted baseline. Preserve rejected branches;
   ensure GitHub's automatic branch deletion is disabled before merging.
-- Output: local commit; after push approval, branch and PR URL.
+- Output before approval: saved local files and a diff summary. After
+  publication: verified GitHub branch and commit link, plus a PR URL if
+  the user approved opening a PR.
 
 ## Gates
 - Each skill has its own `scripts/preflight.py` (opening gate) and

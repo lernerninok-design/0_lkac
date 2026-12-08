@@ -35,12 +35,13 @@ Communication style:
   single runnable, accepted prototype. It appears after the first approved
   feature is merged; never put an empty placeholder HTML there.
 - **Feature history:** `features/experiments/YYYY-MM-DD_<slug>/` keeps
-  briefs, reviews and prototype snapshots. Hypotheses start on their own
-  Git branches; rejected ones never enter `main`.
-- **Every feature, including the first, is a hypothesis:** start on a
-  separate `feature/YYYY-MM-DD_<slug>` branch from `main` before writing
-  its brief. Propose an integrated `features/main/index.html` on that
-  branch. Only a user-approved PR merge changes the accepted version.
+  briefs, reviews and prototype snapshots. Each published hypothesis has
+  its own GitHub branch; rejected ones never enter `main`.
+- **Every feature, including the first, is a hypothesis:** name a separate
+  `feature/YYYY-MM-DD_<slug>` branch before drafting the brief. Save the work
+  in the local project folder and propose an integrated
+  `features/main/index.html`. Only a user-approved PR merge changes the
+  accepted version on GitHub.
 
 ## 3. Feature anatomy
 
@@ -67,7 +68,7 @@ The full step-by-step algorithm is in `core/workflow.md`. Short form:
 9. Responsive (opt.)   → `responsive-adapting`
 10. DS extraction       → `ds-extracting`
 11. Handoff            → `handoff-writing`
-12. Commit and push    → `git-pushing`
+12. Publish to GitHub  → `git-pushing`
 
 (Step 9 fires only on explicit user request.)
 
@@ -105,22 +106,30 @@ Project facts and accumulated rules live in `knowledge/` and
 ## 9. Results (Features)
 Feature-specific artifacts go to `features/experiments/YYYY-MM-DD_<slug>/`.
 One hypothesis — one folder. The integrated candidate goes to
-`features/main/index.html` on that hypothesis's branch. Do not use `output/`.
+the local `features/main/index.html`; it goes on the hypothesis's GitHub
+branch if published. Do not use `output/`.
 
 ## 10. Version control
-- Single git repo: `test_mvp/`.
-- Remote: `https://github.com/ninagara4-gif/test_mvp.git`.
-- `main` holds only accepted product changes; never develop a feature
-  directly on it. Branch from the latest local `main` before Step 1.
+- Use the user-confirmed GitHub repository. Check the destination against
+  `git remote get-url origin` without changing it. The GitHub plugin needs
+  the repository and branch selected explicitly.
+- Save working files directly in the local project folder. Do not require
+  a local branch, staging, or a local Git commit to save, validate, or publish
+  the work. Use read-only Git commands when helpful.
+- GitHub `main` holds only accepted product changes. Base the candidate on
+  the accepted version; publish only to a separate feature branch.
 - Each hypothesis has a unique branch `feature/YYYY-MM-DD_<slug>` and a
   matching folder under `features/experiments/`. Keep commits and branches after
   review, including rejected hypotheses; never force-push or reuse a name.
 - The branch's `features/main/index.html` is a proposed integrated
   product state. `features/experiments/<folder>/prototype/index.html`
   preserves its tested snapshot. The initial feature creates both files.
-- Commit locally first; push to GitHub and open a PR into `main` only with
-  explicit user confirmation. Never auto-merge. Only the user's explicit
-  approval permits merging the PR. Do not delete historical branches.
+- Show the selected file changes before publication. Only with explicit
+  user approval, use the GitHub plugin to commit the selected files directly
+  to the feature branch. Open a PR into `main` only with explicit approval.
+  Do not fall back to local Git writes by default. Never auto-merge. Only
+  the user's explicit approval permits merging the PR. Do not delete
+  historical branches.
   Ensure GitHub's automatic deletion of merged branches is disabled.
 - Git commits record iterations. Annotated `vX.Y.Z` tags may mark accepted
   versions on `main` after approval; do not move or reuse a published tag.
