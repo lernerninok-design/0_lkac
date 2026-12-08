@@ -9,7 +9,8 @@ Product-wide design system. Shared by every feature.
                        named `<component>.html`; shared auth control styles
                        live in `components/auth.css`.
 - `assets/logo.svg` — university logo used by the auth screen.
-- `stylebook.html`  — local browser catalog of tokens and auth components.
+- `components.json` — machine-readable index of component sources, Figma nodes,
+                      states and token references. It contains no duplicate CSS.
 - `guidelines.md`   — visual and interaction principles the DS enforces.
 - `CHANGELOG.md`    — record of every addition/change, referencing the
                        feature it came from.
@@ -20,6 +21,8 @@ Product-wide design system. Shared by every feature.
 - Only the `ds-extracting` skill writes here. Other skills read.
 - Every entry in `CHANGELOG.md` must reference the feature folder where
   the token/component was born.
+- Component descriptions and states are indexed in `components.json`;
+  production markup and styles remain in `components/` and `tokens.css`.
 - Prototypes reference the DS by relative path from their `index.html`:
   `<link rel="stylesheet" href="../../../design-system/tokens.css">`.
 - If a prototype needs to inline the DS (for a truly self-contained
