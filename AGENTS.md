@@ -27,6 +27,8 @@ Communication style:
   prototype; `features/experiments/` holds dated hypothesis folders.
 - **One design system, product-wide.** Lives in `design-system/` at the
   repo root and grows organically as features add new components/tokens.
+  Use `design-system/components.json` to locate component states and source
+  files; copy the actual markup and CSS from `components/` and `tokens.css`.
 - **Features consume the design system.** A prototype must first look for
   a needed token/component in `design-system/`; only when nothing fits does
   it introduce a new one, and that new one is then proposed for extraction
