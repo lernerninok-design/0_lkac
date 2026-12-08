@@ -3,6 +3,7 @@
  * Auth-specific colors: features/main/references/welcome.png, 1440 × 750.
  */
 @font-face { font-family: Montserrat; src: url("font/Montserrat-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: Montserrat; src: url("font/Montserrat-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
 @font-face { font-family: Montserrat; src: url("font/Montserrat-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
 
 :root {
@@ -12,7 +13,9 @@
   --color-white: #fff; /* Figma grey/white; value from reference (export missing) */
 
   --space-4: 4px;
+  --space-8: 8px;
   --space-16: 16px;
+  --space-24: 24px;
   --space-40: 40px;
   --radius-12: 12px;
   --radius-16: 16px;
@@ -23,6 +26,7 @@
   --font-size-14: 14px;
   --font-size-20: 20px;
   --font-weight-regular: 400;
+  --font-weight-medium: 500;
   --font-weight-semibold: 600;
 
   /* Page-specific values retained for exact visual fidelity. */
@@ -35,4 +39,7 @@
   --auth-check-border: #e0e7f1;
   --auth-consent: #8997ad;
   --auth-footer: #d6e2f0;
+  --color-error-border: #ef4444; /* Figma colors/border/error */
+  --color-error-text: #ef4444; /* Figma colors/text/error */
+  --color-error-bg: #fdecec; /* Figma colors/background/error */
 }
