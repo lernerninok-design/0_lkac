@@ -43,7 +43,7 @@ Variant B — центрированная карточка с геометри�
 ## How to run
 - From the repository root: `python3 -m http.server 8000`.
 - Open `http://localhost:8000/features/main/index.html`.
-- Browse components at `http://localhost:8000/design-system/stylebook.html`.
+- Agent component index: `design-system/components.json`.
 - Dated prototype is byte-identical to the integrated candidate.
 
 ## Links
@@ -58,3 +58,6 @@ Variant B — центрированная карточка с геометри�
 - Без согласия чекбокс красный, дополнительного текста под ним нет. После выбора согласия предупреждение исчезает.
 - Серверная проверка пароля отсутствует: заполненный пароль с правильным тестовым логином даёт демонстрационное «Неверный пароль.».
 - Прототип и каталог проверены в браузере через HTTP; HTML-копии совпадают, валидатор и синтаксическая проверка JavaScript прошли.
+
+## Текущая структура дизайн-системы
+- Визуальный каталог удалён после приёмки прототипа. Для агента: `design-system/components.json`; исходники: `design-system/components/` и `design-system/tokens.css`. Упоминания каталога выше описывают историческую проверку.
