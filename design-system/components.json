@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Index for agents. Component markup and CSS remain the source of truth.",
+  "tokens": "tokens.css",
+  "components": [
+    {
+      "id": "auth-field",
+      "name": "Поле ввода",
+      "figma": {
+        "componentSet": "2442:9889",
+        "default": "2442:10946",
+        "error": "87602:4230"
+      },
+      "markup": "components/auth-field.html",
+      "styles": "components/auth.css",
+      "assets": ["assets/field-error-info.svg"],
+      "states": {
+        "default": "Нейтральный фон и контур; ввод и фокус сохраняют этот вид.",
+        "value": "Заполненное поле показывает кнопку очистки; пароль также показывает переключатель видимости.",
+        "error": "Тот же фон, красный контур и хелпер с иконкой под полем."
+      },
+      "selectors": [".ds-auth-field", ".ds-auth-field__control", ".ds-auth-field__input", ".ds-auth-field__password", ".ds-auth-field__clear", ".ds-auth-field__error"],
+      "tokenRefs": ["--auth-field-bg", "--color-grey-100", "--color-error-border", "--color-error-text", "--radius-12"]
+    },
+    {
+      "id": "auth-checkbox",
+      "name": "Согласие с условиями",
+      "figma": {"checkbox": "2394:1797", "text": "2394:2354"},
+      "markup": "components/auth-checkbox.html",
+      "styles": "components/auth.css",
+      "states": {
+        "default": "Нейтральный контур без отметки.",
+        "checked": "Акцентная заливка и белая отметка.",
+        "error": "Красный контур при попытке отправки без согласия; дополнительного текста нет."
+      },
+      "selectors": [".ds-auth-checkbox", ".ds-auth-checkbox__box", ".ds-auth-checkbox__text"],
+      "tokenRefs": ["--auth-check-border", "--color-accent-500", "--color-error-border"]
+    },
+    {
+      "id": "auth-button",
+      "name": "Основная кнопка входа",
+      "figma": {"component": "2399:7355"},
+      "markup": "components/auth-button.html",
+      "styles": "components/auth.css",
+      "states": {
+        "default": "Акцентная кнопка.",
+        "hover": "Лёгкое затемнение.",
+        "active": "Дополнительное затемнение."
+      },
+      "selectors": [".ds-auth-button"],
+      "tokenRefs": ["--color-accent-500", "--color-white", "--radius-12"]
+    },
+    {
+      "id": "auth-link",
+      "name": "Не помню пароль",
+      "figma": {"component": "2428:2299"},
+      "markup": "components/auth-link.html",
+      "styles": "components/auth.css",
+      "states": {
+        "default": "Montserrat Medium, вторичный цвет.",
+        "hover": "Подчёркивание."
+      },
+      "selectors": [".ds-auth-link"],
+      "tokenRefs": ["--auth-muted", "--font-weight-medium"]
+    }
+  ]
+}
