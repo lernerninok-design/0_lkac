@@ -1,0 +1,35 @@
+/* Auth controls; source for the portable prototype's inlined component styles. */
+.ds-auth-field { display: block; }
+.ds-auth-field__label { display: block; font-size: var(--font-size-14); line-height: 21px; margin-bottom: 2px; }
+.ds-auth-field__control { display: block; width: 344px; height: 44px; padding: 0 15px; border: 1px solid var(--color-grey-100); border-radius: var(--radius-12); background: var(--auth-field-bg); color: var(--auth-text); font: inherit; font-size: var(--font-size-14); outline: none; }
+.ds-auth-field__control::placeholder { color: var(--auth-placeholder); opacity: 1; }
+.ds-auth-field__control:focus-visible { border-color: var(--color-grey-100); box-shadow: none; }
+.ds-auth-field__input, .ds-auth-field__password { position: relative; width: 344px; }
+.ds-auth-field__input .ds-auth-field__control { padding-right: 48px; }
+.ds-auth-field__password .ds-auth-field__control { padding-right: 80px; }
+.ds-auth-field__eye { position: absolute; top: 6px; right: 8px; width: 32px; height: 32px; display: grid; place-items: center; padding: 0; border: 0; background: transparent; color: var(--auth-eye); cursor: pointer; }
+.ds-auth-field__eye svg { width: 18px; height: 18px; }
+.ds-auth-field__clear { position: absolute; top: 6px; right: 8px; width: 32px; height: 32px; display: grid; place-items: center; padding: 0; border: 0; background: transparent; color: var(--auth-eye); cursor: pointer; }
+.ds-auth-field__clear svg { width: 16px; height: 16px; }
+.ds-auth-field__clear[hidden] { display: none; }
+.ds-auth-field__password .ds-auth-field__clear { right: 40px; }
+.ds-auth-field__clear:focus-visible, .ds-auth-field__eye:focus-visible, .ds-auth-link:focus-visible, .ds-auth-button:focus-visible, .ds-auth-checkbox__box:focus-visible { outline: 2px solid var(--color-brand-700); outline-offset: 2px; }
+.ds-auth-link { display: inline-block; padding: 0; border: 0; background: transparent; color: var(--auth-muted); font: inherit; font-size: var(--font-size-12); font-weight: var(--font-weight-medium); line-height: 16px; cursor: pointer; text-align: left; }
+.ds-auth-link:hover { text-decoration: underline; }
+.ds-auth-checkbox { display: flex; align-items: flex-start; gap: 9px; cursor: pointer; }
+.ds-auth-checkbox__box { appearance: none; display: block; width: 20px; height: 20px; flex: 0 0 20px; margin: 0; border: 1px solid var(--auth-check-border); border-radius: 6px; background: #fff; cursor: pointer; }
+.ds-auth-checkbox__box:checked { background: var(--color-accent-500); border-color: var(--color-accent-500); }
+.ds-auth-checkbox__box:checked::after { content: ''; display: block; width: 5px; height: 9px; margin: 2px 0 0 6px; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.ds-auth-checkbox__text { color: var(--auth-consent); font-size: var(--font-size-10); line-height: 13px; }
+.ds-auth-button { display: flex; align-items: center; justify-content: center; width: 344px; height: 44px; padding: 0; border: 0; border-radius: var(--radius-12); background: var(--color-accent-500); color: var(--color-white); font: inherit; font-size: var(--font-size-14); font-weight: var(--font-weight-semibold); cursor: pointer; }
+.ds-auth-button:hover { filter: brightness(.96); }
+.ds-auth-button:active { filter: brightness(.9); }
+
+/* Figma text field / state=error; semantic error tokens from the DS export. */
+.ds-auth-field__control[aria-invalid="true"] { border-color: var(--color-error-border); background: var(--auth-field-bg); }
+.ds-auth-field__control[aria-invalid="true"]:focus-visible { border-color: var(--color-error-border); box-shadow: none; }
+.ds-auth-field__error { display: flex; align-items: center; gap: 4px; min-height: 19px; margin: 4px 0 0; color: var(--color-error-text); font-size: var(--font-size-14); line-height: 19px; }
+.ds-auth-field__error[hidden] { display: none; }
+.ds-auth-field__error svg, .ds-auth-field__error img { display: block; width: 16px; height: 16px; flex: 0 0 16px; }
+.ds-auth-checkbox__box[aria-invalid="true"] { border-color: var(--color-error-border); background: var(--color-error-bg); }
+
