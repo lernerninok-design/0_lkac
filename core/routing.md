@@ -12,6 +12,7 @@
 
 | Signal from the user or current stage           | Skill                  |
 |-------------------------------------------------|------------------------|
+| Finished page screenshot/mockup or corrections to it | `reference-page-building` |
 | Raw feature idea/brief posted into chat         | `brief-collecting`    |
 | Brief exists, needs completeness check          | `brief-validating`    |
 | Brief validated, need to explore options        | `solutions-exploring` |
@@ -30,7 +31,10 @@
 - The design system is not a pipeline stage but a *substrate*.
 - `prototype-building` READS `design-system/`.
 - `ds-checking` READS `design-system/` and REPORTS mismatches.
-- `ds-extracting` is the ONLY skill allowed to WRITE to `design-system/`.
+- `ds-extracting` writes to `design-system/` in the generic route.
+- `reference-page-building` may synchronize Figma-verified tokens,
+  components and states there in its specialized route, with an index and
+  changelog entry. Figma is the authority; the local DS is a code cache.
 
 ## If several skills match
 - Priority: specialized > general.

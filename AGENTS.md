@@ -25,14 +25,14 @@ Communication style:
 
 - **One product, many features.** `features/main/` holds the integrated
   prototype; `features/experiments/` holds dated hypothesis folders.
-- **One design system, product-wide.** Lives in `design-system/` at the
-  repo root and grows organically as features add new components/tokens.
-  Use `design-system/components.json` to locate component states and source
-  files; copy the actual markup and CSS from `components/` and `tokens.css`.
-- **Features consume the design system.** A prototype must first look for
-  a needed token/component in `design-system/`; only when nothing fits does
-  it introduce a new one, and that new one is then proposed for extraction
-  into the design system (see `ds-extracting` skill).
+- **One design system, product-wide.** Figma is the design source of truth.
+  `design-system/` is the local code cache: `components.json` indexes states
+  and Figma nodes; copy markup/CSS from `components/` and `tokens.css`.
+  Check the live Figma component before importing or changing a state.
+- **Features consume the design system.** Reuse an exact Figma match via the
+  local cache. If a component is missing, tell the user. For a missing state
+  of an existing component, notify the user, derive it from existing Figma
+  conventions, add it in Figma, then synchronize local code and JSON.
 - **Approved product:** `features/main/index.html` on `main` is the
   single runnable, accepted prototype. It appears after the first approved
   feature is merged; never put an empty placeholder HTML there.
@@ -44,6 +44,10 @@ Communication style:
   in the local project folder and propose an integrated
   `features/main/index.html`. Only a user-approved PR merge changes the
   accepted version on GitHub.
+- **One page task, one branch and folder.** Visual corrections, component
+  replacements and state changes for that page update the same files; they
+  never start a new task or branch. Patch affected regions rather than
+  rebuilding an approved page.
 
 ## 3. Feature anatomy
 
@@ -74,6 +78,10 @@ The full step-by-step algorithm is in `core/workflow.md`. Short form:
 
 (Step 9 fires only on explicit user request.)
 
+For a finished screenshot/mockup supplied as the page reference, use the
+specialized route `reference-page-building` in `core/workflow.md`. Its
+visual-only pass and user review precede Figma component integration.
+
 ## 5. Where my rules live (Core)
 Before any action, open `core/`:
 - `workflow.md` — the pipeline above, step by step.
@@ -94,9 +102,9 @@ Order of reading:
 
 ## 7. What I know (Knowledge)
 Project facts and accumulated rules live in `knowledge/` and
-`skills/<skill>/knowledge/`. The design system itself lives in
-`design-system/` and is read/updated via the `ds-checking` and
-`ds-extracting` skills, not by direct edits from other skills.
+`skills/<skill>/knowledge/`. The design source lives in Figma. The local
+cache in `design-system/` is indexed by `components.json` and synchronized
+through `ds-extracting` or the authorized `reference-page-building` route.
 
 ## 8. Where I failed (Memory)
 - First look for the fact in `knowledge/`.

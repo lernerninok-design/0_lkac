@@ -10,6 +10,27 @@ in `skills/`. Do not skip stages. Do not merge stages.
 2. Read `core/rules.md` and `core/guardrails.md`.
 3. Read `core/routing.md`.
 
+## Reference-page route (finished screenshot or mockup)
+- Route to `reference-page-building` and follow its checkpoints instead of
+  generic Steps 2–10 below. The supplied image fixes the visual solution:
+  record a brief and target viewport, then build a static, visual-only copy.
+- Compare in the browser over HTTP and share the candidate for unlimited user
+  corrections within the same dated folder, HTML file and publication branch.
+  A correction is an iteration of the same task, not a new hypothesis.
+- Inventory visible values/components. Verify each against the indexed local
+  design system and authoritative Figma nodes. Integrate confirmed components
+  incrementally, adding their needed interactions; synchronize local CSS,
+  markup and JSON. Report missing components; for a missing state of an
+  existing component, disclose the gap and derive it from Figma conventions,
+  then update Figma and local cache when access permits.
+- Compare with the reference again and share the updated HTTP link. After
+  user review run task-fit, DS, states and visual browser checks, then the
+  handoff and Step 12 publication gate. The specialized skill owns its visual
+  and integrated review artifacts; no fabricated solution variants or early
+  interaction stage. Keep candidate and dated snapshot identical.
+- The user's approvals for visual direction and final integration are review
+  gates, not permission to publish. Publication follows Step 12.
+
 ## Step 1. Feature start
 - User sends a raw brief into the chat.
 - Identify the accepted prototype and keep unrelated local edits out of
@@ -93,7 +114,8 @@ in `skills/`. Do not skip stages. Do not merge stages.
 - Route to skill: **`ds-extracting`**.
 - Take the "candidates for extraction" list from Step 6 (and any refined
   through 7–9).
-- Ask the user which candidates to promote into `design-system/`.
+- Verify candidates against Figma first. Report an absent component; ask the
+  user which verified or explicitly derived candidates to promote.
 - For each approved candidate: move/copy into `design-system/` and update
   `design-system/CHANGELOG.md` with an entry referencing the feature.
 - Output: DS diffs, updated CHANGELOG, reviews/06_ds-extracted.md.

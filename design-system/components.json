@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
-  "purpose": "Index for agents. Component markup and CSS remain the source of truth.",
+  "purpose": "Index for agents. Figma is the design source of truth; component markup, CSS and tokens are a verified local code cache.",
+  "figmaFile": "https://www.figma.com/design/dVKm2v7y5mG1urRCfkYXf4/",
   "tokens": "tokens.css",
   "components": [
     {

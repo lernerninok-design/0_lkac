@@ -1,6 +1,6 @@
 ---
 name: ds-extracting
-description: Only skill allowed to write to design-system/. Takes the "NEW candidate" list from 02_ds-check.md (refined through 03/04/05 as needed), asks the user which to promote, and moves approved tokens/components into design-system/, updating CHANGELOG.md and (if needed) guidelines.md. Produces reviews/06_ds-extracted.md. Triggers — reviews 02–04 (and 05 if applicable) are done and stage 10 is next.
+description: Generic-route skill for approved candidates in design-system/. Takes the "NEW candidate" list from 02_ds-check.md (refined through 03/04/05 as needed), asks the user which to promote, and moves approved tokens/components into design-system/, updating CHANGELOG.md and (if needed) guidelines.md. Produces reviews/06_ds-extracted.md. Triggers — reviews 02–04 (and 05 if applicable) are done and stage 10 is next.
 version: 0.1.0
 tags: [pipeline, stage-10, design-system, extraction]
 ---
@@ -38,6 +38,10 @@ Progress:
 prototype.
 
 **Step 2.** Deduplicate and group.
+
+Before promotion, verify each candidate against Figma. Report wholly absent
+components to the user; a missing state of an existing component may be
+derived from existing Figma conventions and synchronized in both places.
 
 **Step 3.** Show the user a numbered list and ask, per item: promote,
 skip, or defer to a later feature. Present in one round (≤10 items;
@@ -93,8 +97,11 @@ Date: YYYY-MM-DD
 **Step 8.** Validator.
 
 ### Rules
-- Only this skill writes to `design-system/`. Enforced by convention.
+- This skill writes to `design-system/` in the generic route. The
+  `reference-page-building` route also synchronizes Figma-verified sources.
 - Do not promote anything the user did not approve. Ambiguous → ask.
+- Figma is authoritative. A local candidate alone is not evidence that the
+  component or token belongs to the design system.
 - Do not remove or rename existing DS entries here. That is a separate
   DS-refactor task, not part of a feature pipeline.
 - Every write to `design-system/` must be reflected in `CHANGELOG.md`.

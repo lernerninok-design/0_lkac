@@ -1,6 +1,6 @@
 ---
 name: prototype-building
-description: Build a single-file, self-contained HTML prototype for the chosen solution. Uses tokens/components from design-system/ when they exist; introduces new ones locally otherwise (flagged for later extraction by ds-checking/ds-extracting). Triggers — a chosen variant in solutions.md, a "let's build it", "prototype", "start coding" request, or the transition from stage 3 to stage 4.
+description: Build a single-file, self-contained HTML prototype for the chosen solution. Reuses Figma-verified tokens/components through design-system/ and flags missing coverage for review. Triggers — a chosen variant in solutions.md, a "let's build it", "prototype", "start coding" request, or the transition from stage 3 to stage 4.
 version: 0.1.0
 tags: [pipeline, stage-4, prototype, html]
 ---
@@ -23,10 +23,8 @@ Progress:
 - [ ] Step 4: Inline the DS tokens (copy `design-system/tokens.css` into
               a `<style>` block; add a header comment with the copy
               timestamp)
-- [ ] Step 5: Implement the chosen variant using existing DS wherever
-              possible; log every locally invented primitive as a
-              candidate for extraction (in an HTML comment `<!--
-              DS-CANDIDATE: … -->`)
+- [ ] Step 5: Implement with verified DS sources. Flag missing coverage
+              as `<!-- DS-CANDIDATE: … -->` without claiming Figma provenance.
 - [ ] Step 6: Wire minimal JS (no build step; vanilla JS or a single
               small library from a permitted CDN if the user approved
               it upstream)
@@ -40,8 +38,8 @@ Progress:
 
 **Step 2.** Read `design-system/tokens.css` and
 `design-system/components/`. Note which tokens/components exist. If DS
-is empty (early days) it is fine — everything you introduce will be a
-candidate.
+is empty, report the missing coverage rather than labeling invented values
+as verified design tokens.
 
 **Step 3.** If a current prototype exists on this branch, use it as the
 base and integrate the selected change. Otherwise draft the first HTML
@@ -57,7 +55,8 @@ the DS folder is not shipped with it.
 
 **Step 5.** Build the UI. For every visual/interactive primitive:
   - if it uses a DS token/component → good.
-  - if it introduces something new → wrap it in an HTML comment:
+  - if no verified component fits → report the gap and mark any local
+    provisional primitive in an HTML comment:
     `<!-- DS-CANDIDATE: <name> — <why it might be reusable> -->`
 
 **Step 6.** Wire minimal behavior. No framework, no build. Keep JS
@@ -71,12 +70,15 @@ candidate cannot preserve accepted flows, stop and surface the conflict.
 
 ### Rules
 - One file. HTML + inline CSS + inline JS. No separate assets on disk.
+- Figma is the design source of truth. Do not invent a DS component or token
+  as a substitute for a missing Figma source.
 - No external network requests at load time. If an external font/library
   is essential, ask the user first.
 - Every "DS-CANDIDATE" comment is data for the next stage — do not
   remove them.
 - Do not write to `design-system/`. That is the job of `ds-extracting`.
-- Prototype must open with `file://` — no server assumptions.
+- Open every prototype via a project-root HTTP server at
+  `http://localhost:<port>/<relative-path>.html`; do not use `file://`.
 - See generic rules in `../../core/rules.md`.
 
 ### Outputs

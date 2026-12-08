@@ -26,9 +26,9 @@ Progress:
 
 **Step 0.** Preflight gate.
 
-**Step 1.** Prefer the in-app Browser pane
-(`mcp__Claude_Browser__navigate` to a `file://` URL of the candidate).
-If unavailable, fall back to Chrome MCP. If neither is available, stop
+**Step 1.** Start a local HTTP server from the project root and open
+`http://localhost:<port>/features/main/index.html` in the in-app Browser
+pane. If unavailable, fall back to Chrome MCP. If neither is available, stop
 and report — no synthetic verdicts. Ensure the dated snapshot matches
 the candidate before testing; report a mismatch for correction.
 

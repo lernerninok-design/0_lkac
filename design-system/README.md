@@ -3,8 +3,8 @@
 Product-wide design system. Shared by every feature.
 
 ## Structure
-- `tokens.css`      — CSS custom properties: colors, spacing, typography,
-                       radii, shadows, motion. The single source of truth.
+- `tokens.css`      — locally cached Figma CSS custom properties: colors,
+                       spacing, typography, radii, shadows, motion.
 - `components/`     — reusable HTML+CSS snippets. One file per component,
                        named `<component>.html`; shared auth control styles
                        live in `components/auth.css`.
@@ -16,23 +16,26 @@ Product-wide design system. Shared by every feature.
                        feature it came from.
 
 ## Rules
-- The DS starts **empty** and grows organically. It is not designed up
-  front.
-- Only the `ds-extracting` skill writes here. Other skills read.
+- The linked Figma design-system file is the visual source of truth. The
+  local code and JSON are a synchronized cache for fast page assembly.
+- `ds-extracting` writes here in the generic route; the authorized
+  `reference-page-building` route may synchronize verified Figma components,
+  tokens and derived states here too.
+- If a component is absent in Figma, report the gap instead of inventing it.
+  If an existing component lacks a state, disclose the gap, derive it from
+  existing Figma patterns and synchronize both Figma and this cache.
 - Every entry in `CHANGELOG.md` must reference the feature folder where
   the token/component was born.
 - Component descriptions and states are indexed in `components.json`;
   production markup and styles remain in `components/` and `tokens.css`.
-- Prototypes reference the DS by relative path from their `index.html`:
-  `<link rel="stylesheet" href="../../../design-system/tokens.css">`.
-- If a prototype needs to inline the DS (for a truly self-contained
-  demo/share), the `prototype-building` skill copies the current tokens
-  into the file and records the copy timestamp in a comment.
+- Single-file prototypes inline the verified DS code and tokens, recording
+  their source and copy timestamp in a comment. The reusable cache stays here.
 
-## How to consume in a prototype (default pattern)
+## How to consume in a prototype (inline copy)
 ```html
-<link rel="stylesheet" href="../../../design-system/tokens.css">
 <style>
+  /* Copied from design-system/tokens.css at <ISO timestamp> */
+  :root { --color-brand: #...; }
   .btn { color: var(--color-fg); background: var(--color-brand); }
 </style>
 ```
