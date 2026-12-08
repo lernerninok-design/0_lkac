@@ -109,6 +109,16 @@ One hypothesis — one folder. The integrated candidate goes to
 the local `features/main/index.html`; it goes on the hypothesis's GitHub
 branch if published. Do not use `output/`.
 
+### Opening HTML prototypes
+- For every HTML page in this project, start a local HTTP server from the
+  project root (for example, `python3 -m http.server 8000`) and open the page
+  at `http://localhost:8000/<relative-path>.html` for browser inspection.
+  For the integrated prototype, use
+  `http://localhost:8000/features/main/index.html`.
+- Use the actual relative path and server port if they differ. Share the HTTP
+  link when providing a prototype link. Do not navigate to a `file://` URL;
+  this rule also applies during visual testing.
+
 ## 10. Version control
 - Use the user-confirmed GitHub repository. Check the destination against
   `git remote get-url origin` without changing it. The GitHub plugin needs
