@@ -6,8 +6,10 @@ Product-wide design system. Shared by every feature.
 - `tokens.css`      — CSS custom properties: colors, spacing, typography,
                        radii, shadows, motion. The single source of truth.
 - `components/`     — reusable HTML+CSS snippets. One file per component,
-                       named `<component>.html` with the markup and its
-                       scoped styles inline.
+                       named `<component>.html`; shared auth control styles
+                       live in `components/auth.css`.
+- `assets/logo.svg` — university logo used by the auth screen.
+- `stylebook.html`  — local browser catalog of tokens and auth components.
 - `guidelines.md`   — visual and interaction principles the DS enforces.
 - `CHANGELOG.md`    — record of every addition/change, referencing the
                        feature it came from.
