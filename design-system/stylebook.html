@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ЛК — каталог дизайн-системы</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="components/auth.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 48px max(24px, calc((100vw - 1120px)/2)); background: #f5f6f9; color: var(--auth-text); font-family: var(--font-family-base); }
+    h1 { margin: 0 0 8px; font-size: 32px; }
+    h2 { margin: 40px 0 16px; font-size: 20px; }
+    p { line-height: 1.5; }
+    a { color: var(--color-brand-700); }
+    .intro { color: var(--auth-muted); font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+    .tile, .preview { background: #fff; border-radius: var(--radius-16); padding: 24px; }
+    .swatch { height: 72px; margin-bottom: 12px; border: 1px solid #e5e9f0; border-radius: 8px; }
+    .tile small, .caption { display: block; margin-top: 6px; color: var(--auth-muted); font-size: 12px; }
+    .specimens { display: grid; grid-template-columns: repeat(auto-fit, minmax(370px, 1fr)); gap: 16px; }
+    .preview h3 { margin: 0 0 20px; font-size: 14px; }
+    .variant { margin: 0 0 24px; }
+    .variant:last-child { margin-bottom: 0; }
+    .variant h4 { margin: 0 0 8px; font-size: 12px; color: var(--auth-muted); font-weight: var(--font-weight-medium); }
+    .preview .ds-auth-field, .preview .ds-auth-checkbox, .preview .ds-auth-button { margin: 0 0 16px; }
+    .scale { display: flex; align-items: end; flex-wrap: wrap; gap: 24px; }
+    .scale-item { text-align: center; font-size: 12px; }
+    .scale-item::before { content: ''; display: block; width: var(--s); height: var(--s); margin: 0 auto 10px; background: var(--color-accent-500); border-radius: 3px; }
+    .radii { display: flex; gap: 24px; }
+    .radius-item { width: 90px; height: 75px; display: grid; place-items: center; background: var(--color-brand-700); color: #fff; font-size: 12px; }
+    .preview-logo { display: flex; align-items: center; height: 60px; }
+    .preview-logo img { display: block; width: 157px; height: 36px; }
+    code { color: var(--color-brand-700); }
+  </style>
+</head>
+<body>
+  <h1>ЛК · каталог компонентов</h1>
+  <p class="intro">Токены: <code>tokens.css</code> · исходники элементов: <code>components/</code> · логотип: <code>assets/logo.svg</code>. <a href="../features/main/index.html">Открыть экран входа</a>.</p>
+
+  <h2>Цвета экрана входа</h2>
+  <div class="grid">
+    <div class="tile"><div class="swatch" style="background:var(--color-brand-700)"></div>Фон / бренд<small>--color-brand-700 · #1C5FA6</small></div>
+    <div class="tile"><div class="swatch" style="background:var(--color-accent-500)"></div>Акцент<small>--color-accent-500 · #3B82F6</small></div>
+    <div class="tile"><div class="swatch" style="background:var(--color-white)"></div>Карточка<small>--color-white · #FFFFFF</small></div>
+    <div class="tile"><div class="swatch" style="background:var(--auth-text)"></div>Текст<small>--auth-text · #292C30</small></div>
+    <div class="tile"><div class="swatch" style="background:var(--color-grey-100)"></div>Контур поля<small>--color-grey-100 · #E5E9F0</small></div>
+    <div class="tile"><div class="swatch" style="background:var(--auth-field-bg)"></div>Поверхность поля<small>--auth-field-bg · #FCFCFC</small></div>
+    <div class="tile"><div class="swatch" style="background:var(--auth-placeholder)"></div>Подсказка<small>--auth-placeholder · #A5B0C2</small></div>
+    <div class="tile"><div class="swatch" style="background:var(--auth-muted)"></div>Вторичный текст<small>--auth-muted · #728198</small></div>
+    <div class="tile"><div class="swatch" style="background:var(--auth-check-border)"></div>Контур чекбокса<small>--auth-check-border · #E0E7F1</small></div>
+    <div class="tile"><div class="swatch" style="background:var(--auth-consent)"></div>Текст согласия<small>--auth-consent · #8997AD</small></div>
+    <div class="tile"><div class="swatch" style="background:var(--color-error-border)"></div>Ошибка<small>--color-error-border · #EF4444</small></div>
+  </div>
+
+  <h2>Интервалы и скругления</h2>
+  <div class="preview"><div class="scale"><div class="scale-item" style="--s:4px">4</div><div class="scale-item" style="--s:8px">8</div><div class="scale-item" style="--s:16px">16</div><div class="scale-item" style="--s:24px">24</div><div class="scale-item" style="--s:40px">40 px</div></div><p class="caption">spacing/4, 8, 16, 24, 40 · Figma export</p><div class="radii"><div class="radius-item" style="border-radius:12px">12 px</div><div class="radius-item" style="border-radius:16px">16 px</div></div><p class="caption">Радиусы полей и карточки</p></div>
+
+  <h2>Компоненты</h2>
+  <div class="specimens">
+    <div class="preview"><h3>Логотип · logo / type=text icon</h3><div class="preview-logo"><img src="assets/logo.svg" width="157" height="36" alt="Логотип университета"></div><span class="caption">SVG · 157 × 36</span></div>
+    <div class="preview"><h3>Поле ввода · text field</h3>
+      <div class="variant"><h4>Default</h4><label class="ds-auth-field" for="sample-email"><span class="ds-auth-field__label">Логин</span><input class="ds-auth-field__control" id="sample-email" type="email" placeholder="test@example.com"></label></div>
+      <div class="variant"><h4>Value</h4><label class="ds-auth-field" for="sample-filled"><span class="ds-auth-field__label">Логин</span></label><div class="ds-auth-field__input"><input class="ds-auth-field__control" id="sample-filled" type="email" value="test@example.com"><button class="ds-auth-field__clear" type="button" aria-label="Очистить логин" onclick="const input=document.getElementById('sample-filled');input.value='';this.hidden=true;input.focus()"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></div></div>
+      <div class="variant"><h4>Error</h4><label class="ds-auth-field" for="sample-error"><span class="ds-auth-field__label">Логин</span><input class="ds-auth-field__control" id="sample-error" type="text" value="wrong@example.com" aria-invalid="true" aria-describedby="sample-error-message"><span class="ds-auth-field__error" id="sample-error-message"><img src="assets/field-error-info.svg" width="16" height="16" alt=""><span class="ds-auth-field__error-text">Неверный логин.</span></span></label></div>
+      <span class="caption">Один компонент Figma: text field / default, value, error. У Error фон #FCFCFC и красный контур #EF4444.</span>
+    </div>
+    <div class="preview"><h3>Пароль · auth-field + visibility</h3><label class="ds-auth-field" for="sample-password"><span class="ds-auth-field__label">Пароль</span></label><div class="ds-auth-field__password"><input class="ds-auth-field__control" id="sample-password" type="password" value="sample-password"><button class="ds-auth-field__clear" type="button" aria-label="Очистить пароль" onclick="const input=document.getElementById('sample-password');input.value='';this.hidden=true;input.focus()"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><button class="ds-auth-field__eye" type="button" aria-label="Показать пароль" onclick="const input=document.getElementById('sample-password');input.type=input.type==='password'?'text':'password';this.setAttribute('aria-label',input.type==='password'?'Показать пароль':'Скрыть пароль')"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M1 10s3.2-7 9-7 9 7 9 7-3.2 7-9 7-9-7-9-7Z" stroke="currentColor"/><circle cx="10" cy="10" r="2.5" stroke="currentColor"/></svg></button></div></div>
+    <div class="preview"><h3>Ссылка и чекбокс</h3><button class="ds-auth-link" type="button">Не помню пароль</button><div style="height:20px"></div><label class="ds-auth-checkbox"><input class="ds-auth-checkbox__box" type="checkbox"><span class="ds-auth-checkbox__text">Я соглашаюсь с условиями Пользовательского соглашения<br>и Политикой обработки персональных данных</span></label></div>
+    <div class="preview"><h3>Чекбокс · ошибка согласия</h3><label class="ds-auth-checkbox"><input class="ds-auth-checkbox__box" type="checkbox" aria-invalid="true"><span class="ds-auth-checkbox__text">Я соглашаюсь с условиями Пользовательского соглашения<br>и Политикой обработки персональных данных</span></label></div>
+    <div class="preview"><h3>Основная кнопка · auth-button</h3><button class="ds-auth-button" type="button">Войти</button><span class="caption">344 × 44 · radius 12</span></div>
+  </div>
+</body>
+</html>
