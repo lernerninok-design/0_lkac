@@ -1,7 +1,16 @@
 # features/
 
+Two sibling folders:
+- `main/` — integrated runnable prototype. On Git branch `main` it
+  contains only approved changes; on an experiment branch it is a candidate.
+- `experiments/` — one dated folder per hypothesis, containing its brief,
+  prototype snapshot, reviews and handoff.
+
+`main/index.html` is created by the first experiment and reaches Git branch
+`main` only after approval and merge.
+
 One task — one folder. Folder name pattern:
-`YYYY-MM-DD_<feature-slug>/`.
+`experiments/YYYY-MM-DD_<feature-slug>/`.
 
 Inside each folder:
 - `brief.md`            — task, goal, audience, success criteria
@@ -17,8 +26,16 @@ Inside each folder:
   - `06_ds-extracted.md`
 - `handoff.md`          — what was built, gaps, known issues
 
-Nothing is written into a feature folder until the corresponding skill's
+Each stage writes its files, then completes only after its skill's
 `validate.py` returns `VALIDATE: OK`.
 
 The design system that features consume lives at repo root:
 `design-system/`. Only the `ds-extracting` skill writes there.
+
+Start `feature/YYYY-MM-DD_<feature-slug>` from Git branch `main` before
+creating the folder in `experiments/`. Build from the accepted product
+(if it exists), then keep the tested result both at `main/index.html`
+and as the dated prototype snapshot in `experiments/`.
+Use the PR diff to review the proposed change. Only approved merges update
+`main`. Git commits retain revisions; preserve feature branches even if a
+hypothesis is rejected. Never force-push or reuse published version tags.

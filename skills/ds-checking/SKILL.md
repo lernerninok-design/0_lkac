@@ -84,7 +84,7 @@ Date: YYYY-MM-DD
 - See generic rules in `../../core/rules.md`.
 
 ### Outputs
-- Location: `features/<folder>/reviews/02_ds-check.md`.
+- Location: `features/experiments/<folder>/reviews/02_ds-check.md`.
 - Trace entry.
 - Without `VALIDATE: OK` the result is not shown to the user.
 

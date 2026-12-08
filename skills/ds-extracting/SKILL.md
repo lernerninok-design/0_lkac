@@ -57,7 +57,7 @@ if more, chunk).
 
 ```
 ## YYYY-MM-DD — <short summary>
-- Source: features/<folder>/
+- Source: features/experiments/<folder>/
 - Added tokens: <list or —>
 - Added components: <list or —>
 - Added guidelines: <list or —>
@@ -101,8 +101,8 @@ Date: YYYY-MM-DD
 - See generic rules in `../../core/rules.md`.
 
 ### Outputs
-- Location: writes to `design-system/*` + `features/<folder>/reviews/
-  06_ds-extracted.md` + edits to `features/<folder>/prototype/
+- Location: writes to `design-system/*` + `features/experiments/<folder>/reviews/
+  06_ds-extracted.md` + edits to `features/experiments/<folder>/prototype/
   index.html`.
 - Trace entry.
 - Without `VALIDATE: OK` the result is not shown to the user.

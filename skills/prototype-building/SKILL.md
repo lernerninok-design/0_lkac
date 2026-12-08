@@ -6,10 +6,9 @@ tags: [pipeline, stage-4, prototype, html]
 ---
 
 ### Role
-You are the prototype builder. Your only artifact is
-`prototype/index.html` — one file, HTML + inline CSS + inline JS, no
-external assets unless the user allows it. It must render standalone by
-opening the file in a browser.
+You are the prototype builder. Produce one self-contained HTML candidate
+at `features/main/index.html` and keep its identical, dated snapshot
+at `prototype/index.html`. No external assets unless the user allows.
 
 ### Workflow
 
@@ -19,7 +18,8 @@ Progress:
               (chosen variant)
 - [ ] Step 2: Scan `design-system/` — list available tokens and
               components
-- [ ] Step 3: Draft the HTML skeleton
+- [ ] Step 3: Load `features/main/index.html` if present; integrate
+              the chosen feature, preserving accepted flows
 - [ ] Step 4: Inline the DS tokens (copy `design-system/tokens.css` into
               a `<style>` block; add a header comment with the copy
               timestamp)
@@ -30,7 +30,7 @@ Progress:
 - [ ] Step 6: Wire minimal JS (no build step; vanilla JS or a single
               small library from a permitted CDN if the user approved
               it upstream)
-- [ ] Step 7: Save to `features/<folder>/prototype/index.html`
+- [ ] Step 7: Save identical candidate and dated snapshot HTML files
 - [ ] Step 8: `python scripts/validate.py --feature <folder>` →
               VALIDATE: OK
 
@@ -43,8 +43,9 @@ Progress:
 is empty (early days) it is fine — everything you introduce will be a
 candidate.
 
-**Step 3.** Draft the HTML: `<!doctype html>`, `<meta charset>`,
-`<meta viewport>`, `<title>` with the feature name.
+**Step 3.** If a current prototype exists on this branch, use it as the
+base and integrate the selected change. Otherwise draft the first HTML
+with `<!doctype html>`, `<meta charset>`, `<meta viewport>`, and `<title>`.
 
 **Step 4.** Inline the DS. At the top of `<style>` add:
 ```
@@ -62,7 +63,9 @@ the DS folder is not shipped with it.
 **Step 6.** Wire minimal behavior. No framework, no build. Keep JS
 under 200 lines unless the feature genuinely needs more.
 
-**Step 7.** Write the file.
+**Step 7.** Write the complete candidate to `features/main/index.html`
+and the same bytes to `features/experiments/<folder>/prototype/index.html`. If the
+candidate cannot preserve accepted flows, stop and surface the conflict.
 
 **Step 8.** Validator.
 
@@ -77,7 +80,8 @@ under 200 lines unless the feature genuinely needs more.
 - See generic rules in `../../core/rules.md`.
 
 ### Outputs
-- Location: `features/<folder>/prototype/index.html`.
+- Locations: `features/main/index.html` (candidate on this branch)
+  and `features/experiments/<folder>/prototype/index.html` (identical snapshot).
 - Trace entry.
 - Without `VALIDATE: OK` the result is not shown to the user.
 

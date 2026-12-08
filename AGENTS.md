@@ -23,21 +23,28 @@ Communication style:
 
 ## 2. Product model
 
-- **One product, many features.** All features live in `features/`.
+- **One product, many features.** `features/main/` holds the integrated
+  prototype; `features/experiments/` holds dated hypothesis folders.
 - **One design system, product-wide.** Lives in `design-system/` at the
   repo root and grows organically as features add new components/tokens.
 - **Features consume the design system.** A prototype must first look for
   a needed token/component in `design-system/`; only when nothing fits does
   it introduce a new one, and that new one is then proposed for extraction
   into the design system (see `ds-extracting` skill).
-- **First feature seeds the product.** It establishes the base of `main`.
-- **Later features are hypotheses.** Each lives on its own branch
-  `feature/<slug>`; merging into `main` is the user's decision, not
-  automatic.
+- **Approved product:** `features/main/index.html` on `main` is the
+  single runnable, accepted prototype. It appears after the first approved
+  feature is merged; never put an empty placeholder HTML there.
+- **Feature history:** `features/experiments/YYYY-MM-DD_<slug>/` keeps
+  briefs, reviews and prototype snapshots. Hypotheses start on their own
+  Git branches; rejected ones never enter `main`.
+- **Every feature, including the first, is a hypothesis:** start on a
+  separate `feature/YYYY-MM-DD_<slug>` branch from `main` before writing
+  its brief. Propose an integrated `features/main/index.html` on that
+  branch. Only a user-approved PR merge changes the accepted version.
 
 ## 3. Feature anatomy
 
-Each feature is a folder `features/YYYY-MM-DD_<slug>/` with:
+Each feature is a folder `features/experiments/YYYY-MM-DD_<slug>/` with:
 - `brief.md` — task, goal, audience, success criteria, constraints
 - `research/` — references, analytics inputs (optional)
 - `solutions.md` — considered options and the chosen one
@@ -96,15 +103,27 @@ Project facts and accumulated rules live in `knowledge/` and
   `core/memory_policy.md`.
 
 ## 9. Results (Features)
-Everything you produce for a task goes to `features/YYYY-MM-DD_<slug>/`.
-One task — one folder. `output/` was renamed to `features/` in the MVP
-customization; do not use `output/`.
+Feature-specific artifacts go to `features/experiments/YYYY-MM-DD_<slug>/`.
+One hypothesis — one folder. The integrated candidate goes to
+`features/main/index.html` on that hypothesis's branch. Do not use `output/`.
 
 ## 10. Version control
 - Single git repo: `test_mvp/`.
 - Remote: `https://github.com/ninagara4-gif/test_mvp.git`.
-- Each feature = branch `feature/<slug>`, PR into `main`.
-- Merging into `main` requires the user's explicit approval.
+- `main` holds only accepted product changes; never develop a feature
+  directly on it. Branch from the latest local `main` before Step 1.
+- Each hypothesis has a unique branch `feature/YYYY-MM-DD_<slug>` and a
+  matching folder under `features/experiments/`. Keep commits and branches after
+  review, including rejected hypotheses; never force-push or reuse a name.
+- The branch's `features/main/index.html` is a proposed integrated
+  product state. `features/experiments/<folder>/prototype/index.html`
+  preserves its tested snapshot. The initial feature creates both files.
+- Commit locally first; push to GitHub and open a PR into `main` only with
+  explicit user confirmation. Never auto-merge. Only the user's explicit
+  approval permits merging the PR. Do not delete historical branches.
+  Ensure GitHub's automatic deletion of merged branches is disabled.
+- Git commits record iterations. Annotated `vX.Y.Z` tags may mark accepted
+  versions on `main` after approval; do not move or reuse a published tag.
 
 ## 11. Tests contour
 `tests/` is an external contour. You do not run and do not edit it.

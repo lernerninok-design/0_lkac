@@ -79,7 +79,7 @@ auto-decide.
 - See generic rules in `../../core/rules.md`.
 
 ### Outputs
-- Location: `features/<folder>/reviews/01_taskfit.md`.
+- Location: `features/experiments/<folder>/reviews/01_taskfit.md`.
 - Trace entry.
 - Without `VALIDATE: OK` the result is not shown to the user.
 

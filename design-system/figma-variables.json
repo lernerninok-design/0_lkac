@@ -1,0 +1,1703 @@
+[
+  {
+    "id": "VariableID:2367:1501",
+    "key": "317e5d6ab849feaa18eb0fdda8ab8575ccce80ea",
+    "name": "spacing/0",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2367:1502",
+    "key": "3cc7904c41dea160914220cd00457b624e1eecb5",
+    "name": "spacing/4",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2367:1503",
+    "key": "ea258a9c196415d708f8bf893b836b26a48820c3",
+    "name": "spacing/8",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2367:1504",
+    "key": "6cc78c3971019fafbc59be0b0f3839c50a27314f",
+    "name": "spacing/12",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2367:1505",
+    "key": "0555fbd7c492488c600d25d289ba20b18ddc1273",
+    "name": "spacing/16",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2367:1515",
+    "key": "36b8dd6a1aaf4563d2e5c61a7e1d4687358fae28",
+    "name": "spacing/40",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2367:1516",
+    "key": "5df66a203c84626671eb5fdaa583cfaf03abc686",
+    "name": "spacing/48",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2367:1517",
+    "key": "0a848807aa13a144fddc3cbb3efd3bd93dcd2ccc",
+    "name": "spacing/32",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2367:1518",
+    "key": "83957238f99528456ed9be4b797ef7aad532f93f",
+    "name": "spacing/24",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2367:1551",
+    "key": "d942e173f4c020512fb6d67f850fd98bb7ea07f1",
+    "name": "spacing/56",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2367:1563",
+    "key": "c59bb923331f412fe1552288eb2ad1c47657bcd2",
+    "name": "spacing/64",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2367:1564",
+    "key": "4f99f6d6a7882cd4ab65828f9472c6db4736eee0",
+    "name": "spacing/160",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2367:1565",
+    "key": "58e34ce59b27513beb0e2097376d3d7c3481266c",
+    "name": "spacing/120",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2367:1566",
+    "key": "9409a906945fbf236cbdf08589f63b1ed6c0d410",
+    "name": "spacing/88",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2368:390",
+    "key": "9839973910f3ccf892a78a103a8e0d18c28041fb",
+    "name": "border-radius/0",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2368:391",
+    "key": "972246ae927fdda438681312f2cd33e9ee2db426",
+    "name": "border-radius/4",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2368:392",
+    "key": "0f24e86a1c4b5589c0c7dd02aadd7b6bbabf0020",
+    "name": "border-radius/8",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2368:393",
+    "key": "4c8bd90e394894c409344bc539834f09cf058741",
+    "name": "border-radius/12",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2368:394",
+    "key": "00b24b929130c099b5aefb82a30b7b818aa064ab",
+    "name": "border-radius/16",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2368:395",
+    "key": "5b962f0286d801218cfa59f1fa83933e94a3c761",
+    "name": "border-radius/24",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2368:396",
+    "key": "2f6a4fd8d6ea870cad037eb16e20244eed6993a8",
+    "name": "border-radius/32",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2368:397",
+    "key": "6e253280ab54824780f3b71af8c0bc9674121a11",
+    "name": "border-radius/40",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2368:400",
+    "key": "13568b0c33047b28f6e4a6d91575de6cbe0cf623",
+    "name": "border-radius/64",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2368:401",
+    "key": "516aeec9c02da0b714f5d20cfa2f2a35a6b11592",
+    "name": "border-radius/88",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2368:402",
+    "key": "e99191a0a035e2429333c39ade15a51bdca89c45",
+    "name": "border-radius/120",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2368:403",
+    "key": "795104dd699e4901a2200e411712561eaf9b8c28",
+    "name": "border-radius/160",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:270",
+    "key": "5786aab405bf458d37405ed344c1da46f3c47569",
+    "name": "grey/grey-50",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:274",
+    "key": "903f8c8219cb11e47b00e8644c6ae2c0d437de64",
+    "name": "grey/grey-100",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:278",
+    "key": "2fbb02b948100acd81d1e3c111592b0c694738ce",
+    "name": "grey/grey-200",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:281",
+    "key": "a562b92c1d1b37003e4d3b67d83961d2f0682a80",
+    "name": "grey/grey-300",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:284",
+    "key": "5b6d36ab23dd55f2d89f3bb288a67fc764f6adbe",
+    "name": "grey/grey-400",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:287",
+    "key": "117dba2eda2ba249de853f719e5703c7334319b1",
+    "name": "grey/grey-500",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:290",
+    "key": "3bfcbd2f6f016f1aaade4810da25a00f7272723e",
+    "name": "grey/grey-600",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:294",
+    "key": "3435cf009863f346fd93d491717c6e87474d30ad",
+    "name": "grey/grey-700",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:297",
+    "key": "c356637fc31cff3da4df9ab1ea034e1efca7b782",
+    "name": "grey/grey-800",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:300",
+    "key": "90d17a974af6ef498c7e1bf979f45a2661a8fc04",
+    "name": "grey/grey-900",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:308",
+    "key": "ef68d71867c58e8c0a7447343b2ab1254a3fbc05",
+    "name": "grey/black",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:335",
+    "key": "7b5e552b3588e6d20f2d54ffbf8976aa9002926d",
+    "name": "brand/brand-50",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:336",
+    "key": "1b14288ace882fd2fa89b3cbeafa576b817e181b",
+    "name": "brand/brand-100",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:337",
+    "key": "c2f0a89cb8e0ddd548e3cd944fe83185506ab02e",
+    "name": "brand/brand-200",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:338",
+    "key": "69b4c1b8189d12fe4cf4b0dfa935eec748202073",
+    "name": "brand/brand-300",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:339",
+    "key": "e5e034a7ba4c882d232baa48c35b87dcd4ffd70b",
+    "name": "brand/brand-400",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:341",
+    "key": "2d4c3c1fbef345e7f9f55393ee0c49012885ec02",
+    "name": "brand/brand-600",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:342",
+    "key": "6c6096c742684113b09627ea566ef62e2c5df8bf",
+    "name": "brand/brand-700",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:343",
+    "key": "a4375435d81879d327b8de01531191aa35026ec3",
+    "name": "brand/brand-800",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:344",
+    "key": "55924cd453b1c52e78acdad4360883bb26885ead",
+    "name": "brand/brand-900",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2370:351",
+    "key": "dd306c054ba18dec98bfa8720d17f12293ea1d5e",
+    "name": "accent/accent-500",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:270",
+    "key": "4908c9ce9b695a8c824f40a089cbbf3b47a95847",
+    "name": "system/red/red-50",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:271",
+    "key": "dd016aac5015bf7f026e99596e302a2cae3550f1",
+    "name": "system/red/red-100",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:272",
+    "key": "d0eb8dcce7ad6ab5797317c2ccd756043fb2f812",
+    "name": "system/red/red-200",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:273",
+    "key": "bd1463b2dfb5a9628ef2532251481d6351c1ac3f",
+    "name": "system/red/red-300",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:274",
+    "key": "b054e06c8d021d3345a042191e29686b3d310d4f",
+    "name": "system/red/red-400",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:275",
+    "key": "4e882c59e2c391866b4dba091f394a517d961241",
+    "name": "system/red/red-500",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:276",
+    "key": "cf4ce25b026a8f07e0141772fd0e049323fb4d41",
+    "name": "system/red/red-600",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:277",
+    "key": "e87d696e1bb82e6eeeae7185c7e51a964ea952f0",
+    "name": "system/red/red-700",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:278",
+    "key": "9e06966e9409522690be71eaaa97ca9f401381e5",
+    "name": "system/red/red-800",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:279",
+    "key": "b18814d53fc8f9689f26f49a77a9c03b384260ed",
+    "name": "system/red/red-900",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:280",
+    "key": "61deee66f7d2026914ab1adb04ad02a9c3dd1987",
+    "name": "system/yellow/yellow-50",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:281",
+    "key": "a99768f9cf92f7dc1d2c079b5136137974da703e",
+    "name": "system/yellow/yellow-100",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:282",
+    "key": "0006bb4389640fb4faf6523d699653e8dd07d7a8",
+    "name": "system/yellow/yellow-200",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:283",
+    "key": "e6169b6e0474b6c93cf04ce1d114f2699526544d",
+    "name": "system/yellow/yellow-300",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:284",
+    "key": "7366e36afb9af9712d82eac2bd5c00fe57d776d2",
+    "name": "system/yellow/yellow-400",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:285",
+    "key": "c914b172923f76a9b4d1f79f17d5efa88dd28f24",
+    "name": "system/yellow/yellow-500",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:286",
+    "key": "30e9a19adcb453b413ec9aed3d5f259069e54478",
+    "name": "system/yellow/yellow-600",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:287",
+    "key": "0bc3245fa8dcab3b94f7d2ac642486eb358f8add",
+    "name": "system/yellow/yellow-700",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:288",
+    "key": "3442394e1eb32937b48e1ef566d389bccb74edcd",
+    "name": "system/yellow/yellow-800",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:289",
+    "key": "5ec5e0caf96565a32537c31e0893af5984c67de6",
+    "name": "system/yellow/yellow-900",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:290",
+    "key": "18ef6489510a2f0a7189cbe9c162a155f380cab9",
+    "name": "system/blue/blue-50",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:291",
+    "key": "6eee414a632abbb7c01fc0fadda29858829c3746",
+    "name": "system/blue/blue-100",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:292",
+    "key": "59af74c6fa8561d815386a0abd7ecdb26eabdea8",
+    "name": "system/blue/blue-200",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:293",
+    "key": "2a0e87e38713125436bb8093f2b3a5c829c1e917",
+    "name": "system/blue/blue-300",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:294",
+    "key": "ca5697f5fc88b2cf8f68b4e75f085d87049b4e7b",
+    "name": "system/blue/blue-400",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:295",
+    "key": "75f6b9800a2b32c9b7fda49051453f10d02db926",
+    "name": "system/blue/blue-500",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:296",
+    "key": "d71451ce01d5cb6115f3586bce68213597d1739c",
+    "name": "system/blue/blue-600",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:297",
+    "key": "226a67836a32e4c22e13cb1fbd44840550d371bb",
+    "name": "system/blue/blue-700",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:298",
+    "key": "624e06b7558686a1f63e8f345b694f4ea48ebc6d",
+    "name": "system/blue/blue-800",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:299",
+    "key": "6affb7d6b44fe4ad8c9218612c42d306c1c1278e",
+    "name": "system/blue/blue-900",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:300",
+    "key": "1281f5518d579a3d489939d16c758744848e050f",
+    "name": "system/green/green-50",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:301",
+    "key": "d108b4d10aa6c7b147efe0430b9629199f10f5ae",
+    "name": "system/green/green-100",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:302",
+    "key": "01a9b9ff782b9775da822e57f04b4b8b62279b8c",
+    "name": "system/green/green-200",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:303",
+    "key": "11f146b203347407bc9535ed2c6d83dc44f32230",
+    "name": "system/green/green-300",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:304",
+    "key": "7a869182902f0e473d6ea9b6c439d01ad28e72ba",
+    "name": "system/green/green-400",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:305",
+    "key": "d89c605b1f5ddad8337638b8bacc84a6cd8e4644",
+    "name": "system/green/green-500",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:306",
+    "key": "e7249ee084a7e6496f194116e9777eaedc713938",
+    "name": "system/green/green-600",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:307",
+    "key": "5031b67fda3e5fe12c0787e462411ea25cfd45bb",
+    "name": "system/green/green-700",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:308",
+    "key": "3d6bae7ba926312e2cbd1a2a70e1d39bd7c4c8dd",
+    "name": "system/green/green-800",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2371:309",
+    "key": "2ac57ee1ca428fa7f8e981e92ecb0d7f2acee5b6",
+    "name": "system/green/green-900",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2372:1664",
+    "key": "e6fe9c36469d58e1056da204b66f3e572b8fd035",
+    "name": "colors/background/primary",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1668",
+    "key": "8d23e9f9d09b3417cc7965211ffa1b5c42c6458a",
+    "name": "colors/background/error",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1671",
+    "key": "ed364bbdc98e6d0bd2a9f245de66745946529456",
+    "name": "colors/background/inverse",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1674",
+    "key": "36cfa66c7cade83c97cf3f0eac984fcf3fbd37d9",
+    "name": "colors/background/disable",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1677",
+    "key": "9f217c5bfd2459df3d9abd9ee20406c58cb76b50",
+    "name": "colors/background/accent",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1680",
+    "key": "5f3ab790aa950b468fce916a35ab647506ebfd7a",
+    "name": "colors/background/brand",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1683",
+    "key": "e5c1b6b16dded0f9643864f56f0773076b3adea5",
+    "name": "colors/background/tertiary",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1686",
+    "key": "242b39f44c7de7a2a1bcd4593fdfe2857a1f0ddf",
+    "name": "colors/background/secondary",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1689",
+    "key": "90dc82649d095e04301211d139c85188e9aa5143",
+    "name": "colors/background/warning",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1692",
+    "key": "191ad30f565452bc94a42facd44d4bdce0880cc2",
+    "name": "colors/background/info",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1695",
+    "key": "35d22164789ba21740c0391f004d6179b032ba82",
+    "name": "colors/background/success",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1696",
+    "key": "7d5859acab7192b0e0b96a6ab939e9af3ec6eaaf",
+    "name": "colors/border/primary",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1697",
+    "key": "7805cde51fc3ca38b4a1ce6f601b2245d02ba96b",
+    "name": "colors/border/secondary",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1699",
+    "key": "92548d90b61cb8a58a26598c06155e333be2c3e0",
+    "name": "colors/border/brand",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1700",
+    "key": "06a2cd5b15f01aa3fa25582a05cf4466b2f565ce",
+    "name": "colors/border/accent",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1701",
+    "key": "19f3609d65b069fce2db4188a9fbdb946b5adf02",
+    "name": "colors/border/disable",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1702",
+    "key": "1c94e4f796b66b3c70f03c44de6540e5e15a6887",
+    "name": "colors/border/inverse",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1703",
+    "key": "761f426e9dea74a7e894e98a2f825a5d30e2ff9a",
+    "name": "colors/border/error",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1704",
+    "key": "d5defd10036104e7d70e2b90f72078088f636e9d",
+    "name": "colors/border/warning",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1705",
+    "key": "760da931c219aad0e28a5feaea385f96d0ec89d9",
+    "name": "colors/border/success",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1706",
+    "key": "359ae8e4c6d4832012a196a660ce12fa2767f591",
+    "name": "colors/border/info",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1776",
+    "key": "d833c1e9a2b03cf2561fa351c180dbcb91edb4ec",
+    "name": "colors/text/primary",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1777",
+    "key": "7d2cca6f810ea4b8b59aadeb64b3df22181635e5",
+    "name": "colors/text/secondary",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1778",
+    "key": "db24883bc7e44d9afef097abc6fba01930bd5420",
+    "name": "colors/text/additional",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1779",
+    "key": "828be25b799353eb369aa98b96a312c8caf7c7a5",
+    "name": "colors/text/brand",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1780",
+    "key": "122c1e5ea2ae29e1f6833c97ef705522cb014ef1",
+    "name": "colors/text/accent",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1781",
+    "key": "e406f85cd03176acc33ccc713268275b19ea777a",
+    "name": "colors/text/disable",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1782",
+    "key": "81e44922c6b14d3da8730ae3f06d8173ae483d5d",
+    "name": "colors/text/inverse",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1783",
+    "key": "ac7c98cfdfbfad8f31e1f9a3e6a2710146da7497",
+    "name": "colors/text/error",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1784",
+    "key": "97fecb951e5da995ff00229063c447ee2cf77a84",
+    "name": "colors/text/warning",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1785",
+    "key": "26ef17df39d726b527eb6cc8206c46906feef630",
+    "name": "colors/text/success",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1786",
+    "key": "d48bdfb132b0f230af68ed4f7c3f629ef954671f",
+    "name": "colors/text/info",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1787",
+    "key": "a21f3cb3bfbc8fa40d993c738814f05120bcb27e",
+    "name": "colors/icon/primary",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1788",
+    "key": "092058acc385eaeb120280e57d8aaf8be912fc43",
+    "name": "colors/icon/secondary",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1789",
+    "key": "53d4a4215fab2d78e932e88aed89a1ba537e483b",
+    "name": "colors/icon/additional",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1790",
+    "key": "a63624a5975fb0284a8544051001aaf8bea50f50",
+    "name": "colors/icon/brand",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1791",
+    "key": "e8a7b6a1aea9bfd835a72480c8b796a744459e98",
+    "name": "colors/icon/accent",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1792",
+    "key": "339fc64cbe5a185b2fb582b1ae416d547e381c85",
+    "name": "colors/icon/disable",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1793",
+    "key": "2ca938e6f73b28363fa0383ee2204f2117e8d067",
+    "name": "colors/icon/inverse",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1794",
+    "key": "54c3be34524247dc7641d963d060f0e6d2907f66",
+    "name": "colors/icon/error",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1795",
+    "key": "afece77b9523184a2fe37f7ac51753111f132f77",
+    "name": "colors/icon/warning",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1796",
+    "key": "95f27c18db482ae13f91d81a8ecdd2a58b37788e",
+    "name": "colors/icon/success",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2372:1797",
+    "key": "eb90c4e077b1d999ff51e092389dff71594775cb",
+    "name": "colors/icon/info",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:2446:2588",
+    "key": "a9d77efaa75be7bf61063efd75dcdf57668421a3",
+    "name": "alpha/alpha-white-50",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2446:2592",
+    "key": "1f0b4ef4aa8f3eeebc1333d6e6eb2a4bcb5efb7e",
+    "name": "alpha/alpha-white-25",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2446:2595",
+    "key": "5c13caf9fb01813ba4d28c08d1ecacb528e82c9c",
+    "name": "alpha/alpha-white-12",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2446:2599",
+    "key": "ae1ebca84f0c5d805f910f917411f1c92eacbd46",
+    "name": "alpha/alpha-black-50",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2446:2603",
+    "key": "8ddf2197eeebaf1f5cee38cff09ec4c13de13013",
+    "name": "alpha/alpha-black-25",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:2446:2606",
+    "key": "759e85869784aec03c7717f7d893e2feb5127078",
+    "name": "alpha/alpha-black-12",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:820",
+    "key": "9fa55e01f3783bb6a2ce4b55c66619b01f948846",
+    "name": "typography/family/Montserrat",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:821",
+    "key": "463145fb0a33489f7074f22dd492e6651b52083b",
+    "name": "typography/weight/Regular",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:822",
+    "key": "e696409efdc3eb7b4b100c448a8e310d2b2510bd",
+    "name": "typography/weight/Medium",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:823",
+    "key": "087e6cd1abe5dd6a21466b61e256cb7a971ea9a4",
+    "name": "typography/weight/Semi Bold",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:824",
+    "key": "bfc6e19ee82fdf60c57223ee6c26da4933208085",
+    "name": "typography/size/10",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:849",
+    "key": "c01f619997bdca4c4c1f3aa97774af43da39c35c",
+    "name": "typography/size/12",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:850",
+    "key": "2224f6a325c4f8a9759d373a605e12d33d26d125",
+    "name": "typography/size/60",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:851",
+    "key": "3c645031178341f76c35b507a0f539a9c1b1e7cb",
+    "name": "typography/size/40",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:852",
+    "key": "f414d1dab9d778cc9b9ba603bceb701c46f9f050",
+    "name": "typography/size/34",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:853",
+    "key": "97386f9e46d57722724422dd4f4044e0f0ba2852",
+    "name": "typography/size/44",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:854",
+    "key": "df12c117da1637c1f973bd213e8b2436f752844a",
+    "name": "typography/size/16",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:855",
+    "key": "f6b131e779b5ca1dcd690a6c6cf7e3d2e177905b",
+    "name": "typography/size/32",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:856",
+    "key": "857322314ec03973b4aa84ff04daae3483c758a2",
+    "name": "typography/size/24",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:857",
+    "key": "701ae30f9444c7273df9af0d16e14410926f869c",
+    "name": "typography/size/14",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:858",
+    "key": "03ea23a8893287ffa2461a1285c5c8d73c299351",
+    "name": "typography/size/20",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:859",
+    "key": "0fc7bcedbdc02df9e30607eff42540d2888d51f8",
+    "name": "typography/size/18",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:860",
+    "key": "4c4f74a57d3c83db76bf1ddc6efb6c2d21d8c96f",
+    "name": "typography/height/15",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:893",
+    "key": "3033410f099174e05191625569897c7d7ade64cd",
+    "name": "typography/height/72",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:894",
+    "key": "143cac0d4cd41d875adce27bd9fcbbdc6e4d6432",
+    "name": "typography/height/53",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:895",
+    "key": "d7a15eb657b0fbae8eabb13acd9b50aa0afea85a",
+    "name": "typography/height/48",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:896",
+    "key": "2d8f8996427fe0e6ec120b9d00946344f60462a5",
+    "name": "typography/height/45",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:897",
+    "key": "c0660a9489a5bf685c65fe8d2c54ee8c56213d74",
+    "name": "typography/height/26",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:898",
+    "key": "53027f49565cdc2e140732199bfe496549cf6014",
+    "name": "typography/height/42",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:899",
+    "key": "7b890220fc862fe322a61a641e81530d1630b5a3",
+    "name": "typography/height/24",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:900",
+    "key": "0a5ed709936e958ff9442abb3bf0061a57cf84a3",
+    "name": "typography/height/23",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:901",
+    "key": "66f5b53ff73a3a6f9ef1dbacfd46f4c457d30278",
+    "name": "typography/height/32",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:902",
+    "key": "8b4b54a5431d1923148d4b73111ebf022fecee87",
+    "name": "typography/height/18",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:903",
+    "key": "03c5fe99f7faf1ed4cea942147a41ddace1ce8a4",
+    "name": "typography/height/22",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:904",
+    "key": "0c2021d1d9a10a324940eeae7a73c5ebb203b0ff",
+    "name": "typography/height/20",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:905",
+    "key": "2a96df4b57356fa259b653ac324061c9ca6af15a",
+    "name": "typography/height/19",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:906",
+    "key": "53e782fdc066d774eea7c165eee4e9321ca6c236",
+    "name": "typography/height/17",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:907",
+    "key": "d321e0b27de3f71a127b840d8637f21adb185430",
+    "name": "typography/height/14",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:4189:1054",
+    "key": "003f74a00e934bbfa3a10519f0a032b1bdb76766",
+    "name": "typography/heading/H1/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1055",
+    "key": "d7962cc872c1e5f42d7f94f5913bec5e43e57ff2",
+    "name": "typography/heading/H1/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1056",
+    "key": "c6b23c34fa05d7cf9d009df4f6934f29965e4ce2",
+    "name": "typography/heading/H1/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1057",
+    "key": "8274088b8fa06408aefbd24df676ea434353d50f",
+    "name": "typography/heading/H2/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1058",
+    "key": "0ce1b5bedbccc9beb1e0f50b14d43579b87d3ece",
+    "name": "typography/heading/H2/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1059",
+    "key": "986a983d27f1ff91580ef0702f1b3d8417672386",
+    "name": "typography/heading/H2/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1060",
+    "key": "c2f01a66ba67b25fb524393074103d5b4a01d006",
+    "name": "typography/heading/H3/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1061",
+    "key": "976de816123c0a0ec8824f130367917fa8f360fc",
+    "name": "typography/heading/H3/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1062",
+    "key": "5c7a1af6ea981a4af28cb23a2cb1397f95de4e51",
+    "name": "typography/heading/H3/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1063",
+    "key": "ebd0aff81dae294e3c3fcf40f45ace1373494cba",
+    "name": "typography/heading/H4/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1064",
+    "key": "d30d0bdd7b433e42b05303e9311d493f38b02349",
+    "name": "typography/heading/H4/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1065",
+    "key": "71c3bef20177c74e04535368790dba731e4a04f9",
+    "name": "typography/heading/H4/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1066",
+    "key": "9ae4c6fa6a84894cbb97ab0837ebd0e50afc5fdb",
+    "name": "typography/heading/H5/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1067",
+    "key": "1f1a03a12a32772ba98d9c5b63a90b0e4920d3e6",
+    "name": "typography/heading/H5/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1068",
+    "key": "43e7ad3d10d6c4da82a2328ac8f29a0188c90a5e",
+    "name": "typography/heading/H5/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1069",
+    "key": "12a5a0f1b3fec628362b66d80f598b57fa564051",
+    "name": "typography/subtitle/M/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1070",
+    "key": "40d5f0b7cf0e9dd485f50bb4efb5ac6bc3818dc2",
+    "name": "typography/subtitle/M/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1071",
+    "key": "13f6ae457bc07af3cb984afb8ab8b1b78d7391d9",
+    "name": "typography/subtitle/M/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1072",
+    "key": "fb880a7e9e7c35e264fece394496d2c18079adac",
+    "name": "typography/subtitle/S/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1073",
+    "key": "bb2370c2792366f313d92a9316515fdfb97e05f0",
+    "name": "typography/subtitle/S/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1074",
+    "key": "b54aeadea51716b8cfc823c4b93ca9cfa4671662",
+    "name": "typography/subtitle/S/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1084",
+    "key": "2d63049b210875a5a0f0bb652dbcbd03f5c3fd6b",
+    "name": "typography/body/M/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1085",
+    "key": "8177dd1fbbaaabd90e7a1c8f14983eb98db8f05a",
+    "name": "typography/body/M/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1086",
+    "key": "6baf665e3e8e4f2e0659ae0f7d5500a730af8381",
+    "name": "typography/body/M/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1087",
+    "key": "e8adda5e1817c2427e12c2b0f309fedb04d2ece6",
+    "name": "typography/body/S/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1088",
+    "key": "9fdbdb1ac3beab0f87b1105a82a8c7d878869609",
+    "name": "typography/body/S/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1089",
+    "key": "84ef547cfcad4e51e7ba2b2e1cd51e95462a1308",
+    "name": "typography/body/S/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1090",
+    "key": "6e8ad5b9f2008781ff5b5d3f1c3c35b33a8729e8",
+    "name": "typography/caption/M/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1091",
+    "key": "b6f9c7f464eb46e53500450e6f3fbf52c38bdeb1",
+    "name": "typography/caption/M/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1092",
+    "key": "f215c18644483a80fa28df7436ee3ae2d0938a94",
+    "name": "typography/caption/M/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1093",
+    "key": "bafe2077c861df97bcbe5917508b65a4edcd024f",
+    "name": "typography/caption/S/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1094",
+    "key": "7593244100e4bb457e28c017ec2e2a7e59a1311d",
+    "name": "typography/caption/S/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1095",
+    "key": "eae4030ba2d250b9d41deebf23f04092cf4ca524",
+    "name": "typography/caption/S/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1096",
+    "key": "c3fc7585d282075459206dff298e5192ab442f74",
+    "name": "typography/button/L/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1097",
+    "key": "7a3ed0206a5395e3af60b535583927018d72be5b",
+    "name": "typography/button/L/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1098",
+    "key": "7c9f49adcd678e96d1c3cb6b55dfcdf2bfe2c245",
+    "name": "typography/button/L/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1099",
+    "key": "c84efcea6d10034c3f692425944c5fb603511490",
+    "name": "typography/button/M/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1100",
+    "key": "d44876d3109f4ab544b0e4f8674eb187ac5c0a11",
+    "name": "typography/button/M/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1101",
+    "key": "3c8baac36ad9d1e830fa52f649ccf2a93d078785",
+    "name": "typography/button/M/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1102",
+    "key": "d2814d0ee285b2152eddd47150bc3cbbc2946d23",
+    "name": "typography/button/S/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1103",
+    "key": "6651c0cee770e6f1d6ffbc96c10eb6197f941e2a",
+    "name": "typography/button/S/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1104",
+    "key": "71df424c93013ebbc8020c63507f36b46b5f9b8c",
+    "name": "typography/button/S/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1105",
+    "key": "3db91b3c5f37f91564853eac957f31cb773acbac",
+    "name": "typography/button/XS/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1106",
+    "key": "29b22146a02c836b7d07ea5012c09f6537e3e977",
+    "name": "typography/button/XS/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1107",
+    "key": "87b2765cf141394866135059c2676fc2ef3bc2c1",
+    "name": "typography/button/XS/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1773",
+    "key": "ff9a0a0aca1efaab49ba9f4dde30a80304158e36",
+    "name": "margin",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1774",
+    "key": "64b34f148b5106771b9e40b9deb75317391b086a",
+    "name": "breakpoints",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1782",
+    "key": "26c3f398b6b49e564c789cfc72dc5e607f9cfbff",
+    "name": "spacing/40",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4189:1783",
+    "key": "6423c3ddcd093f461df40459bbb279ff5ec12f09",
+    "name": "spacing/120",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4192:3777",
+    "key": "a4977be99771d801134b5e99a2ce793c5e061332",
+    "name": "spacing/88",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4266:1916",
+    "key": "43ba76e0cea2fa975c38cd20233b6eee4d183cfa",
+    "name": "spacing/0",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4266:1917",
+    "key": "0396395edf13bc4c8f81bc43b59690464cda9ba4",
+    "name": "spacing/4",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4266:1918",
+    "key": "3b35612d9b1037ff5b03c5e5eb1192183514b28c",
+    "name": "spacing/8",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4266:1919",
+    "key": "9c4ff06e42231d6a5aecd94b8f81bb04893880c1",
+    "name": "spacing/12",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4267:1920",
+    "key": "aeadc3059a66e0e1a64a8403fabec82ad23c2356",
+    "name": "spacing/16",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4267:1921",
+    "key": "52d9aebcbe7c4eb138e6601194e4d94894bdc769",
+    "name": "spacing/24",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4268:1922",
+    "key": "a03ee0f4efc5ba71d6caf0139130682eccd94f14",
+    "name": "spacing/32",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4268:1923",
+    "key": "bceb0a7472c98a66d8ca29158ba0507447953767",
+    "name": "spacing/48",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4268:1924",
+    "key": "3aafdaf41f253291d503bab5b5f1a7b142c15e14",
+    "name": "spacing/56",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4268:1925",
+    "key": "2d5236767822fb1a636a72838a2275ca553b6d0b",
+    "name": "spacing/64",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:4268:1926",
+    "key": "0bd3aafb59aa6daa82231c7e2bcc6c88b2b5a1e9",
+    "name": "spacing/160",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:87601:1491",
+    "key": "bf60c90b2aa4691b10cf94e4102e88d008e2409d",
+    "name": "grey/white",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:87688:4370",
+    "key": "35c7e0b884184a729b6cf8c7a54fa4c2f03dadb2",
+    "name": "colors/border/treitery",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:87729:2",
+    "key": "a926c9a7dc361d8dd929ab78e868b4abe511d2f5",
+    "name": "typography/body/S medium/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:87729:3",
+    "key": "a28e302d9953a7f75351f9f535a55144a584371d",
+    "name": "typography/body/S medium/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:87729:4",
+    "key": "28e139b11868b4be29100a5b8c257fb14e505459",
+    "name": "typography/body/S medium/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:87764:832",
+    "key": "a604c0d2d9356cfc37c2887079c3b16f6302f269",
+    "name": "typography/caption/M medium/Size",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:87764:833",
+    "key": "f4c1a0b8b55c52cbefcf8fcab22efb1bf66f75dd",
+    "name": "typography/caption/M medium/Weight",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:87764:834",
+    "key": "f2673c6b96e260355f66563a79e68a98011ed250",
+    "name": "typography/caption/M medium/Height",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:87785:2",
+    "key": "4da5d9dce3110f2c231e320a550d17c9ca5e987d",
+    "name": "system/violet/violet-50",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:87785:3",
+    "key": "2641737f7b664d3fe86fb35286b3713d88a882e3",
+    "name": "system/violet/violet-500",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:87785:4",
+    "key": "9ef9fca787e479dce55d8f7cde7a994fb4b6159a",
+    "name": "alpha/alpha-white-15",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2367:1500"
+  },
+  {
+    "id": "VariableID:87785:5",
+    "key": "4c43063e341978a9db1ec5b9c5dde9cf671d8f1d",
+    "name": "colors/background/presentation",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:87785:6",
+    "key": "3c2296e4af974a906a749e3253a412c55155b969",
+    "name": "colors/text/presentation",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  },
+  {
+    "id": "VariableID:87785:7",
+    "key": "6e28730eb42c4e453d0fec9b910d7333fcf3d437",
+    "name": "colors/icon/presentation",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:2372:310"
+  }
+]

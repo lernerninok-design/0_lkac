@@ -1,6 +1,6 @@
 ---
 name: brief-collecting
-description: Turn a raw user message about a new feature into a structured brief.md inside a fresh features/YYYY-MM-DD_<slug>/ folder. Triggers — user posts a new feature idea, task, request; phrases like "new feature", "let's build", "I want to make", or any first mention of a task not yet in features/.
+description: Turn a raw user message about a new feature into a structured brief.md inside a fresh features/experiments/YYYY-MM-DD_<slug>/ folder. Triggers — user posts a new feature idea, task, request; phrases like "new feature", "let's build", "I want to make", or any first mention of a task not yet in features/.
 version: 0.1.0
 tags: [pipeline, stage-1, brief]
 ---
@@ -17,7 +17,8 @@ is the job of `brief-validating`, not you.
 Progress:
 - [ ] Step 0: `python scripts/preflight.py` → PREFLIGHT: OK
 - [ ] Step 1: Read the user's raw message and derive a slug
-- [ ] Step 2: Create `features/YYYY-MM-DD_<slug>/` with subfolders
+- [ ] Step 2: Create a unique feature branch from `main`, then create
+              `features/experiments/YYYY-MM-DD_<slug>/` with subfolders
 - [ ] Step 3: Write `brief.md` in canonical shape
 - [ ] Step 4: Report path back to user, hand off to `brief-validating`
 - [ ] Step 5: `python scripts/validate.py --feature <folder>` → VALIDATE: OK
@@ -28,13 +29,17 @@ Progress:
 **Step 1.** Read the raw brief. Derive `<slug>`:
   - kebab-case, 2–4 words, describes the feature in a nutshell
   - if ambiguous, propose 2 candidates to the user and pick one
-  - avoid collisions with existing folders in `features/`
+  - avoid collisions with existing folders in `features/experiments/`
 
 Compute date as UTC today, `YYYY-MM-DD`.
 
-**Step 2.** Create the folder tree:
+**Step 2.** Before writing, check for unrelated uncommitted changes and
+start from the latest local `main`. Create branch
+`feature/YYYY-MM-DD_<slug>`; if that name exists, use the same numeric
+suffix as the collision-free folder name. Never reuse a historical branch.
+Then create the folder tree on that branch:
 ```
-features/YYYY-MM-DD_<slug>/
+features/experiments/YYYY-MM-DD_<slug>/
 ├── brief.md
 ├── research/
 ├── solutions.md          (placeholder for next stage)
@@ -96,7 +101,8 @@ for `VALIDATE: OK` before considering this step complete.
 - See generic rules in `../../core/rules.md`.
 
 ### Outputs
-- Location: `features/YYYY-MM-DD_<slug>/`.
+- Location: `features/experiments/YYYY-MM-DD_<slug>/` on branch
+  `feature/YYYY-MM-DD_<slug>`.
 - Files created:
   - `brief.md` (canonical skeleton, sections filled where possible)
   - empty `research/`, `prototype/`, `reviews/` directories
@@ -105,6 +111,6 @@ for `VALIDATE: OK` before considering this step complete.
 
 ### Examples
 - Raw brief "I want a login screen with email + code" → slug
-  `email-code-login`, folder `features/2026-09-14_email-code-login/`.
+  `email-code-login`, folder `features/experiments/2026-09-14_email-code-login/`.
 - Raw brief "todo list where you can drag cards between columns" → slug
   `kanban-cards`.

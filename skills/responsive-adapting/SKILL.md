@@ -22,7 +22,8 @@ Progress:
               hover-only affordances, off-screen elements)
 - [ ] Step 4: Decide the strategy: media queries only, or
               structural change; if structural, escalate to the user
-- [ ] Step 5: Edit `prototype/index.html`; keep desktop behaviour
+- [ ] Step 5: Edit `features/main/index.html` and dated snapshot;
+              keep desktop behaviour
               unchanged above the breakpoint
 - [ ] Step 6: Retest in the browser at 375×812; screenshot again
 - [ ] Step 7: Write `reviews/05_responsive.md`
@@ -56,6 +57,7 @@ solutions?". Do not force it into a `@media` shim.
   - add a `@media` block at the bottom of the existing `<style>`
   - if new tokens/components appear → tag them with `DS-CANDIDATE`
     comments as usual
+  - save identical final HTML to the dated snapshot
 
 **Step 6.** Retest. Screenshot after. Confirm desktop view is still
 intact by resetting to desktop preset and eyeballing.
@@ -94,8 +96,8 @@ Date: YYYY-MM-DD
 - See generic rules in `../../core/rules.md`.
 
 ### Outputs
-- Location: `features/<folder>/prototype/index.html` (edited) and
-  `features/<folder>/reviews/05_responsive.md` + screenshots.
+- Locations: `features/main/index.html` and the identical dated
+  snapshot (edited), plus `reviews/05_responsive.md` and screenshots.
 - Trace entry.
 - Without `VALIDATE: OK` the result is not shown to the user.
 

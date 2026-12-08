@@ -1,6 +1,6 @@
 ---
 name: solutions-exploring
-description: Generate 2–3 distinct solution variants for a validated brief and record them in features/<folder>/solutions.md. User picks one; the choice becomes the input for prototype-building. Triggers — a validated brief.md, a "let's design", "options", "варианты" request, or the transition from stage 2 to stage 3.
+description: Generate 2–3 distinct solution variants for a validated brief and record them in features/experiments/<folder>/solutions.md. User picks one; the choice becomes the input for prototype-building. Triggers — a validated brief.md, a "let's design", "options", "варианты" request, or the transition from stage 2 to stage 3.
 version: 0.1.0
 tags: [pipeline, stage-3, design, tree-of-thoughts]
 ---
@@ -83,7 +83,7 @@ with the user's feedback.
 - See generic rules in `../../core/rules.md`.
 
 ### Outputs
-- Location: `features/<folder>/solutions.md`.
+- Location: `features/experiments/<folder>/solutions.md`.
 - Trace entry.
 - Without `VALIDATE: OK` the result is not shown to the user.
 

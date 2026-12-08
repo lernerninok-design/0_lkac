@@ -20,7 +20,7 @@ Progress:
               N/A + evidence
 - [ ] Step 3: Write `reviews/03_states.md`
 - [ ] Step 4: Offer trivial fixes to the user; on approval, patch
-              `prototype/index.html`
+              the candidate and dated snapshot identically
 - [ ] Step 5: `python scripts/validate.py --feature <folder>` →
               VALIDATE: OK
 
@@ -69,8 +69,8 @@ Date: YYYY-MM-DD
 
 **Step 4.** Present the top of the `Missing` list to the user. Ask
 which they want patched now vs. deferred. For approved items, edit
-`prototype/index.html` and record each patch in the "Applied fixes"
-section with a short diff description.
+`features/main/index.html` and the matching dated snapshot, and
+record each patch in the "Applied fixes" section with a short diff description.
 
 **Step 5.** Validator.
 
@@ -84,8 +84,8 @@ section with a short diff description.
 - See generic rules in `../../core/rules.md`.
 
 ### Outputs
-- Location: `features/<folder>/reviews/03_states.md` plus possible edits
-  to `prototype/index.html`.
+- Location: `features/experiments/<folder>/reviews/03_states.md` plus possible edits
+  to both matching HTML files on the feature branch.
 - Trace entry.
 - Without `VALIDATE: OK` the result is not shown to the user.
 

@@ -1,6 +1,6 @@
 ---
 name: handoff-writing
-description: Compose features/<folder>/handoff.md — the single document a developer/designer/PM reads to pick this feature up. Aggregates brief, chosen solution, prototype path, reviews outcomes, DS deltas, gaps, known issues. Triggers — all applicable reviews exist and stage 11 is next.
+description: Compose features/experiments/<folder>/handoff.md — the single document a developer/designer/PM reads to pick this feature up. Aggregates brief, chosen solution, candidate integrated prototype, reviews outcomes, DS deltas, gaps, known issues. Triggers — all applicable reviews exist and stage 11 is next.
 version: 0.1.0
 tags: [pipeline, stage-11, handoff, documentation]
 ---
@@ -33,12 +33,17 @@ Deferred lists.
 # Handoff — <feature name>
 
 - Slug: <slug>
-- Feature folder: features/<folder>/
-- Prototype: features/<folder>/prototype/index.html
+- Feature folder: features/experiments/<folder>/
+- Prototype: features/experiments/<folder>/prototype/index.html
+- Proposed product: features/main/index.html
+- Branch: feature/<folder>
 - Date: YYYY-MM-DD
 
 ## What was built
 <one-paragraph, from brief What + chosen solution>
+
+## Change proposed for main
+<summary of features/main/index.html compared with the Git branch main>
 
 ## Chosen solution
 <variant name and one-line sketch, from solutions.md>
@@ -66,7 +71,8 @@ Deferred lists.
 - ...
 
 ## How to run
-- Open features/<folder>/prototype/index.html in any modern browser.
+- Open features/main/index.html on this branch in any modern browser.
+- The dated prototype/index.html is the identical tested snapshot.
 - No build, no server.
 
 ## Links
@@ -91,7 +97,7 @@ Deferred lists.
 - See generic rules in `../../core/rules.md`.
 
 ### Outputs
-- Location: `features/<folder>/handoff.md`.
+- Location: `features/experiments/<folder>/handoff.md`.
 - Trace entry.
 - Without `VALIDATE: OK` the result is not shown to the user.
 

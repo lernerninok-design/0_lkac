@@ -1,21 +1,38 @@
-/* design-system/tokens.css
- *
- * Single source of truth for design tokens.
- * Starts empty. Tokens are added by the ds-extracting skill only,
- * each entry referencing the feature that introduced it.
- *
- * Convention:
- *   --<category>-<name>: <value>;  /* from features/<folder>/ */
- *
- * Categories: color, space, size, radius, shadow, font, motion, z.
+/* Selected variables from the Figma export for the welcome/auth page.
+ * Primitive values: figma-variables.json + figma-values-0/36/72.json.
+ * Auth-specific colors: features/main/references/welcome.png, 1440 × 750.
  */
+@font-face { font-family: Montserrat; src: url("font/Montserrat-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: Montserrat; src: url("font/Montserrat-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
 
 :root {
-  /* (empty) */
-}
+  --color-brand-700: #1c5fa6;
+  --color-accent-500: #3b82f6;
+  --color-grey-100: #e5e9f0;
+  --color-white: #fff; /* Figma grey/white; value from reference (export missing) */
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    /* (empty) */
-  }
+  --space-4: 4px;
+  --space-16: 16px;
+  --space-40: 40px;
+  --radius-12: 12px;
+  --radius-16: 16px;
+
+  --font-family-base: Montserrat, Arial, sans-serif;
+  --font-size-10: 10px;
+  --font-size-12: 12px;
+  --font-size-14: 14px;
+  --font-size-20: 20px;
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+
+  /* Page-specific values retained for exact visual fidelity. */
+  --auth-text: #292c30;
+  --auth-divider: #f5f6f9;
+  --auth-field-bg: #fcfcfc;
+  --auth-placeholder: #a5b0c2;
+  --auth-muted: #728198;
+  --auth-eye: #77869d;
+  --auth-check-border: #e0e7f1;
+  --auth-consent: #8997ad;
+  --auth-footer: #d6e2f0;
 }

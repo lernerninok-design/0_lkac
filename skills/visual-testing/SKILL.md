@@ -14,7 +14,8 @@ whatever misbehaves visually or interactively.
 
 Progress:
 - [ ] Step 0: `python scripts/preflight.py` → PREFLIGHT: OK
-- [ ] Step 1: Open `prototype/index.html` in the browser
+- [ ] Step 1: Confirm both HTML copies match; open the integrated
+              `features/main/index.html` in the browser
 - [ ] Step 2: Derive the flow to walk from `brief.md`
 - [ ] Step 3: Walk the flow, screenshotting each key view
 - [ ] Step 4: Poke edge cases surfaced by `03_states.md`
@@ -26,12 +27,14 @@ Progress:
 **Step 0.** Preflight gate.
 
 **Step 1.** Prefer the in-app Browser pane
-(`mcp__Claude_Browser__navigate` to a `file://` URL of the prototype).
+(`mcp__Claude_Browser__navigate` to a `file://` URL of the candidate).
 If unavailable, fall back to Chrome MCP. If neither is available, stop
-and report — no synthetic verdicts.
+and report — no synthetic verdicts. Ensure the dated snapshot matches
+the candidate before testing; report a mismatch for correction.
 
 **Step 2.** Read `brief.md` (What + Success criteria) and derive the
-minimal user story: 3–6 steps.
+minimal user story: 3–6 steps, including a critical existing product
+flow when this branch changes an accepted prototype.
 
 **Step 3.** Walk the story. At each step:
   - screenshot (`computer` action `screenshot`)
@@ -47,7 +50,7 @@ minimal user story: 3–6 steps.
 ```
 # Visual test — <slug>
 
-Prototype: prototype/index.html
+Prototype: features/main/index.html (same as dated snapshot)
 Browser: <in-app | chrome-mcp>
 Viewport: <WxH>
 Date: YYYY-MM-DD
@@ -77,7 +80,7 @@ Save screenshots in the same folder as the review, named
 - See generic rules in `../../core/rules.md`.
 
 ### Outputs
-- Location: `features/<folder>/reviews/04_visual-test.md` plus
+- Location: `features/experiments/<folder>/reviews/04_visual-test.md` plus
   screenshots in the same folder.
 - Trace entry.
 - Without `VALIDATE: OK` the result is not shown to the user.

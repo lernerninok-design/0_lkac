@@ -1,6 +1,6 @@
 ---
 name: brief-validating
-description: Check that features/<folder>/brief.md is complete enough to build a prototype from. Ask the user targeted questions to fill remaining TODO sections and get explicit sign-off before moving to solutions-exploring. Triggers — a freshly created brief.md, a "validate the brief" request, or the transition from stage 1 to stage 2 of the pipeline.
+description: Check that features/experiments/<folder>/brief.md is complete enough to build a prototype from. Ask the user targeted questions to fill remaining TODO sections and get explicit sign-off before moving to solutions-exploring. Triggers — a freshly created brief.md, a "validate the brief" request, or the transition from stage 1 to stage 2 of the pipeline.
 version: 0.1.0
 tags: [pipeline, stage-2, brief, validation]
 ---
@@ -66,7 +66,7 @@ proceed on ambiguous replies.
 - See generic rules in `../../core/rules.md`.
 
 ### Outputs
-- Location: `features/<folder>/brief.md` (edited in place).
+- Location: `features/experiments/<folder>/brief.md` (edited in place).
 - Trace entry noting stage 2 completion.
 - Without `VALIDATE: OK` the result is not shown to the user.
 

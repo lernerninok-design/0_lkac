@@ -1,7 +1,7 @@
 # WORKFLOW.md
 
 The pipeline that turns a raw feature brief into a working single-file HTML
-prototype pushed to git. Each stage is delegated to a matching skill in
+prototype and a local feature commit, with push after approval. Each stage is delegated to a matching skill in
 `skills/`. Do not skip stages. Do not merge stages.
 
 ## Step 0. Initialization (once per session)
@@ -11,37 +11,45 @@ prototype pushed to git. Each stage is delegated to a matching skill in
 
 ## Step 1. Feature start
 - User sends a raw brief into the chat.
-- Create the feature folder: `features/YYYY-MM-DD_<slug>/`.
+- Check that the working tree has no unrelated changes. Start from the
+  latest local `main`; create a unique `feature/YYYY-MM-DD_<slug>` branch
+  before writing any feature files. Do not write a hypothesis on `main`.
+- Create the feature folder: `features/experiments/YYYY-MM-DD_<slug>/` on that branch.
   - `<slug>` = short kebab-case name derived from the brief; confirm with
     the user if ambiguous.
 - Route to skill: **`brief-collecting`**.
-- Output: `features/<folder>/brief.md`.
+- Output: `features/experiments/<folder>/brief.md`.
 
 ## Step 2. Brief validation
 - Route to skill: **`brief-validating`**.
 - The skill checks that the brief has: goal, audience, success criteria,
   constraints, out-of-scope. Ask the user for anything missing.
 - Do NOT proceed to Step 3 without an explicit "ok" from the user.
-- Output: updated `features/<folder>/brief.md` + user confirmation.
+- Output: updated `features/experiments/<folder>/brief.md` + user confirmation.
 
 ## Step 3. Solutions exploration
 - Route to skill: **`solutions-exploring`**.
 - Generate 2–3 solution variants (Tree of Thoughts, limit 3 branches).
 - Present variants to the user. User picks one.
-- Output: `features/<folder>/solutions.md` with all variants and the
+- Output: `features/experiments/<folder>/solutions.md` with all variants and the
   chosen one marked.
 
 ## Step 4. Prototype build
 - Route to skill: **`prototype-building`**.
+- If `features/main/index.html` exists, use it as the starting product
+  state and integrate the chosen feature into it. For the first feature,
+  create the initial integrated product. Do not discard accepted behavior.
 - Load current state of `design-system/` (tokens.css, components/).
 - Assemble a single self-contained `index.html`: HTML + inline CSS +
   inline JS in one file. No external assets unless the user allows.
-- Output: `features/<folder>/prototype/index.html`.
+- Save the complete candidate to `features/main/index.html` on this
+  branch and its tested snapshot to `features/experiments/<folder>/prototype/index.html`.
+  These two files must contain the same tested candidate at handoff.
 
 ## Step 5. Task-fit self-check
 - Route to skill: **`taskfit-checking`**.
 - Compare the prototype against `brief.md` goal and success criteria.
-- Output: `features/<folder>/reviews/01_taskfit.md` with PASS/FAIL per
+- Output: `features/experiments/<folder>/reviews/01_taskfit.md` with PASS/FAIL per
   criterion and a list of gaps.
 
 ## Step 6. Design-system self-check
@@ -49,21 +57,23 @@ prototype pushed to git. Each stage is delegated to a matching skill in
 - List every visual/interactive primitive used in the prototype.
 - For each: either it maps to an existing token/component in
   `design-system/`, or it is flagged as a candidate for extraction.
-- Output: `features/<folder>/reviews/02_ds-check.md`.
+- Output: `features/experiments/<folder>/reviews/02_ds-check.md`.
 
 ## Step 7. States self-check
 - Route to skill: **`states-checking`**.
 - Enumerate states and edge cases: loading, empty, error, long text,
   overflow, keyboard focus, disabled, hover, active, small viewport.
 - For each state: is it handled in the prototype? If not, patch the
-  prototype or list as known gap.
-- Output: `features/<folder>/reviews/03_states.md`.
+  prototype or list as known gap. If patched, update both candidate and
+  dated snapshot identically before visual testing.
+- Output: `features/experiments/<folder>/reviews/03_states.md`.
 
 ## Step 8. Visual testing
 - Route to skill: **`visual-testing`**.
-- Open the prototype in the browser (Chrome MCP or in-app Browser pane).
+- Open the candidate `features/main/index.html` in the browser
+  (Chrome MCP or in-app Browser pane), including the existing product flow.
 - Interact with the primary flow. Screenshot key views.
-- Output: `features/<folder>/reviews/04_visual-test.md` + screenshots in
+- Output: `features/experiments/<folder>/reviews/04_visual-test.md` + screenshots in
   the same folder.
 
 ## Step 9. Responsive adaptation (optional, on request)
@@ -71,8 +81,9 @@ prototype pushed to git. Each stage is delegated to a matching skill in
   mobile", "responsive", etc.
 - Route to skill: **`responsive-adapting`**.
 - Extend the same `prototype/index.html` with responsive rules; retest
-  in a mobile viewport in the browser.
-- Output: updated `index.html` + `reviews/05_responsive.md`.
+  in a mobile viewport in the browser. Keep `features/main/index.html`
+  and the dated snapshot identical.
+- Output: updated HTML files + `reviews/05_responsive.md`.
 
 ## Step 10. Design-system extraction
 - Route to skill: **`ds-extracting`**.
@@ -85,20 +96,29 @@ prototype pushed to git. Each stage is delegated to a matching skill in
 
 ## Step 11. Handoff
 - Route to skill: **`handoff-writing`**.
-- Assemble `features/<folder>/handoff.md`:
+- Assemble `features/experiments/<folder>/handoff.md`:
   - what was built
   - which DS tokens/components were used and which were newly extracted
   - unresolved gaps and known issues
   - links to reviews
-- Output: `features/<folder>/handoff.md`.
+- Include the change in `features/main/index.html` against `main`,
+  the branch name, and what will enter `main` if approved.
+- Output: `features/experiments/<folder>/handoff.md`.
 
 ## Step 12. Commit and push
 - Route to skill: **`git-pushing`**.
-- Create branch `feature/<slug>` from `main`.
-- Commit everything created/changed for this feature and any DS updates.
-- Push to `origin`.
-- Open PR (do not merge — user's decision).
-- Output: branch pushed, PR URL reported to the user.
+- Confirm the feature branch was created at Step 1 and the candidate
+  `features/main/index.html` matches the tested dated snapshot.
+- Commit only this feature's dated folder, its candidate product prototype
+  and any approved DS updates on the feature branch; never commit the
+  hypothesis on `main`.
+- Show the diff and commit locally. Request explicit confirmation before
+  pushing to `origin` and opening a PR into `main`.
+- Never merge or delete the branch automatically. After the user approves
+  a PR merge, `main` becomes the new accepted version; future branches
+  start from that updated base. Preserve rejected branches as history;
+  ensure GitHub's automatic branch deletion is disabled before merging.
+- Output: local commit; after push approval, branch and PR URL.
 
 ## Gates
 - Each skill has its own `scripts/preflight.py` (opening gate) and
