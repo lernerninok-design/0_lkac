@@ -71,8 +71,11 @@ in `skills/`. Do not skip stages. Do not merge stages.
 
 ## Step 8. Visual testing
 - Route to skill: **`visual-testing`**.
-- Open the candidate `features/main/index.html` in the browser
+- Start a local HTTP server from the project root and open the candidate at
+  `http://localhost:<port>/features/main/index.html` in the browser
   (Chrome MCP or in-app Browser pane), including the existing product flow.
+  Apply the same HTTP URL pattern to every HTML prototype page; do not use
+  `file://` URLs.
 - Interact with the primary flow. Screenshot key views.
 - Output: `features/experiments/<folder>/reviews/04_visual-test.md` + screenshots in
   the same folder.
