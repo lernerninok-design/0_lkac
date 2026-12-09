@@ -14,19 +14,37 @@
       },
       "markup": "components/auth-field.html",
       "styles": "components/auth.css",
-      "assets": ["assets/field-error-info.svg"],
+      "assets": [
+        "assets/field-error-info.svg"
+      ],
       "states": {
         "default": "Нейтральный фон и контур; ввод и фокус сохраняют этот вид.",
         "value": "Заполненное поле показывает кнопку очистки; пароль также показывает переключатель видимости.",
         "error": "Тот же фон, красный контур и хелпер с иконкой под полем."
       },
-      "selectors": [".ds-auth-field", ".ds-auth-field__control", ".ds-auth-field__input", ".ds-auth-field__password", ".ds-auth-field__clear", ".ds-auth-field__error"],
-      "tokenRefs": ["--auth-field-bg", "--color-grey-100", "--color-error-border", "--color-error-text", "--radius-12"]
+      "selectors": [
+        ".ds-auth-field",
+        ".ds-auth-field__control",
+        ".ds-auth-field__input",
+        ".ds-auth-field__password",
+        ".ds-auth-field__clear",
+        ".ds-auth-field__error"
+      ],
+      "tokenRefs": [
+        "--auth-field-bg",
+        "--color-grey-100",
+        "--color-error-border",
+        "--color-error-text",
+        "--radius-12"
+      ]
     },
     {
       "id": "auth-checkbox",
       "name": "Согласие с условиями",
-      "figma": {"checkbox": "2394:1797", "text": "2394:2354"},
+      "figma": {
+        "checkbox": "2394:1797",
+        "text": "2394:2354"
+      },
       "markup": "components/auth-checkbox.html",
       "styles": "components/auth.css",
       "states": {
@@ -34,13 +52,23 @@
         "checked": "Акцентная заливка и белая отметка.",
         "error": "Красный контур при попытке отправки без согласия; дополнительного текста нет."
       },
-      "selectors": [".ds-auth-checkbox", ".ds-auth-checkbox__box", ".ds-auth-checkbox__text"],
-      "tokenRefs": ["--auth-check-border", "--color-accent-500", "--color-error-border"]
+      "selectors": [
+        ".ds-auth-checkbox",
+        ".ds-auth-checkbox__box",
+        ".ds-auth-checkbox__text"
+      ],
+      "tokenRefs": [
+        "--auth-check-border",
+        "--color-accent-500",
+        "--color-error-border"
+      ]
     },
     {
       "id": "auth-button",
       "name": "Основная кнопка входа",
-      "figma": {"component": "2399:7355"},
+      "figma": {
+        "component": "2399:7355"
+      },
       "markup": "components/auth-button.html",
       "styles": "components/auth.css",
       "states": {
@@ -48,21 +76,252 @@
         "hover": "Лёгкое затемнение.",
         "active": "Дополнительное затемнение."
       },
-      "selectors": [".ds-auth-button"],
-      "tokenRefs": ["--color-accent-500", "--color-white", "--radius-12"]
+      "selectors": [
+        ".ds-auth-button"
+      ],
+      "tokenRefs": [
+        "--color-accent-500",
+        "--color-white",
+        "--radius-12"
+      ]
     },
     {
       "id": "auth-link",
       "name": "Не помню пароль",
-      "figma": {"component": "2428:2299"},
+      "figma": {
+        "component": "2428:2299"
+      },
       "markup": "components/auth-link.html",
       "styles": "components/auth.css",
       "states": {
         "default": "Montserrat Medium, вторичный цвет.",
         "hover": "Подчёркивание."
       },
-      "selectors": [".ds-auth-link"],
-      "tokenRefs": ["--auth-muted", "--font-weight-medium"]
+      "selectors": [
+        ".ds-auth-link"
+      ],
+      "tokenRefs": [
+        "--auth-muted",
+        "--font-weight-medium"
+      ]
+    },
+    {
+      "id": "sidebar-button",
+      "approval": "user-approved reference, 2026-12-09",
+      "name": "sidebar button",
+      "figmaFile": "dVKm2v7y5mG1urRCfkYXf4",
+      "figma": {
+        "componentSet": "87780:1060",
+        "first-active": "87780:1061",
+        "first-default": "87780:1066",
+        "first-hover": "87805:3327",
+        "secondary-active": "87780:1071",
+        "secondary-default": "87780:1076",
+        "secondary-hover": "87805:3332"
+      },
+      "markup": "components/sidebar.html",
+      "styles": "components/sidebar.css",
+      "states": {
+        "default": "Прозрачный фон; иконка #737e90; текст Montserrat Medium через typography/body/S medium/Weight.",
+        "hover": "Фон #f8f9fc из Figma hover-варианта.",
+        "active": "Первый уровень: фон #f5f6fa, иконка #1f2226, текст Montserrat SemiBold через typography/button/S/Weight. Второй уровень: фон #f5f6fa, цвет текста #1f2226, вес остаётся Medium через typography/body/S medium/Weight.",
+        "pressed": "Временный фон #e5e9f0, затем сохраняется active."
+      },
+      "selectors": [
+        ".ds-sidebar__item",
+        ".ds-sidebar__item[data-selected=\"true\"]",
+        ".ds-sidebar__item:hover",
+        ".ds-sidebar__item:active",
+        ".ds-sidebar__subitem"
+      ],
+      "tokenRefs": [
+        "--radius-12",
+        "--sidebar-active-bg",
+        "--sidebar-hover-bg",
+        "--sidebar-pressed-bg",
+        "--sidebar-submenu-text",
+        "--sidebar-text",
+        "--typography-body-s-medium-weight",
+        "--typography-button-s-weight"
+      ],
+      "assets": [
+        "assets/sidebar/performance-active.svg",
+        "assets/sidebar/calendar-active.svg",
+        "assets/sidebar/consultations-active.svg",
+        "assets/sidebar/bookmarks-active.svg",
+        "assets/sidebar/news-active.svg",
+        "assets/sidebar/library-active.svg",
+        "assets/sidebar/chat-active.svg",
+        "assets/sidebar/support-active.svg",
+        "assets/sidebar/verified-check-default.svg"
+      ]
+    },
+    {
+      "id": "mobile-app-promo",
+      "approval": "user-approved reference, 2026-12-09",
+      "name": "mobile app promo",
+      "figmaFile": "dVKm2v7y5mG1urRCfkYXf4",
+      "figma": {
+        "componentSet": "87806:3331",
+        "default": "87780:1050",
+        "hover": "87806:3326"
+      },
+      "markup": "components/sidebar.html",
+      "styles": "components/sidebar.css",
+      "assets": [
+        "assets/sidebar/phone.png"
+      ],
+      "states": {
+        "default": "Акцентный текст и видимое за пределами плашки изображение телефона.",
+        "hover": "Текст #60a5fa, привязан к colors/text/sidebar-promo-hover.",
+        "pressed": "Временное изменение фона при нажатии."
+      },
+      "selectors": [
+        ".ds-sidebar__promo",
+        ".ds-sidebar__promo:hover",
+        ".ds-sidebar__phone",
+        ".ds-sidebar__smartphone"
+      ],
+      "tokenRefs": [
+        "--sidebar-promo-bg",
+        "--color-accent-500",
+        "--sidebar-promo-hover-text",
+        "--radius-12"
+      ]
+    },
+    {
+      "id": "sidebar-logo",
+      "approval": "user-approved reference, 2026-12-09",
+      "name": "logo",
+      "figmaFile": "dVKm2v7y5mG1urRCfkYXf4",
+      "figma": {
+        "componentSet": "87780:1055",
+        "text-icon": "87780:1056",
+        "icon": "87780:1058"
+      },
+      "markup": "components/sidebar.html",
+      "styles": "components/sidebar.css",
+      "assets": [
+        "assets/sidebar/logo.svg",
+        "assets/sidebar/logo-icon.svg"
+      ],
+      "states": {
+        "text-icon": "Широкий сайдбар, 156.6 × 36 px.",
+        "icon": "Узкий сайдбар, 43 × 36 px."
+      },
+      "selectors": [
+        ".ds-sidebar__logo"
+      ],
+      "tokenRefs": []
+    },
+    {
+      "id": "bonus",
+      "name": "bonus",
+      "figmaFile": "dVKm2v7y5mG1urRCfkYXf4",
+      "figma": {
+        "component": "87780:738",
+        "componentKey": "969d6100710060e6dadc344065575899bb2deb7f",
+        "chevron": "87780:745"
+      },
+      "markup": "components/bonus.html",
+      "styles": "components/bonus.css",
+      "assets": [
+        "assets/bonus/01.png",
+        "assets/bonus/02.png",
+        "assets/bonus/03.png",
+        "assets/bonus/chevron-right.svg"
+      ],
+      "imageResolution": "01/02/03: 164 × 164 px source, 82 × 82 px rendered (2×)",
+      "states": {
+        "default": "Иконка 82 × 82 px, отступы по 40 px, промежуток 16 px; заголовок Montserrat SemiBold 16/20, действие Medium 14/19 и шеврон 20 px. Текст и иконка заменяются для трёх карточек.",
+        "hover": "Текст действия становится основным; локальная интерактивная адаптация, отдельного Figma-варианта нет."
+      },
+      "selectors": [
+        ".ds-bonus",
+        ".ds-bonus__icon",
+        ".ds-bonus__details",
+        ".ds-bonus__title",
+        ".ds-bonus__action",
+        ".ds-bonus__chevron"
+      ],
+      "tokenRefs": [
+        "--space-4",
+        "--space-8",
+        "--space-16",
+        "--space-40",
+        "--color-text-primary",
+        "--color-text-secondary",
+        "--color-accent-500",
+        "--font-family-base",
+        "--typography-button-s-weight",
+        "--typography-body-s-medium-weight"
+      ]
+    },
+    {
+      "id": "sidebar",
+      "approval": "user-approved reference, 2026-12-09",
+      "name": "sidebar",
+      "figmaFile": "dVKm2v7y5mG1urRCfkYXf4",
+      "figma": {
+        "componentSet": "87780:1081",
+        "close": "87780:1082",
+        "open": "87780:1102",
+        "hidden": "87780:1126",
+        "chevron-up": "87652:14"
+      },
+      "markup": "components/sidebar.html",
+      "styles": "components/sidebar.css",
+      "assets": [
+        "assets/sidebar/bookmarks-active.svg",
+        "assets/sidebar/bookmarks.svg",
+        "assets/sidebar/calendar-active.svg",
+        "assets/sidebar/calendar.svg",
+        "assets/sidebar/chat-active.svg",
+        "assets/sidebar/chat.svg",
+        "assets/sidebar/chevron-16.svg",
+        "assets/sidebar/chevron-up.svg",
+        "assets/sidebar/collapse.svg",
+        "assets/sidebar/consultations-active.svg",
+        "assets/sidebar/consultations.svg",
+        "assets/sidebar/library-active.svg",
+        "assets/sidebar/library.svg",
+        "assets/sidebar/logo-icon.svg",
+        "assets/sidebar/logo.svg",
+        "assets/sidebar/news-active.svg",
+        "assets/sidebar/news.svg",
+        "assets/sidebar/performance-active.svg",
+        "assets/sidebar/performance.svg",
+        "assets/sidebar/phone.png",
+        "assets/sidebar/smartphone.svg",
+        "assets/sidebar/support-active.svg",
+        "assets/sidebar/support.svg",
+        "assets/sidebar/verified-check-default.svg",
+        "assets/sidebar/verified-check.svg"
+      ],
+      "states": {
+        "close": "Ширина 240 px, внешние отступы по spacing/16, подменю «Мое обучение» закрыто.",
+        "open": "Ширина 240 px, внешние отступы по spacing/16; три пункта на белом фоне, отступ сверху spacing/12, текст #737e90; шеврон вверх из Linear chevron up/Size=16.",
+        "hidden": "Ширина 60 px, верхний отступ spacing/16, боковые отступы 8 px; только иконки."
+      },
+      "selectors": [
+        ".ds-sidebar",
+        ".ds-sidebar[data-sidebar-state=\"collapsed\"]",
+        ".ds-sidebar__collapse-btn",
+        ".ds-sidebar__submenu"
+      ],
+      "tokenRefs": [
+        "--radius-12",
+        "--sidebar-active-bg",
+        "--sidebar-hover-bg",
+        "--sidebar-promo-bg",
+        "--sidebar-promo-hover-text",
+        "--sidebar-submenu-text",
+        "--sidebar-text",
+        "--space-12",
+        "--space-16",
+        "--typography-body-s-medium-weight",
+        "--typography-button-s-weight"
+      ]
     }
   ]
 }
