@@ -13,6 +13,11 @@
   --color-white: #fff; /* Figma grey/white; value from reference (export missing) */
   --color-text-primary: #1f2226; /* Figma colors/text/primary */
   --color-text-secondary: #737e90; /* Figma colors/text/secondary */
+  /* Events: local values from the user-provided export and screenshot; Figma mapping pending. */
+  --color-background-primary: #f5f6fa;
+  --color-background-secondary: #f0f6fe;
+  --color-background-brand: #1c5fa6;
+  --color-border-tertiary: #c1c8d4;
 
   --space-4: 4px;
   --space-8: 8px;
@@ -20,6 +25,7 @@
   --space-16: 16px;
   --space-24: 24px;
   --space-40: 40px;
+  --radius-8: 8px;
   --radius-12: 12px;
   --radius-16: 16px;
 

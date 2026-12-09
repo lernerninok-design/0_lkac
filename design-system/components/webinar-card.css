@@ -1,0 +1,7 @@
+.ds-webinar-card{width:100%;height:249px;padding:4px;border-radius:var(--radius-16);background:var(--color-white);display:grid;grid-template-columns:minmax(0,1fr) 192px;gap:16px;overflow:hidden}
+.ds-webinar-card__content{min-width:0;padding:16px 4px 16px 16px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:12px}
+.ds-webinar-card__tags{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.ds-webinar-card__copy{width:100%;min-width:0;display:flex;flex-direction:column;gap:4px}
+.ds-webinar-card__title{margin:0;color:var(--color-text-primary);font:var(--typography-button-s-weight) 18px/24px var(--font-family-base)}
+.ds-webinar-card__description{margin:0;color:var(--color-text-secondary);font:400 14px/20px var(--font-family-base)}
+.ds-webinar-card__image{display:block;width:192px;height:235px;object-fit:cover;border-radius:12px}

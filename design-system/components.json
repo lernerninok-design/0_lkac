@@ -323,6 +323,148 @@
         "--typography-body-s-medium-weight",
         "--typography-button-s-weight"
       ]
+    },
+    {
+      "id": "event-chip",
+      "name": "events chip",
+      "source": "user-provided events HTML/CSS and screenshot; Figma mapping pending",
+      "status": "local-derived",
+      "markup": "components/event-chip.html",
+      "styles": "components/event-chip.css",
+      "assets": [
+        "assets/events/video-library.svg",
+        "assets/events/calendar.svg"
+      ],
+      "states": {
+        "default": "24 px high, soft gray background, 12/16 Medium text; optional leading 16 px icon."
+      },
+      "selectors": [
+        ".ds-event-chip",
+        ".ds-event-chip__icon"
+      ],
+      "tokenRefs": [
+        "--color-background-primary",
+        "--color-text-secondary",
+        "--radius-8",
+        "--typography-body-s-medium-weight"
+      ]
+    },
+    {
+      "id": "event-button",
+      "name": "events registration button S",
+      "source": "user-provided events HTML/CSS and screenshot; Figma mapping pending",
+      "status": "local-derived",
+      "markup": "components/event-button.html",
+      "styles": "components/event-button.css",
+      "states": {
+        "default": "36 px high, soft blue background, blue 14/16 SemiBold label.",
+        "hover": "Local derived lighter blue background.",
+        "active": "Local derived pressed background."
+      },
+      "selectors": [
+        ".ds-event-button"
+      ],
+      "tokenRefs": [
+        "--color-background-secondary",
+        "--color-accent-500",
+        "--radius-12",
+        "--typography-button-s-weight"
+      ]
+    },
+    {
+      "id": "webinar-card",
+      "name": "webinar card",
+      "source": "user-provided events HTML/CSS and screenshot; Figma mapping pending",
+      "status": "local-derived",
+      "markup": "components/webinar-card.html",
+      "styles": "components/webinar-card.css",
+      "dependencies": [
+        "event-chip",
+        "event-button"
+      ],
+      "assets": [
+        "assets/events/webinar-1.png",
+        "assets/events/webinar-2.png"
+      ],
+      "states": {
+        "default": "540 × 249 px card at reference width; content slots for title, description and image; instances share one template."
+      },
+      "selectors": [
+        ".ds-webinar-card",
+        ".ds-webinar-card__content",
+        ".ds-webinar-card__tags",
+        ".ds-webinar-card__copy",
+        ".ds-webinar-card__image"
+      ],
+      "tokenRefs": [
+        "--color-white",
+        "--color-text-primary",
+        "--color-text-secondary",
+        "--radius-16",
+        "--typography-button-s-weight"
+      ]
+    },
+    {
+      "id": "program-button",
+      "name": "program primary button M",
+      "source": "user-provided recommendations HTML/CSS and screenshot; Figma mapping pending",
+      "status": "local-derived",
+      "markup": "components/program-button.html",
+      "styles": "components/program-button.css",
+      "states": {
+        "default": "44 px high, blue filled, white 14/16 SemiBold label",
+        "hover": "local derived lighter blue",
+        "active": "local derived darker blue"
+      },
+      "selectors": [
+        ".ds-program-button"
+      ],
+      "tokenRefs": [
+        "--color-white",
+        "--radius-12",
+        "--typography-button-s-weight",
+        "--color-background-brand"
+      ]
+    },
+    {
+      "id": "program-card",
+      "name": "recommended program card",
+      "source": "user-provided recommendations HTML/CSS and screenshot; Figma mapping pending",
+      "status": "local-derived",
+      "markup": "components/program-card.html",
+      "styles": "components/program-card.css",
+      "dependencies": [
+        "event-chip",
+        "program-button"
+      ],
+      "assets": [
+        "assets/programs/program-1.png",
+        "assets/programs/program-2.png",
+        "assets/programs/program-3.png",
+        "assets/programs/heart.svg",
+        "assets/programs/clock.svg",
+        "assets/programs/calendar.svg",
+        "assets/programs/users.svg"
+      ],
+      "states": {
+        "default": "355 × 439 px at reference width; image and copy are instance data",
+        "favorite": "local toggle with aria-pressed",
+        "solid category": "White category chip on darker photos; default remains 50% white on lighter photos."
+      },
+      "selectors": [
+        ".ds-program-card",
+        ".ds-program-card__media",
+        ".ds-program-card__body",
+        ".ds-program-card__category--solid"
+      ],
+      "tokenRefs": [
+        "--color-white",
+        "--color-text-primary",
+        "--color-text-secondary",
+        "--radius-16",
+        "--radius-12",
+        "--radius-8"
+      ]
     }
   ]
 }
