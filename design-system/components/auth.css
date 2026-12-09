@@ -4,6 +4,7 @@
 .ds-auth-field__control { display: block; width: 344px; height: 44px; padding: 0 15px; border: 1px solid var(--color-grey-100); border-radius: var(--radius-12); background: var(--auth-field-bg); color: var(--auth-text); font: inherit; font-size: var(--font-size-14); outline: none; }
 .ds-auth-field__control::placeholder { color: var(--auth-placeholder); opacity: 1; }
 .ds-auth-field__control:focus-visible { border-color: var(--color-grey-100); box-shadow: none; }
+.ds-auth-field__control:-webkit-autofill, .ds-auth-field__control:-webkit-autofill:hover, .ds-auth-field__control:-webkit-autofill:focus { -webkit-box-shadow: 0 0 0 1000px var(--auth-field-bg) inset; -webkit-text-fill-color: var(--auth-text); caret-color: var(--auth-text); }
 .ds-auth-field__input, .ds-auth-field__password { position: relative; width: 344px; }
 .ds-auth-field__input .ds-auth-field__control { padding-right: 48px; }
 .ds-auth-field__password .ds-auth-field__control { padding-right: 80px; }
@@ -28,8 +29,8 @@
 /* Figma text field / state=error; semantic error tokens from the DS export. */
 .ds-auth-field__control[aria-invalid="true"] { border-color: var(--color-error-border); background: var(--auth-field-bg); }
 .ds-auth-field__control[aria-invalid="true"]:focus-visible { border-color: var(--color-error-border); box-shadow: none; }
-.ds-auth-field__error { display: flex; align-items: center; gap: 4px; min-height: 19px; margin: 4px 0 0; color: var(--color-error-text); font-size: var(--font-size-14); line-height: 19px; }
+.ds-auth-field__error { display: flex; align-items: center; gap: 4px; min-height: 17px; margin: 4px 0 0; color: var(--color-error-text); font-size: var(--font-size-12); line-height: 17px; }
 .ds-auth-field__error[hidden] { display: none; }
-.ds-auth-field__error svg, .ds-auth-field__error img { display: block; width: 16px; height: 16px; flex: 0 0 16px; }
-.ds-auth-checkbox__box[aria-invalid="true"] { border-color: var(--color-error-border); background: var(--color-error-bg); }
+.ds-auth-field__error svg, .ds-auth-field__error img { display: block; width: 12px; height: 12px; flex: 0 0 12px; }
+.ds-auth-checkbox__box[aria-invalid="true"] { border-color: var(--color-error-border); background: #fff; }
 

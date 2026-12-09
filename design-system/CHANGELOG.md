@@ -35,6 +35,13 @@
 - Added guidelines: использовать набор вместе с токенами, SVG/PNG-ассетами и всеми состояниями из `components.json`.
 - Notes: пользователь подтвердил итоговую версию после корректировок. Записи об ошибках и причинах сохранены в `skills/reference-page-building/memory/error_log.md`. Публикация библиотеки Figma и GitHub не выполнялась.
 
+## 2026-12-09 — Размер хелпера поля и контур чекбокса
+- Source: features/experiments/2026-12-08_auth-reference/
+- Added tokens: —
+- Added components: обновлены `auth-field` и `auth-checkbox`.
+- Added guidelines: —
+- Notes: Хелпер любого поля — Montserrat Regular 12 px / 17 px, иконка 12 × 12 px; в Figma обновлены оба варианта `Helper text`. При ошибке у пустого чекбокса краснеет только контур. Поле сохраняет нейтральный фон при автозаполнении.
+
 ## 2026-12-08 — Interactive auth controls and local catalog
 - Source: features/experiments/2026-12-08_auth-reference/
 - Added tokens: spacing 8 and 24 from indexed Figma variables.

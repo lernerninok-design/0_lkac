@@ -59,6 +59,7 @@
 .ds-auth-field__control { display: block; width: 344px; height: 44px; padding: 0 15px; border: 1px solid var(--color-grey-100); border-radius: var(--radius-12); background: var(--auth-field-bg); color: var(--auth-text); font: inherit; font-size: var(--font-size-14); outline: none; }
 .ds-auth-field__control::placeholder { color: var(--auth-placeholder); opacity: 1; }
 .ds-auth-field__control:focus-visible { border-color: var(--color-grey-100); box-shadow: none; }
+.ds-auth-field__control:-webkit-autofill, .ds-auth-field__control:-webkit-autofill:hover, .ds-auth-field__control:-webkit-autofill:focus { -webkit-box-shadow: 0 0 0 1000px var(--auth-field-bg) inset; -webkit-text-fill-color: var(--auth-text); caret-color: var(--auth-text); }
 .ds-auth-field__input, .ds-auth-field__password { position: relative; width: 344px; }
 .ds-auth-field__input .ds-auth-field__control { padding-right: 48px; }
 .ds-auth-field__password .ds-auth-field__control { padding-right: 80px; }
@@ -83,10 +84,10 @@
 /* Figma text field / state=error; semantic error tokens from the DS export. */
 .ds-auth-field__control[aria-invalid="true"] { border-color: var(--color-error-border); background: var(--auth-field-bg); }
 .ds-auth-field__control[aria-invalid="true"]:focus-visible { border-color: var(--color-error-border); box-shadow: none; }
-.ds-auth-field__error { display: flex; align-items: center; gap: 4px; min-height: 19px; margin: 4px 0 0; color: var(--color-error-text); font-size: var(--font-size-14); line-height: 19px; }
+.ds-auth-field__error { display: flex; align-items: center; gap: 4px; min-height: 17px; margin: 4px 0 0; color: var(--color-error-text); font-size: var(--font-size-12); line-height: 17px; }
 .ds-auth-field__error[hidden] { display: none; }
-.ds-auth-field__error svg, .ds-auth-field__error img { display: block; width: 16px; height: 16px; flex: 0 0 16px; }
-.ds-auth-checkbox__box[aria-invalid="true"] { border-color: var(--color-error-border); background: var(--color-error-bg); }
+.ds-auth-field__error svg, .ds-auth-field__error img { display: block; width: 12px; height: 12px; flex: 0 0 12px; }
+.ds-auth-checkbox__box[aria-invalid="true"] { border-color: var(--color-error-border); background: #fff; }
 
 
     * { box-sizing: border-box; }
@@ -107,6 +108,8 @@
     .support strong { font-weight: var(--font-weight-semibold); }
     .support p { margin: var(--space-8) 0 0; }
     .auth-card__form { padding: var(--space-40); }
+    .auth-card__choices { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-16); padding: var(--space-40); }
+    .auth-card__choices[hidden] { display: none; }
     .password-group { margin-top: var(--space-16); }
     .forgot-wrap { height: 16px; margin-top: 6px; line-height: 16px; }
     .forgot-wrap .ds-auth-link { vertical-align: top; }
@@ -141,13 +144,13 @@
         <div class="support"><strong>Возникли проблемы?</strong><p>Телефон технической поддержки<br><strong>8 (800) 707 52 87</strong> (многоканальный)</p></div>
       </div>
       <form class="auth-card__form" id="login-form" novalidate>
-        <label class="ds-auth-field" for="email"><span class="ds-auth-field__label">Логин</span><div class="ds-auth-field__input"><input class="ds-auth-field__control" id="email" name="email" type="email" placeholder="test@example.com" autocomplete="username" required aria-describedby="email-error"><button class="ds-auth-field__clear" id="clear-email" type="button" aria-label="Очистить логин" hidden><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></div><span class="ds-auth-field__error" id="email-error" hidden><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <label class="ds-auth-field" for="email"><span class="ds-auth-field__label">Логин</span><div class="ds-auth-field__input"><input class="ds-auth-field__control" id="email" name="email" type="email" placeholder="demo@example.com" autocomplete="username" required aria-describedby="email-error"><button class="ds-auth-field__clear" id="clear-email" type="button" aria-label="Очистить логин" hidden><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></div><span class="ds-auth-field__error" id="email-error" hidden><svg width="12" height="12" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g>
 <path d="M8 11.3333V7.33333M7.99997 5.66667H8.00003M14.6667 8C14.6667 11.6819 11.6819 14.6667 8 14.6667C4.3181 14.6667 1.33333 11.6819 1.33333 8C1.33333 4.3181 4.3181 1.33333 8 1.33333C11.6819 1.33333 14.6667 4.3181 14.6667 8Z" stroke-width="1.2" stroke-linecap="round" stroke="#EF4444"/>
 </g>
 </svg>
 <span class="ds-auth-field__error-text">Введите логин.</span></span></label>
-        <div class="password-group"><label class="ds-auth-field" for="password"><span class="ds-auth-field__label">Пароль</span></label><div class="ds-auth-field__password"><input class="ds-auth-field__control" id="password" name="password" type="password" autocomplete="current-password" required aria-describedby="password-error"><button class="ds-auth-field__clear" id="clear-password" type="button" aria-label="Очистить пароль" hidden><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><button class="ds-auth-field__eye" id="toggle-password" type="button" aria-label="Показать пароль" aria-pressed="false"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M1 10s3.2-7 9-7 9 7 9 7-3.2 7-9 7-9-7-9-7Z" stroke="currentColor"/><circle cx="10" cy="10" r="2.5" stroke="currentColor"/></svg></button></div><p class="ds-auth-field__error" id="password-error" hidden><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <div class="password-group"><label class="ds-auth-field" for="password"><span class="ds-auth-field__label">Пароль</span></label><div class="ds-auth-field__password"><input class="ds-auth-field__control" id="password" name="password" type="password" autocomplete="current-password" required aria-describedby="password-error"><button class="ds-auth-field__clear" id="clear-password" type="button" aria-label="Очистить пароль" hidden><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><button class="ds-auth-field__eye" id="toggle-password" type="button" aria-label="Показать пароль" aria-pressed="false"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M1 10s3.2-7 9-7 9 7 9 7-3.2 7-9 7-9-7-9-7Z" stroke="currentColor"/><circle cx="10" cy="10" r="2.5" stroke="currentColor"/></svg></button></div><p class="ds-auth-field__error" id="password-error" hidden><svg width="12" height="12" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g>
 <path d="M8 11.3333V7.33333M7.99997 5.66667H8.00003M14.6667 8C14.6667 11.6819 11.6819 14.6667 8 14.6667C4.3181 14.6667 1.33333 11.6819 1.33333 8C1.33333 4.3181 4.3181 1.33333 8 1.33333C11.6819 1.33333 14.6667 4.3181 14.6667 8Z" stroke-width="1.2" stroke-linecap="round" stroke="#EF4444"/>
 </g>
@@ -158,6 +161,10 @@
         <button class="ds-auth-button" type="submit">Войти</button>
         <p class="auth-status" id="auth-status" role="status" aria-live="polite"></p>
       </form>
+      <div class="auth-card__choices" id="auth-choices" role="group" aria-label="Выберите путь" hidden>
+        <button class="ds-auth-button" type="button">Новый пользователь</button>
+        <button class="ds-auth-button" type="button">Уже прохожу курс</button>
+      </div>
     </section>
     <footer class="footer">АНО "Национальный исследовательский университет дополнительного образования"<br>и профессионального обучения имени К.Д. Ушинского" © 2026</footer>
   </main>
@@ -168,6 +175,8 @@
     const consent = form.elements.consent;
     const toggle = document.getElementById('toggle-password');
     const status = document.getElementById('auth-status');
+    const card = document.querySelector('.auth-card');
+    const choices = document.getElementById('auth-choices');
     const messages = {
       email: document.getElementById('email-error'),
       password: document.getElementById('password-error')
@@ -222,8 +231,8 @@
       if (!email.value.trim()) {
         setError(email, 'Введите логин.');
         firstInvalid = email;
-      } else if (email.value.trim() !== 'test@example.com') {
-        setError(email, 'Неверный логин.');
+      } else if (email.value.trim() !== 'demo@example.com') {
+        setError(email, 'Неверный логин');
         firstInvalid = email;
       } else {
         setError(email, '');
@@ -231,10 +240,6 @@
       if (!password.value) {
         setError(password, 'Введите пароль.');
         firstInvalid ||= password;
-      } else if (!firstInvalid && consent.checked) {
-        // Серверной авторизации нет: пароль в прототипе не подтверждается.
-        setError(password, 'Неверный пароль.');
-        firstInvalid = password;
       } else {
         setError(password, '');
       }
@@ -244,7 +249,14 @@
       } else {
         setError(consent, '');
       }
-      firstInvalid?.focus();
+      if (firstInvalid) {
+        firstInvalid.focus();
+        return;
+      }
+      card.style.height = `${card.getBoundingClientRect().height}px`;
+      form.hidden = true;
+      choices.hidden = false;
+      choices.querySelector('button').focus();
     });
   </script>
 </body>
