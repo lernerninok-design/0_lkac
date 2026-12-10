@@ -29,21 +29,13 @@ Communication style:
   `design-system/` is the local code cache: `components.json` indexes states
   and Figma nodes; copy markup/CSS from `components/` and `tokens.css`.
   Check the live Figma component before importing or changing a state.
-- **Features consume the design system.** Reuse an exact Figma match via the
-  local cache. If a component is missing, tell the user. For a missing state
-  of an existing component, notify the user, derive it from existing Figma
-  conventions, add it in Figma, then synchronize local code and JSON.
-- **Approved product:** `features/main/index.html` on `main` is the
-  single runnable, accepted prototype. It appears after the first approved
-  feature is merged; never put an empty placeholder HTML there.
-- **Feature history:** `features/experiments/YYYY-MM-DD_<slug>/` keeps
-  briefs, reviews and prototype snapshots. Each published hypothesis has
-  its own GitHub branch; rejected ones never enter `main`.
-- **Every feature, including the first, is a hypothesis:** name a separate
-  `feature/YYYY-MM-DD_<slug>` branch before drafting the brief. Save the work
-  in the local project folder and propose an integrated
-  `features/main/index.html`. Only a user-approved PR merge changes the
-  accepted version on GitHub.
+- **Features consume the design system.** Reuse a verified Figma match via
+  the local cache; see [design-system ownership](knowledge/design-system.md#design-system-ownership).
+- **Product pages:** the actual HTML files in features/main/ are the
+  integrated product. Their publication target is defined in §10.
+- **Task history:** each page task or explicit hypothesis has one dated
+  folder under features/experiments/ for its brief, reviews and snapshot.
+  A dated folder is a record, not a reason to create a Git branch.
 - **One page task, one branch and folder.** Visual corrections, component
   replacements and state changes for that page update the same files; they
   never start a new task or branch. Patch affected regions rather than
@@ -55,7 +47,7 @@ Each feature is a folder `features/experiments/YYYY-MM-DD_<slug>/` with:
 - `brief.md` — task, goal, audience, success criteria, constraints
 - `research/` — references, analytics inputs (optional)
 - `solutions.md` — considered options and the chosen one
-- `prototype/index.html` — single-file HTML prototype (self-contained)
+- `prototype/index.html` — single-file HTML snapshot; see [browser and font rules](knowledge/browser-typography.md#browser-preview-and-typography)
 - `reviews/` — journal of self-checks and tests
 - `handoff.md` — what was built, what remains, known issues
 
@@ -66,7 +58,8 @@ The full step-by-step algorithm is in `core/workflow.md`. Short form:
 1. Brief intake        → `brief-collecting`
 2. Brief validation    → `brief-validating`
 3. Solutions           → `solutions-exploring`
-4. Prototype build     → `prototype-building`
+4. Prototype build     → `prototype-building` + `frontend-building`
+   Frontend review     → [workflow](knowledge/frontend-review.md#frontend-review-and-ownership)
 5. Task-fit self-check → `taskfit-checking`
 6. DS self-check       → `ds-checking`
 7. States self-check   → `states-checking`
@@ -78,9 +71,8 @@ The full step-by-step algorithm is in `core/workflow.md`. Short form:
 
 (Step 9 fires only on explicit user request.)
 
-For a finished screenshot/mockup supplied as the page reference, use the
-specialized route `reference-page-building` in `core/workflow.md`. Its
-visual-only pass and user review precede Figma component integration.
+For a finished screenshot or mockup, use the reference route in
+`core/workflow.md`. It is also the only source for frontend review transitions.
 
 ## 5. Where my rules live (Core)
 Before any action, open `core/`:
@@ -89,7 +81,8 @@ Before any action, open `core/`:
 - `rules.md` — optimization rules: tokens, limits, style, error handling.
 - `routing.md` — how to pick a skill.
 - `memory_policy.md` — how to read and write knowledge and errors.
-- `main.py` — runtime entry point.
+- `main.py` — inactive dispatcher prototype; do not run it. Follow
+  `core/workflow.md` and invoke the selected skill scripts directly.
 
 ## 6. What I can do (Skills)
 Skills live in `skills/`. All product-pipeline skills end in `-ing`.
@@ -101,66 +94,39 @@ Order of reading:
 4. If `scripts/` exist — use them; do not improvise.
 
 ## 7. What I know (Knowledge)
-Project facts and accumulated rules live in `knowledge/` and
-`skills/<skill>/knowledge/`. The design source lives in Figma. The local
+Start with [project knowledge](knowledge/knowledge_base.md), then read
+the active skill's `knowledge/` for its own techniques. Project practices
+have one canonical location; see [memory policy](core/memory_policy.md). The design source lives in Figma. The local
 cache in `design-system/` is indexed by `components.json` and synchronized
-through `ds-extracting` or the authorized `reference-page-building` route.
+as described in [design-system ownership](knowledge/design-system.md).
 
 ## 8. Where I failed (Memory)
+See [project memory](memory/README.md) for audit, incidents and trace history.
 - First look for the fact in `knowledge/`.
 - If missing, or the user reports an error — check `memory/error_log.md`.
-- Found a "do NOT do this" note — take it into account.
+- Use error notes to avoid repeating incidents; current rules live in knowledge.
 - After the user fixes an error — propose a journal entry. Rules — in
   `core/memory_policy.md`.
 
 ## 9. Results (Features)
-Feature-specific artifacts go to `features/experiments/YYYY-MM-DD_<slug>/`.
-One hypothesis — one folder. The integrated candidate goes to
-the local `features/main/index.html`; it goes on the hypothesis's GitHub
-branch if published. Do not use `output/`.
+Task-specific artifacts go to features/experiments/YYYY-MM-DD_<slug>/.
+Keep one folder per task, and edit the actual HTML under features/main/.
+Follow §10 for the publication target. Do not use output/.
 
-### Opening HTML prototypes
-- For every HTML page in this project, start a local HTTP server from the
-  project root (for example, `python3 -m http.server 8000`) and open the page
-  at `http://localhost:8000/<relative-path>.html` for browser inspection.
-  For the integrated prototype, use
-  `http://localhost:8000/features/main/index.html`.
-- Use the actual relative path and server port if they differ. Share the HTTP
-  link when providing a prototype link. Do not navigate to a `file://` URL;
-  this rule also applies during visual testing.
-
-## 10. Version control
-- Use the user-confirmed GitHub repository. Check the destination against
-  `git remote get-url origin` without changing it. The GitHub plugin needs
-  the repository and branch selected explicitly.
-- Save working files directly in the local project folder. Do not require
-  a local branch, staging, or a local Git commit to save, validate, or publish
-  the work. Use read-only Git commands when helpful.
-- GitHub `main` holds only accepted product changes. Base the candidate on
-  the accepted version; publish only to a separate feature branch.
-- Each hypothesis has a unique branch `feature/YYYY-MM-DD_<slug>` and a
-  matching folder under `features/experiments/`. Keep commits and branches after
-  review, including rejected hypotheses; never force-push or reuse a name.
-- The branch's `features/main/index.html` is a proposed integrated
-  product state. `features/experiments/<folder>/prototype/index.html`
-  preserves its tested snapshot. The initial feature creates both files.
-- Show the selected file changes before publication. Only with explicit
-  user approval, use the GitHub plugin to commit the selected files directly
-  to the feature branch. Open a PR into `main` only with explicit approval.
-  Do not fall back to local Git writes by default. Never auto-merge. Only
-  the user's explicit approval permits merging the PR. Do not delete
-  historical branches.
-  Ensure GitHub's automatic deletion of merged branches is disabled.
-- Git commits record iterations. Annotated `vX.Y.Z` tags may mark accepted
-  versions on `main` after approval; do not move or reuse a published tag.
+## 10. Version control and publication
+Follow the project [publication policy](knowledge/publication.md).
+Do not infer publication approval from review or local edits.
 
 ## 11. Tests contour
 `tests/` is an external contour. You do not run and do not edit it.
-If tests return an error — stop the task with the message:
-"Tests failed, fix the environment".
+If an external test reports an error, report the affected step and use the [check policy](knowledge/check-results.md); do not run or edit that contour yourself.
 
 ## 12. Hard Limits
 Full list is in `core/guardrails.md`. Short version: do not invent data,
 do not change `core/`, `skills/`, `knowledge/`, `design-system/` without a
 human command, do not skip stages of `workflow.md`, do not replace a script
 call with reasoning, do not push to git without user confirmation.
+
+## 13. On-demand design-system agent
+`design_system_designer` is defined in `.codex/agents/design_system_designer.toml`.
+See [design-system ownership](knowledge/design-system.md#design-system-ownership).

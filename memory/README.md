@@ -1,5 +1,11 @@
 # Error Log — project level
 
+## Общая история проекта
+- [Аудит от 10 декабря 2026](AUDIT-2026-12-10.md) — проблемы, решения и статусы исправлений.
+- `error_log.md` — общие инциденты; в скиллах ведутся отдельные журналы.
+- `trace.log` — действия и их исходы, а не правила.
+- Действующие правила: [knowledge](../knowledge/knowledge_base.md).
+
 Incident journal. Purpose: the same mistake never repeats.
 `knowledge_base.md` says "how to do it"; `error_log.md` says "how NOT to
 do it and why".
@@ -16,8 +22,7 @@ do it and why".
 4. Do not delete records on your own. Mark obsolete ones as
    `[obsolete since <date>: reason]`; keep the text — the historical
    mistake is useful too.
-5. Conflict with `knowledge_base.md` → priority to the later record; if
-   in doubt, ask.
+5. A memory entry is evidence, not a rule. Follow current project knowledge; if in doubt, ask.
 
 ## For the user
 - Errors and their analyses go here; wishes and rules go to

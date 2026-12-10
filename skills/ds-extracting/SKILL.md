@@ -112,7 +112,7 @@ Date: YYYY-MM-DD
   06_ds-extracted.md` + edits to `features/experiments/<folder>/prototype/
   index.html`.
 - Trace entry.
-- Without `VALIDATE: OK` the result is not shown to the user.
+- Do not claim validation passed without current evidence; see [check policy](../../knowledge/check-results.md).
 
 ### Examples
 - Candidate `stat-tile` used 4× in this feature and looks reusable →

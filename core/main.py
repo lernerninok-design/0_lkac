@@ -1,8 +1,9 @@
-"""Environment entry point. Loads context, routes the task, logs everything.
+"""Inactive prototype of a future workflow dispatcher.
 
-This is a minimal skeleton. Real reasoning happens inside the agent; this
-file wires the pieces together: it loads the mandatory context, picks a
-skill, runs the two gates around it, and writes trace records.
+Not the project entry point. Routing, skill execution and validation below
+are sketches, not enforcement. Do not invoke these helpers for live tasks.
+The working process is AGENTS.md + core/workflow.md; the main agent invokes
+the selected skill's own scripts explicitly.
 """
 
 from __future__ import annotations
@@ -117,4 +118,4 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit("core/main.py is an inactive prototype. Follow AGENTS.md and core/workflow.md.")

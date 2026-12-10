@@ -33,7 +33,7 @@ Progress:
 - Final artifact format: <e.g. Markdown>. Template — `assets/<template>.md`.
 - Save path: `output/YYYY-MM-DD_short-name/`.
 - File name pattern: `<project>_<YYYY-MM-DD>.md`.
-- Without `VALIDATE: OK` the result is not shown to the user.
+- Do not claim validation passed without current evidence; see [check policy](../../../knowledge/check-results.md).
 
 ### Examples
 - Template — `assets/<template>.md`.

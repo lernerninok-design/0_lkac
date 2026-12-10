@@ -99,7 +99,7 @@ Date: YYYY-MM-DD
 - Locations: `features/main/index.html` and the identical dated
   snapshot (edited), plus `reviews/05_responsive.md` and screenshots.
 - Trace entry.
-- Without `VALIDATE: OK` the result is not shown to the user.
+- Do not claim validation passed without current evidence; see [check policy](../../knowledge/check-results.md).
 
 ### Examples
 - Horizontal nav overflows → `@media (max-width: 640px)` collapses it

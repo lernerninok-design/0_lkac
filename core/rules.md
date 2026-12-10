@@ -6,12 +6,10 @@
 - Bulleted lists instead of paragraphs.
 - Do not paraphrase the instruction to the user — execute it.
 
-## Layer 2. Stop-cocks and limits
-- No more than 2 attempts per failing step. After that — stop and report.
+## Layer 2. Limits
 - No more than 3 clarifying questions per round.
-- No more than 3 branches when enumerating options (Tree of Thoughts).
-- If a step has not moved after 2 attempts — record it in
-  `memory/error_log.md` and stop.
+- No more than 3 variants when exploring solutions.
+- Use the [project check policy](../knowledge/check-results.md) for retry limits and blockers.
 
 ## Layer 3. Caching
 - If the same question is asked again — the answer must already be in
@@ -26,14 +24,10 @@
   skill, status).
 - Do not repeat the same mistake twice.
 
-## Layer 5. Self-check
-- Before showing the result, run the skill's `validate.py`.
-- If the script returns `FAIL` — redo it, do not explain.
-
-## Layer 6. Checklists
-- Any multi-step work is driven by a checklist with checkboxes.
-- The checklist is shown to the user at the start and updated as work
-  progresses.
+## Layer 5. Validation and updates
+- Run the relevant validation for the current artifact. Follow the
+  [project check policy](../knowledge/check-results.md) for failed and blocked
+  checks, internal checklists and user-facing updates.
 
 ## Context economy
 - RAG threshold — **50 non-empty lines per file**:
@@ -50,7 +44,7 @@
 ## Working with scripts
 - If a script exists — use it, do not compute in your head.
 - Do not run a script without necessity.
-- If a script returns an error — do not ignore it, report it.
+- Interpret script diagnostics according to the [project check policy](../knowledge/check-results.md).
 
 ## Reasoning methods — where each applies
 | Method | Where |

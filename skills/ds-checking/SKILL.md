@@ -86,7 +86,7 @@ Date: YYYY-MM-DD
 ### Outputs
 - Location: `features/experiments/<folder>/reviews/02_ds-check.md`.
 - Trace entry.
-- Without `VALIDATE: OK` the result is not shown to the user.
+- Do not claim validation passed without current evidence; see [check policy](../../knowledge/check-results.md).
 
 ### Examples
 - Prototype uses `#3b82f6` hard-coded for the primary button. DS has

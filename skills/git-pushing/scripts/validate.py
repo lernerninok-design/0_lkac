@@ -4,12 +4,14 @@ This is a minimal generic check. Each skill can extend it as its
 Outputs get more specific. Emits VALIDATE: OK (exit 0) or FAIL (exit 1).
 
 Usage:
-    python scripts/validate.py [--feature <folder>]
+    python3 scripts/validate.py --check-skill
+    python3 scripts/validate.py --feature <folder> --page <product-html>
 """
 
 from __future__ import annotations
 
 import argparse
+import subprocess
 import sys
 from pathlib import Path
 
@@ -39,18 +41,49 @@ def check_self() -> list[str]:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--feature", default=None,
-                        help="Feature folder produced by this skill.")
-    _ = parser.parse_args()
+    parser.add_argument("--feature", help="Dated experiment folder.")
+    parser.add_argument("--page", help="Exact HTML path relative to the project root.")
+    parser.add_argument("--check-skill", action="store_true",
+                        help="Check skill files only, never the page.")
+    parser.add_argument("--root", type=Path, default=REPO_ROOT)
+    args = parser.parse_args()
+    if args.check_skill:
+        if args.feature is not None or args.page is not None:
+            parser.error("--check-skill cannot be combined with --feature or --page")
+        print("Scope: git-pushing skill files only; no page checked", flush=True)
+    else:
+        if not (args.feature and args.feature.strip() and args.page and args.page.strip()):
+            parser.error("page validation requires both --feature and --page; use --check-skill for skill files only")
+        print(f"Scope: git-pushing; feature={args.feature}; page={args.page}", flush=True)
 
     failures = check_self()
+    if not args.check_skill:
+        root = args.root.resolve()
+        gate = root / "skills/ux-editing/scripts/editor_gate.py"
+        if not gate.is_file():
+            failures.append("mandatory UX editor gate is missing")
+        else:
+            checked = subprocess.run(
+                [sys.executable, str(gate), "--feature", args.feature,
+                 "--page", args.page, "--root", str(root)],
+                capture_output=True, text=True,
+                check=False,
+            )
+            outcome = checked.stdout.strip().splitlines()
+            if checked.returncode or not outcome or outcome[-1] not in (
+                "EDITOR-GATE: PASS", "EDITOR-GATE: ACCEPTED",
+            ):
+                detail = checked.stderr.strip() or checked.stdout.strip() or "no verdict"
+                failures.append("mandatory UX editor gate blocked: " + detail.replace("\n", " | "))
+            else:
+                print(outcome[-1])
     if failures:
-        print("VALIDATE: FAIL", file=sys.stderr)
+        print("CHECK-SKILL: FAIL" if args.check_skill else "VALIDATE: FAIL", file=sys.stderr)
         for f in failures:
             print(f"  - {f}", file=sys.stderr)
         return 1
 
-    print("VALIDATE: OK")
+    print("CHECK-SKILL: OK" if args.check_skill else "VALIDATE: OK")
     return 0
 
 

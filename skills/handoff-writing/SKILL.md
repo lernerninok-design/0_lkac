@@ -17,8 +17,12 @@ Progress:
               `reviews/`
 - [ ] Step 2: List DS deltas from `06_ds-extracted.md`
 - [ ] Step 3: Assemble `handoff.md`
-- [ ] Step 4: `python scripts/validate.py --feature <folder>` →
+- [ ] Step 4: `python scripts/validate.py --feature <folder> --page <product-html>` →
               VALIDATE: OK
+
+Before Step 3, require `skills/ux-editing/scripts/editor_gate.py` on the final
+candidate. Step 4 enforces the same gate; a missing UX review or stale
+frontend audit blocks handoff.
 
 **Step 0.** Preflight gate.
 
@@ -35,15 +39,16 @@ Deferred lists.
 - Slug: <slug>
 - Feature folder: features/experiments/<folder>/
 - Prototype: features/experiments/<folder>/prototype/index.html
-- Proposed product: features/main/index.html
-- Branch: feature/<folder>
+- Product page: <actual product HTML>
+- Work mode: <product or hypothesis>
+- Publication target: <branch from [publication policy](../../knowledge/publication.md)>
 - Date: YYYY-MM-DD
 
 ## What was built
 <one-paragraph, from brief What + chosen solution>
 
 ## Change proposed for main
-<summary of features/main/index.html compared with the Git branch main>
+<summary of the actual product HTML compared with the accepted base>
 
 ## Chosen solution
 <variant name and one-line sketch, from solutions.md>
@@ -71,9 +76,9 @@ Deferred lists.
 - ...
 
 ## How to run
-- Open features/main/index.html on this branch in any modern browser.
+- Open the actual product page over local HTTP, following knowledge/browser-typography.md.
 - The dated prototype/index.html is the identical tested snapshot.
-- No build, no server.
+- No build required; serve from the project root for browser review.
 
 ## Links
 - brief.md
@@ -99,7 +104,7 @@ Deferred lists.
 ### Outputs
 - Location: `features/experiments/<folder>/handoff.md`.
 - Trace entry.
-- Without `VALIDATE: OK` the result is not shown to the user.
+- Do not claim validation passed without current evidence; see [check policy](../../knowledge/check-results.md).
 
 ### Examples
 - Feature with all reviews PASS, no responsive requested → the

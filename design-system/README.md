@@ -5,6 +5,7 @@ Product-wide design system. Shared by every feature.
 ## Structure
 - `tokens.css`      — locally cached Figma CSS custom properties: colors,
                        spacing, typography, radii, shadows, motion.
+- `figma-tokens-2026-12-10.json` — полный экспорт 247 переменных Figma со значениями всех режимов и связями alias.
 - `components/`     — reusable HTML+CSS snippets. One file per component,
                        named `<component>.html`; shared auth control styles
                        live in `components/auth.css`.
@@ -30,6 +31,13 @@ Product-wide design system. Shared by every feature.
   production markup and styles remain in `components/` and `tokens.css`.
 - Single-file prototypes inline the verified DS code and tokens, recording
   their source and copy timestamp in a comment. The reusable cache stays here.
+
+## Проверка кэша
+См. [правила и команду проверки индексов](indexes/README.md#проверка-согласованности-при-сохранении).
+
+## Typography in HTML
+Google Fonts supplies Montserrat. The DS supplies its usage rules and token
+values, including weights. See [browser and font rules](../knowledge/browser-typography.md#browser-preview-and-typography).
 
 ## How to consume in a prototype (inline copy)
 ```html

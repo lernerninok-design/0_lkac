@@ -8,34 +8,19 @@ in `skills/`. Do not skip stages. Do not merge stages.
 ## Step 0. Initialization (once per session)
 1. Read `AGENTS.md`.
 2. Read `core/rules.md` and `core/guardrails.md`.
-3. Read `core/routing.md`.
+3. Read `core/routing.md` and the relevant entries in [project knowledge](../knowledge/knowledge_base.md).
 
 ## Reference-page route (finished screenshot or mockup)
-- Route to `reference-page-building` and follow its checkpoints instead of
-  generic Steps 2–10 below. The supplied image fixes the visual solution:
-  record a brief and target viewport, then build a static, visual-only copy.
-- Compare in the browser over HTTP and share the candidate for unlimited user
-  corrections within the same dated folder, HTML file and publication branch.
-  A correction is an iteration of the same task, not a new hypothesis.
-- Inventory visible values/components. Verify each against the indexed local
-  design system and authoritative Figma nodes. Integrate confirmed components
-  incrementally, adding their needed interactions; synchronize local CSS,
-  markup and JSON. Report missing components; for a missing state of an
-  existing component, disclose the gap and derive it from Figma conventions,
-  then update Figma and local cache when access permits.
-- Compare with the reference again and share the updated HTTP link. After
-  user review run task-fit, DS, states and visual browser checks, then the
-  handoff and Step 12 publication gate. The specialized skill owns its visual
-  and integrated review artifacts; no fabricated solution variants or early
-  interaction stage. Keep candidate and dated snapshot identical.
-- The user's approvals for visual direction and final integration are review
-  gates, not permission to publish. Publication follows Step 12.
+- Use `reference-page-building` instead of generic exploration. Register the
+  exact HTML and its dated snapshot. Show the visual copy in the browser.
+- After visual approval, finish the same page and show the updated HTML.
+  Use the reference skill's checkpoints and the same review opt-in below.
+- A preview approval is not permission to publish; follow Step 12.
 
 ## Step 1. Feature start
 - User sends a raw brief into the chat.
-- Identify the accepted prototype and keep unrelated local edits out of
-  this feature. Record a unique `feature/YYYY-MM-DD_<slug>` name for later
-  publication. Do not change GitHub `main` or require a local branch.
+- Identify the accepted product page and keep unrelated local edits out.
+  Record the target from the [publication policy](../knowledge/publication.md).
 - Create the local feature folder: `features/experiments/YYYY-MM-DD_<slug>/`.
   - `<slug>` = short kebab-case name derived from the brief; confirm with
     the user if ambiguous.
@@ -58,15 +43,11 @@ in `skills/`. Do not skip stages. Do not merge stages.
 
 ## Step 4. Prototype build
 - Route to skill: **`prototype-building`**.
-- If `features/main/index.html` exists, use it as the starting product
-  state and integrate the chosen feature into it. For the first feature,
-  create the initial integrated product. Do not discard accepted behavior.
-- Load current state of `design-system/` (tokens.css, components/).
-- Assemble a single self-contained `index.html`: HTML + inline CSS +
-  inline JS in one file. No external assets unless the user allows.
-- Save the complete candidate to local `features/main/index.html` and
-  its tested snapshot to `features/experiments/<folder>/prototype/index.html`.
-  These two files must contain the same tested candidate at handoff.
+- The prototype builder integrates behavior; `frontend-building` owns markup
+  and composition. Follow the [frontend rules](../knowledge/frontend-review.md).
+- Preserve accepted behavior; edit the actual HTML under `features/main/`
+  and keep its dated snapshot identical. Use [DS rules](../knowledge/design-system.md)
+  and [browser rules](../knowledge/browser-typography.md). Validate the build.
 
 ## Step 5. Task-fit self-check
 - Route to skill: **`taskfit-checking`**.
@@ -120,41 +101,35 @@ in `skills/`. Do not skip stages. Do not merge stages.
   `design-system/CHANGELOG.md` with an entry referencing the feature.
 - Output: DS diffs, updated CHANGELOG, reviews/06_ds-extracted.md.
 
+## Optional review after the build
+Only when the user asks, the main agent starts audit or UX editing
+under the [review policy](../knowledge/frontend-review.md).
+
 ## Step 11. Handoff
 - Route to skill: **`handoff-writing`**.
+- Apply the final verification in [review policy](../knowledge/frontend-review.md#frontend-review-and-ownership).
 - Assemble `features/experiments/<folder>/handoff.md`:
   - what was built
   - which DS tokens/components were used and which were newly extracted
   - unresolved gaps and known issues
   - links to reviews
-- Include the change in `features/main/index.html` against `main`,
-  the branch name, and what will enter `main` if approved.
+- Include the exact product HTML, dated snapshot, work mode and publication
+  target from the [publication policy](../knowledge/publication.md).
 - Output: `features/experiments/<folder>/handoff.md`.
 
 ## Step 12. Publish to GitHub
 - Route to skill: **`git-pushing`**.
-- Confirm the local candidate matches the tested dated snapshot and the
-  feature branch name was recorded. Show a diff against the intended GitHub
-  base, limited to the feature folder, candidate prototype, approved DS
-  updates, and related approved trace or error entries.
-- With explicit approval, use the GitHub plugin to create or update only
-  the feature branch and commit the selected files directly there. A local
-  Git commit is not required. Ask for explicit approval before opening a PR
-  into `main`. Never commit a hypothesis directly to GitHub `main`.
-- Never merge or delete the branch automatically. After a user-approved PR
-  merge, `main` becomes the accepted baseline. Preserve rejected branches;
-  ensure GitHub's automatic branch deletion is disabled before merging.
+- Apply the final verification in [review policy](../knowledge/frontend-review.md#frontend-review-and-ownership).
+- Confirm the local candidate matches its tested dated snapshot. Follow
+  the [publication policy](../knowledge/publication.md). Show the exact repository,
+  branch and selected diff against the intended base, limited to this task's
+  candidate, dated folder and approved associated changes.
+- After explicit approval use the GitHub plugin as directed by the selected
+  mode. Publication is separate from local editing and validation.
 - Output before approval: saved local files and a diff summary. After
   publication: verified GitHub branch and commit link, plus a PR URL if
   the user approved opening a PR.
 
-## Gates
-- Each skill has its own `scripts/preflight.py` (opening gate) and
-  `scripts/validate.py` (closing gate). No stage result is shown to the
-  user without its skill's `VALIDATE: OK`.
-- After each step: append a trace entry to `memory/trace.log` per
-  `core/schemas/trace_entry.schema.json`.
-
-## Logging
-- On any incident — record it in `memory/error_log.md` per
-  `core/schemas/error_entry.schema.json`.
+## Validation and history
+- Run the selected skill's validation. Use the [check policy](../knowledge/check-results.md) for failures and blockers.
+- Log executed steps and record incidents according to [memory policy](memory_policy.md).

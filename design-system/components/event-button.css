@@ -1,0 +1,3 @@
+.ds-event-button.ds-button[data-style="ghost"]{height:36px;background:var(--color-background-secondary)!important;color:var(--color-accent-500);font:var(--typography-button-s-weight) var(--typography-button-s-size)/var(--typography-button-s-height) var(--font-family-base)}
+.ds-event-button.ds-button[data-style="ghost"]:hover,.ds-event-button.ds-button[data-style="ghost"]:focus-visible{color:var(--color-brand-400);background:var(--color-background-secondary)!important}
+.ds-event-button.ds-button[data-style="ghost"]:active{color:var(--color-brand-700)}

@@ -85,7 +85,7 @@ for `VALIDATE: OK` before reporting completion.
   environment artifacts.
 - Report to the user: a tree of created files + which files were left
   empty on purpose and why.
-- Without `VALIDATE: OK` the result is not shown to the user.
+- Do not claim validation passed without current evidence; see [check policy](../../knowledge/check-results.md).
 
 ### Examples
 - Template for `SKILL.md` — see `assets/SKILL.template.md`.

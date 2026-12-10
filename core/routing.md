@@ -17,6 +17,10 @@
 | Brief exists, needs completeness check          | `brief-validating`    |
 | Brief validated, need to explore options        | `solutions-exploring` |
 | Solution chosen, need to build the prototype    | `prototype-building`  |
+| Approved reference copy needs clean production markup | `frontend-building` |
+| Chosen hypothesis needs page/block markup and components | `frontend-building` |
+| User explicitly requests frontend architecture audit | `frontend-auditing` |
+| User explicitly requests interface copy edits | `ux-editing` |
 | Prototype exists, check against brief           | `taskfit-checking`    |
 | Prototype exists, check against design system   | `ds-checking`         |
 | Prototype exists, check states / edge cases     | `states-checking`     |
@@ -24,7 +28,7 @@
 | User asks "make it mobile" / "responsive"       | `responsive-adapting` |
 | Reviews done, promote candidates into DS        | `ds-extracting`       |
 | Everything green, prepare handoff.md            | `handoff-writing`     |
-| Handoff done, commit and push                   | `git-pushing`         |
+| Explicit publication request; validate and confirm target first | `git-pushing` |
 
 ## Design system
 
@@ -35,10 +39,16 @@
 - `reference-page-building` may synchronize Figma-verified tokens,
   components and states there in its specialized route, with an index and
   changelog entry. Figma is the authority; the local DS is a code cache.
+- Use [DS ownership](../knowledge/design-system.md) and the
+  [review policy](../knowledge/frontend-review.md) for role boundaries.
 
 ## If several skills match
-- Priority: specialized > general.
-- Two equally good — ask the user.
+- Start with the current workflow step, expected artifact and current role.
+  Prefer the skill responsible for that step; use a specialized skill over
+  a general one where both own the same work.
+- If two skills still fit and the choice would not alter scope, output or
+  permissions, choose the narrower fit and proceed. Ask only if the
+  choice materially changes what gets built, reviewed or published.
 
 ## If no skill matches
 - Do not invent an answer.
@@ -46,5 +56,4 @@
 - Record the request in `memory/error_log.md` as "missing skill".
 
 ## If a skill returns an error
-- Re-read `SKILL.md`.
-- If the error repeats — record it in `memory/error_log.md` and stop.
+- Use the diagnostic and the [project check policy](../knowledge/check-results.md).

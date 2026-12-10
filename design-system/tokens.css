@@ -1,24 +1,47 @@
-/* Selected variables from the Figma export for the welcome/auth page.
- * Primitive values: figma-variables.json + figma-values-0/36/72.json.
- * Auth-specific colors: features/main/references/welcome.png, 1440 × 750.
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap");
+
+/* Figma 2026-12-10: full variable snapshot in figma-tokens-2026-12-10.json.
+ * CSS aliases below cover components used by the two current pages.
  */
-@font-face { font-family: Montserrat; src: url("font/Montserrat-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: Montserrat; src: url("font/Montserrat-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
-@font-face { font-family: Montserrat; src: url("font/Montserrat-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
 
 :root {
   --color-brand-700: #1c5fa6;
   --color-accent-500: #3b82f6;
   --color-grey-100: #e5e9f0;
-  --color-white: #fff; /* Figma grey/white; value from reference (export missing) */
+  --color-white: #fff; /* grey/white */
+  --color-text-primary: #1f2226; /* Figma colors/text/primary */
+  --color-text-secondary: #737e90; /* Figma colors/text/secondary */
+  --color-text-additional: #a9b1be; /* colors/text/additional */
+  --color-text-disabled: #c4c9d2; /* colors/text/disable, 1920 mode */
+  --color-border-accent: #3b82f6;
+  --color-border-success: #22c55e;
+  --color-background-disabled: #f5f6fa;
+  --color-brand-400: #629bf8;
+  /* Semantic colors used by the current screens. */
+  --color-background-primary: #f5f6fa;
+  --color-background-secondary: #f0f6fe;
+  --color-background-brand: #1c5fa6;
+  --color-border-tertiary: #c1c8d4;
 
   --space-4: 4px;
   --space-8: 8px;
+  --space-12: 12px;
   --space-16: 16px;
   --space-24: 24px;
   --space-40: 40px;
+  --space-32: 32px;
+  --radius-8: 8px;
   --radius-12: 12px;
   --radius-16: 16px;
+
+  /* Sidebar values verified against Figma node 36428:1588. */
+  --sidebar-text: #1f2226;
+  --sidebar-active-bg: #f5f6fa;
+  --sidebar-promo-bg: #f0f6fe;
+  --sidebar-hover-bg: #f8f9fc;
+  --sidebar-promo-hover-text: #60a5fa;
+  --sidebar-submenu-text: #737e90;
+  --sidebar-pressed-bg: #e5e9f0;
 
   --font-family-base: Montserrat, Arial, sans-serif;
   --font-size-10: 10px;
@@ -28,16 +51,31 @@
   --font-weight-regular: 400;
   --font-weight-medium: 500;
   --font-weight-semibold: 600;
+  --typography-body-s-medium-weight: var(--font-weight-medium);
+  --typography-button-s-weight: var(--font-weight-medium);
+  --typography-button-s-size: 14px;
+  --typography-button-s-height: 18px;
+  --typography-button-m-size: 16px;
+  --typography-button-m-height: 20px;
+  --typography-button-l-size: 18px;
+  --typography-button-l-height: 23px;
+  --typography-body-s-size: 14px;
+  --typography-body-s-height: 19px;
+  --typography-heading-h5-size: 18px;
+  --typography-heading-h5-height: 26px;
+  --typography-heading-h5-weight: var(--font-weight-medium);
+  --typography-caption-s-height: 14px;
+  --typography-caption-m-height: 17px;
 
   /* Page-specific values retained for exact visual fidelity. */
-  --auth-text: #292c30;
+  --auth-text: var(--color-text-primary);
   --auth-divider: #f5f6f9;
   --auth-field-bg: #fcfcfc;
-  --auth-placeholder: #a5b0c2;
-  --auth-muted: #728198;
-  --auth-eye: #77869d;
-  --auth-check-border: #e0e7f1;
-  --auth-consent: #8997ad;
+  --auth-placeholder: var(--color-text-additional);
+  --auth-muted: var(--color-text-secondary);
+  --auth-eye: var(--color-text-secondary);
+  --auth-check-border: var(--color-grey-100);
+  --auth-consent: var(--color-text-secondary);
   --auth-footer: #d6e2f0;
   --color-error-border: #ef4444; /* Figma colors/border/error */
   --color-error-text: #ef4444; /* Figma colors/text/error */

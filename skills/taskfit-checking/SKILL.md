@@ -81,7 +81,7 @@ auto-decide.
 ### Outputs
 - Location: `features/experiments/<folder>/reviews/01_taskfit.md`.
 - Trace entry.
-- Without `VALIDATE: OK` the result is not shown to the user.
+- Do not claim validation passed without current evidence; see [check policy](../../knowledge/check-results.md).
 
 ### Examples
 - Criterion "user can undo the last action" → open the prototype, look

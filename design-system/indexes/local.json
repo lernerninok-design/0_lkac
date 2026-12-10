@@ -1,0 +1,857 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Индекс фактического локального кэша; пересобирать после каждой синхронизации.",
+  "sourceOfTruth": "design-system/components.json и design-system/tokens.css",
+  "lastCheckedAgainstFilesAt": "2026-12-10",
+  "componentCount": 15,
+  "tokenCount": 68,
+  "componentsById": {
+    "auth-button": {
+      "name": "Основная кнопка входа",
+      "markup": "components/auth-button.html",
+      "styles": "components/auth.css",
+      "figma": {
+        "component": "2399:7355"
+      },
+      "selectors": [
+        ".ds-auth-button"
+      ],
+      "tokenRefs": [
+        "--color-accent-500",
+        "--color-white",
+        "--radius-12"
+      ],
+      "dependencies": [
+        "button"
+      ],
+      "states": [
+        "default",
+        "hover",
+        "focus",
+        "active",
+        "disabled"
+      ],
+      "source": "design-system/components.json"
+    },
+    "auth-checkbox": {
+      "name": "Согласие с условиями",
+      "markup": "components/auth-checkbox.html",
+      "styles": "components/auth.css",
+      "figma": {
+        "checkbox": "2394:1797",
+        "text": "2394:2354"
+      },
+      "selectors": [
+        ".ds-auth-checkbox",
+        ".ds-auth-checkbox__box",
+        ".ds-auth-checkbox__text"
+      ],
+      "tokenRefs": [
+        "--auth-check-border",
+        "--color-accent-500",
+        "--color-error-border"
+      ],
+      "states": [
+        "default",
+        "checked",
+        "indeterminate",
+        "hover",
+        "focus",
+        "disabled",
+        "error"
+      ],
+      "source": "design-system/components.json"
+    },
+    "auth-field": {
+      "name": "Поле ввода",
+      "markup": "components/auth-field.html",
+      "styles": "components/auth.css",
+      "assets": [
+        "assets/field-error-info.svg"
+      ],
+      "figma": {
+        "componentSet": "2442:9889",
+        "default": "2442:10946",
+        "error": "87602:4230"
+      },
+      "selectors": [
+        ".ds-auth-field",
+        ".ds-auth-field__control",
+        ".ds-auth-field__input",
+        ".ds-auth-field__password",
+        ".ds-auth-field__clear",
+        ".ds-auth-field__error"
+      ],
+      "tokenRefs": [
+        "--auth-field-bg",
+        "--color-grey-100",
+        "--color-error-border",
+        "--color-error-text",
+        "--font-size-12",
+        "--radius-12"
+      ],
+      "states": [
+        "default",
+        "value",
+        "hover",
+        "focus",
+        "disabled",
+        "error",
+        "success"
+      ],
+      "source": "design-system/components.json"
+    },
+    "auth-link": {
+      "name": "Не помню пароль",
+      "markup": "components/auth-link.html",
+      "styles": "components/auth.css",
+      "figma": {
+        "component": "2428:2299"
+      },
+      "selectors": [
+        ".ds-auth-link"
+      ],
+      "tokenRefs": [
+        "--auth-muted",
+        "--font-weight-medium"
+      ],
+      "states": [
+        "default",
+        "hover"
+      ],
+      "source": "design-system/components.json"
+    },
+    "bonus": {
+      "name": "bonus",
+      "markup": "components/bonus.html",
+      "styles": "components/bonus.css",
+      "assets": [
+        "assets/bonus/01.png",
+        "assets/bonus/02.png",
+        "assets/bonus/03.png",
+        "assets/bonus/chevron-right.svg"
+      ],
+      "figma": {
+        "component": "87780:738",
+        "componentKey": "969d6100710060e6dadc344065575899bb2deb7f",
+        "chevron": "87780:745"
+      },
+      "selectors": [
+        ".ds-bonus",
+        ".ds-bonus__icon",
+        ".ds-bonus__details",
+        ".ds-bonus__title",
+        ".ds-bonus__action",
+        ".ds-bonus__chevron"
+      ],
+      "tokenRefs": [
+        "--space-4",
+        "--space-8",
+        "--space-16",
+        "--space-40",
+        "--color-text-primary",
+        "--color-text-secondary",
+        "--color-accent-500",
+        "--font-family-base",
+        "--typography-button-s-weight",
+        "--typography-body-s-medium-weight"
+      ],
+      "states": [
+        "default",
+        "hover"
+      ],
+      "source": "design-system/components.json"
+    },
+    "button": {
+      "name": "button",
+      "markup": "components/button.html",
+      "styles": "components/button.css",
+      "figma": {
+        "componentSet": "2399:7355",
+        "sizes": [
+          "l",
+          "m",
+          "s",
+          "xs",
+          "xxs"
+        ],
+        "styles": [
+          "filled",
+          "outline",
+          "ghost"
+        ],
+        "states": [
+          "default",
+          "hover",
+          "focus",
+          "active",
+          "disable"
+        ],
+        "variantCount": 75
+      },
+      "selectors": [
+        ".ds-button"
+      ],
+      "tokenRefs": [
+        "--color-accent-500",
+        "--color-brand-400",
+        "--color-brand-700",
+        "--color-background-secondary",
+        "--color-background-disabled",
+        "--color-text-disabled",
+        "--color-border-accent",
+        "--font-weight-medium",
+        "--typography-button-s-size",
+        "--typography-button-s-height",
+        "--radius-12"
+      ],
+      "states": [
+        "default",
+        "hover",
+        "focus",
+        "active",
+        "disable"
+      ],
+      "source": "design-system/components.json"
+    },
+    "event-button": {
+      "name": "events registration button S",
+      "markup": "components/event-button.html",
+      "styles": "components/event-button.css",
+      "selectors": [
+        ".ds-event-button"
+      ],
+      "tokenRefs": [
+        "--color-background-secondary",
+        "--color-accent-500",
+        "--radius-12",
+        "--typography-button-s-weight"
+      ],
+      "dependencies": [
+        "button"
+      ],
+      "states": [
+        "default",
+        "hover",
+        "active"
+      ],
+      "source": "design-system/components.json"
+    },
+    "event-chip": {
+      "name": "events chip",
+      "markup": "components/event-chip.html",
+      "styles": "components/event-chip.css",
+      "assets": [
+        "assets/events/video-library.svg",
+        "assets/events/calendar.svg"
+      ],
+      "selectors": [
+        ".ds-event-chip",
+        ".ds-event-chip__icon"
+      ],
+      "tokenRefs": [
+        "--color-background-primary",
+        "--color-text-secondary",
+        "--radius-8",
+        "--typography-body-s-medium-weight"
+      ],
+      "states": [
+        "default"
+      ],
+      "source": "design-system/components.json"
+    },
+    "mobile-app-promo": {
+      "name": "mobile app promo",
+      "markup": "components/sidebar.html",
+      "styles": "components/sidebar.css",
+      "assets": [
+        "assets/sidebar/phone.png"
+      ],
+      "figma": {
+        "componentSet": "87806:3331",
+        "default": "87780:1050",
+        "hover": "87806:3326"
+      },
+      "selectors": [
+        ".ds-sidebar__promo",
+        ".ds-sidebar__promo:hover",
+        ".ds-sidebar__phone",
+        ".ds-sidebar__smartphone"
+      ],
+      "tokenRefs": [
+        "--sidebar-promo-bg",
+        "--color-accent-500",
+        "--sidebar-promo-hover-text",
+        "--radius-12"
+      ],
+      "states": [
+        "default",
+        "hover",
+        "pressed"
+      ],
+      "source": "design-system/components.json"
+    },
+    "program-button": {
+      "name": "program primary button M",
+      "markup": "components/program-button.html",
+      "styles": "components/program-button.css",
+      "selectors": [
+        ".ds-program-button"
+      ],
+      "tokenRefs": [
+        "--color-white",
+        "--radius-12",
+        "--typography-button-s-weight",
+        "--color-background-brand"
+      ],
+      "dependencies": [
+        "button"
+      ],
+      "states": [
+        "default",
+        "hover",
+        "active"
+      ],
+      "source": "design-system/components.json"
+    },
+    "program-card": {
+      "name": "recommended program card",
+      "markup": "components/program-card.html",
+      "styles": "components/program-card.css",
+      "assets": [
+        "assets/programs/program-1.png",
+        "assets/programs/program-2.png",
+        "assets/programs/program-3.png",
+        "assets/programs/heart.svg",
+        "assets/programs/clock.svg",
+        "assets/programs/calendar.svg",
+        "assets/programs/users.svg"
+      ],
+      "selectors": [
+        ".ds-program-card",
+        ".ds-program-card__media",
+        ".ds-program-card__body",
+        ".ds-program-card__category--solid"
+      ],
+      "tokenRefs": [
+        "--color-white",
+        "--color-text-primary",
+        "--color-text-secondary",
+        "--radius-16",
+        "--radius-12",
+        "--radius-8"
+      ],
+      "dependencies": [
+        "event-chip",
+        "program-button"
+      ],
+      "states": [
+        "default",
+        "favorite",
+        "solid category"
+      ],
+      "source": "design-system/components.json"
+    },
+    "sidebar": {
+      "name": "sidebar",
+      "markup": "components/sidebar.html",
+      "styles": "components/sidebar.css",
+      "assets": [
+        "assets/sidebar/bookmarks-active.svg",
+        "assets/sidebar/bookmarks.svg",
+        "assets/sidebar/calendar-active.svg",
+        "assets/sidebar/calendar.svg",
+        "assets/sidebar/chat-active.svg",
+        "assets/sidebar/chat.svg",
+        "assets/sidebar/chevron-16.svg",
+        "assets/sidebar/chevron-up.svg",
+        "assets/sidebar/collapse.svg",
+        "assets/sidebar/consultations-active.svg",
+        "assets/sidebar/consultations.svg",
+        "assets/sidebar/library-active.svg",
+        "assets/sidebar/library.svg",
+        "assets/sidebar/logo-icon.svg",
+        "assets/sidebar/logo.svg",
+        "assets/sidebar/news-active.svg",
+        "assets/sidebar/news.svg",
+        "assets/sidebar/performance-active.svg",
+        "assets/sidebar/performance.svg",
+        "assets/sidebar/phone.png",
+        "assets/sidebar/smartphone.svg",
+        "assets/sidebar/support-active.svg",
+        "assets/sidebar/support.svg",
+        "assets/sidebar/verified-check-default.svg",
+        "assets/sidebar/verified-check.svg"
+      ],
+      "figma": {
+        "componentSet": "87780:1081",
+        "close": "87780:1082",
+        "open": "87780:1102",
+        "hidden": "87780:1126",
+        "chevron-up": "87652:14"
+      },
+      "selectors": [
+        ".ds-sidebar",
+        ".ds-sidebar[data-sidebar-state=\"collapsed\"]",
+        ".ds-sidebar__collapse-btn",
+        ".ds-sidebar__submenu"
+      ],
+      "tokenRefs": [
+        "--radius-12",
+        "--sidebar-active-bg",
+        "--sidebar-hover-bg",
+        "--sidebar-promo-bg",
+        "--sidebar-promo-hover-text",
+        "--sidebar-submenu-text",
+        "--sidebar-text",
+        "--space-12",
+        "--space-16",
+        "--typography-body-s-medium-weight",
+        "--typography-button-s-weight"
+      ],
+      "states": [
+        "close",
+        "open",
+        "hidden"
+      ],
+      "source": "design-system/components.json"
+    },
+    "sidebar-button": {
+      "name": "sidebar button",
+      "markup": "components/sidebar.html",
+      "styles": "components/sidebar.css",
+      "assets": [
+        "assets/sidebar/performance-active.svg",
+        "assets/sidebar/calendar-active.svg",
+        "assets/sidebar/consultations-active.svg",
+        "assets/sidebar/bookmarks-active.svg",
+        "assets/sidebar/news-active.svg",
+        "assets/sidebar/library-active.svg",
+        "assets/sidebar/chat-active.svg",
+        "assets/sidebar/support-active.svg",
+        "assets/sidebar/verified-check-default.svg"
+      ],
+      "figma": {
+        "componentSet": "87780:1060",
+        "first-active": "87780:1061",
+        "first-default": "87780:1066",
+        "first-hover": "87805:3327",
+        "secondary-active": "87780:1071",
+        "secondary-default": "87780:1076",
+        "secondary-hover": "87805:3332"
+      },
+      "selectors": [
+        ".ds-sidebar__item",
+        ".ds-sidebar__item[data-selected=\"true\"]",
+        ".ds-sidebar__item:hover",
+        ".ds-sidebar__item:active",
+        ".ds-sidebar__subitem"
+      ],
+      "tokenRefs": [
+        "--radius-12",
+        "--sidebar-active-bg",
+        "--sidebar-hover-bg",
+        "--sidebar-pressed-bg",
+        "--sidebar-submenu-text",
+        "--sidebar-text",
+        "--typography-body-s-medium-weight",
+        "--typography-button-s-weight"
+      ],
+      "states": [
+        "default",
+        "hover",
+        "active",
+        "pressed"
+      ],
+      "source": "design-system/components.json"
+    },
+    "sidebar-logo": {
+      "name": "logo",
+      "markup": "components/sidebar.html",
+      "styles": "components/sidebar.css",
+      "assets": [
+        "assets/sidebar/logo.svg",
+        "assets/sidebar/logo-icon.svg"
+      ],
+      "figma": {
+        "componentSet": "87780:1055",
+        "text-icon": "87780:1056",
+        "icon": "87780:1058"
+      },
+      "selectors": [
+        ".ds-sidebar__logo"
+      ],
+      "tokenRefs": [],
+      "states": [
+        "text-icon",
+        "icon"
+      ],
+      "source": "design-system/components.json"
+    },
+    "webinar-card": {
+      "name": "webinar card",
+      "markup": "components/webinar-card.html",
+      "styles": "components/webinar-card.css",
+      "assets": [
+        "assets/events/webinar-1.png",
+        "assets/events/webinar-2.png"
+      ],
+      "selectors": [
+        ".ds-webinar-card",
+        ".ds-webinar-card__content",
+        ".ds-webinar-card__tags",
+        ".ds-webinar-card__copy",
+        ".ds-webinar-card__image"
+      ],
+      "tokenRefs": [
+        "--color-white",
+        "--color-text-primary",
+        "--color-text-secondary",
+        "--radius-16",
+        "--typography-button-s-weight"
+      ],
+      "dependencies": [
+        "event-chip",
+        "event-button"
+      ],
+      "states": [
+        "default"
+      ],
+      "source": "design-system/components.json"
+    }
+  },
+  "tokensByName": {
+    "--auth-check-border": {
+      "value": "var(--color-grey-100)",
+      "source": "design-system/tokens.css"
+    },
+    "--auth-consent": {
+      "value": "var(--color-text-secondary)",
+      "source": "design-system/tokens.css"
+    },
+    "--auth-divider": {
+      "value": "#f5f6f9",
+      "source": "design-system/tokens.css"
+    },
+    "--auth-eye": {
+      "value": "var(--color-text-secondary)",
+      "source": "design-system/tokens.css"
+    },
+    "--auth-field-bg": {
+      "value": "#fcfcfc",
+      "source": "design-system/tokens.css"
+    },
+    "--auth-footer": {
+      "value": "#d6e2f0",
+      "source": "design-system/tokens.css"
+    },
+    "--auth-muted": {
+      "value": "var(--color-text-secondary)",
+      "source": "design-system/tokens.css"
+    },
+    "--auth-placeholder": {
+      "value": "var(--color-text-additional)",
+      "source": "design-system/tokens.css"
+    },
+    "--auth-text": {
+      "value": "var(--color-text-primary)",
+      "source": "design-system/tokens.css"
+    },
+    "--color-accent-500": {
+      "value": "#3b82f6",
+      "source": "design-system/tokens.css"
+    },
+    "--color-background-brand": {
+      "value": "#1c5fa6",
+      "source": "design-system/tokens.css"
+    },
+    "--color-background-disabled": {
+      "value": "#f5f6fa",
+      "source": "design-system/tokens.css"
+    },
+    "--color-background-primary": {
+      "value": "#f5f6fa",
+      "source": "design-system/tokens.css"
+    },
+    "--color-background-secondary": {
+      "value": "#f0f6fe",
+      "source": "design-system/tokens.css"
+    },
+    "--color-border-accent": {
+      "value": "#3b82f6",
+      "source": "design-system/tokens.css"
+    },
+    "--color-border-success": {
+      "value": "#22c55e",
+      "source": "design-system/tokens.css"
+    },
+    "--color-border-tertiary": {
+      "value": "#c1c8d4",
+      "source": "design-system/tokens.css"
+    },
+    "--color-brand-400": {
+      "value": "#629bf8",
+      "source": "design-system/tokens.css"
+    },
+    "--color-brand-700": {
+      "value": "#1c5fa6",
+      "source": "design-system/tokens.css"
+    },
+    "--color-error-bg": {
+      "value": "#fdecec",
+      "source": "design-system/tokens.css"
+    },
+    "--color-error-border": {
+      "value": "#ef4444",
+      "source": "design-system/tokens.css"
+    },
+    "--color-error-text": {
+      "value": "#ef4444",
+      "source": "design-system/tokens.css"
+    },
+    "--color-grey-100": {
+      "value": "#e5e9f0",
+      "source": "design-system/tokens.css"
+    },
+    "--color-text-additional": {
+      "value": "#a9b1be",
+      "source": "design-system/tokens.css"
+    },
+    "--color-text-disabled": {
+      "value": "#c4c9d2",
+      "source": "design-system/tokens.css"
+    },
+    "--color-text-primary": {
+      "value": "#1f2226",
+      "source": "design-system/tokens.css"
+    },
+    "--color-text-secondary": {
+      "value": "#737e90",
+      "source": "design-system/tokens.css"
+    },
+    "--color-white": {
+      "value": "#fff",
+      "source": "design-system/tokens.css"
+    },
+    "--font-family-base": {
+      "value": "Montserrat, Arial, sans-serif",
+      "source": "design-system/tokens.css"
+    },
+    "--font-size-10": {
+      "value": "10px",
+      "source": "design-system/tokens.css"
+    },
+    "--font-size-12": {
+      "value": "12px",
+      "source": "design-system/tokens.css"
+    },
+    "--font-size-14": {
+      "value": "14px",
+      "source": "design-system/tokens.css"
+    },
+    "--font-size-20": {
+      "value": "20px",
+      "source": "design-system/tokens.css"
+    },
+    "--font-weight-medium": {
+      "value": "500",
+      "source": "design-system/tokens.css"
+    },
+    "--font-weight-regular": {
+      "value": "400",
+      "source": "design-system/tokens.css"
+    },
+    "--font-weight-semibold": {
+      "value": "600",
+      "source": "design-system/tokens.css"
+    },
+    "--radius-12": {
+      "value": "12px",
+      "source": "design-system/tokens.css"
+    },
+    "--radius-16": {
+      "value": "16px",
+      "source": "design-system/tokens.css"
+    },
+    "--radius-8": {
+      "value": "8px",
+      "source": "design-system/tokens.css"
+    },
+    "--sidebar-active-bg": {
+      "value": "#f5f6fa",
+      "source": "design-system/tokens.css"
+    },
+    "--sidebar-hover-bg": {
+      "value": "#f8f9fc",
+      "source": "design-system/tokens.css"
+    },
+    "--sidebar-pressed-bg": {
+      "value": "#e5e9f0",
+      "source": "design-system/tokens.css"
+    },
+    "--sidebar-promo-bg": {
+      "value": "#f0f6fe",
+      "source": "design-system/tokens.css"
+    },
+    "--sidebar-promo-hover-text": {
+      "value": "#60a5fa",
+      "source": "design-system/tokens.css"
+    },
+    "--sidebar-submenu-text": {
+      "value": "#737e90",
+      "source": "design-system/tokens.css"
+    },
+    "--sidebar-text": {
+      "value": "#1f2226",
+      "source": "design-system/tokens.css"
+    },
+    "--space-12": {
+      "value": "12px",
+      "source": "design-system/tokens.css"
+    },
+    "--space-16": {
+      "value": "16px",
+      "source": "design-system/tokens.css"
+    },
+    "--space-24": {
+      "value": "24px",
+      "source": "design-system/tokens.css"
+    },
+    "--space-32": {
+      "value": "32px",
+      "source": "design-system/tokens.css"
+    },
+    "--space-4": {
+      "value": "4px",
+      "source": "design-system/tokens.css"
+    },
+    "--space-40": {
+      "value": "40px",
+      "source": "design-system/tokens.css"
+    },
+    "--space-8": {
+      "value": "8px",
+      "source": "design-system/tokens.css"
+    },
+    "--typography-body-s-height": {
+      "value": "19px",
+      "source": "design-system/tokens.css"
+    },
+    "--typography-body-s-medium-weight": {
+      "value": "var(--font-weight-medium)",
+      "source": "design-system/tokens.css"
+    },
+    "--typography-body-s-size": {
+      "value": "14px",
+      "source": "design-system/tokens.css"
+    },
+    "--typography-button-l-height": {
+      "value": "23px",
+      "source": "design-system/tokens.css"
+    },
+    "--typography-button-l-size": {
+      "value": "18px",
+      "source": "design-system/tokens.css"
+    },
+    "--typography-button-m-height": {
+      "value": "20px",
+      "source": "design-system/tokens.css"
+    },
+    "--typography-button-m-size": {
+      "value": "16px",
+      "source": "design-system/tokens.css"
+    },
+    "--typography-button-s-height": {
+      "value": "18px",
+      "source": "design-system/tokens.css"
+    },
+    "--typography-button-s-size": {
+      "value": "14px",
+      "source": "design-system/tokens.css"
+    },
+    "--typography-button-s-weight": {
+      "value": "var(--font-weight-medium)",
+      "source": "design-system/tokens.css"
+    },
+    "--typography-caption-m-height": {
+      "value": "17px",
+      "source": "design-system/tokens.css"
+    },
+    "--typography-caption-s-height": {
+      "value": "14px",
+      "source": "design-system/tokens.css"
+    },
+    "--typography-heading-h5-height": {
+      "value": "26px",
+      "source": "design-system/tokens.css"
+    },
+    "--typography-heading-h5-size": {
+      "value": "18px",
+      "source": "design-system/tokens.css"
+    },
+    "--typography-heading-h5-weight": {
+      "value": "var(--font-weight-medium)",
+      "source": "design-system/tokens.css"
+    }
+  },
+  "pageOnlyElements": {
+    "auth-card": {
+      "id": "auth-card",
+      "page": "features/main/index.html",
+      "selector": ".auth-card",
+      "status": "page-only",
+      "note": "Составной блок страницы входа; самостоятельного локального компонента нет."
+    },
+    "learning-header": {
+      "id": "learning-header",
+      "page": "features/main/learning-entry.html",
+      "selector": ".topbar",
+      "figmaReference": {
+        "name": "header",
+        "component": "87780:1035",
+        "componentKey": "e3125fd2d84f7e0a8a859b53d3ff385bfda6f6cd"
+      },
+      "status": "page-only",
+      "note": "Разметка и стили находятся внутри страницы; соответствие библиотечному header не проверено. Четыре иконки блока быстрых действий сверены с экземпляром Figma I36418:4709;87780:1041.",
+      "verifiedIcons": {
+        "heart": "design-system/assets/header/heart.svg",
+        "bell": "design-system/assets/header/bell.svg",
+        "chatRound": "design-system/assets/header/chat-round.svg",
+        "moneyRuble": "design-system/assets/header/money-ruble.svg"
+      }
+    },
+    "course-card": {
+      "id": "course-card",
+      "page": "features/main/learning-entry.html",
+      "selector": ".course-card",
+      "figmaReference": {
+        "name": "course card",
+        "componentSet": "87780:1225",
+        "none": "87780:1226",
+        "full": "87780:1242",
+        "componentSetKey": "dda16af3bf353be729f08df5d3ac486789ec5e92"
+      },
+      "status": "page-only",
+      "note": "Разметка и стили находятся внутри страницы; соответствие вариантам Figma не проверено."
+    },
+    "learning-achievements": {
+      "id": "learning-achievements",
+      "page": "features/main/learning-entry.html",
+      "selector": ".achievements",
+      "status": "page-only",
+      "note": "Секция страницы из трёх кэшированных экземпляров bonus; не приравнивается к Figma achievement panel."
+    },
+    "learning-footer": {
+      "id": "learning-footer",
+      "page": "features/main/learning-entry.html",
+      "selector": ".footer",
+      "figmaReference": {
+        "name": "footer",
+        "component": "87780:1823",
+        "componentKey": "be98135fd0e12fab8bc880fa75becf618bc78d10"
+      },
+      "status": "page-only",
+      "note": "Разметка и стили находятся внутри страницы; соответствие библиотечному footer не проверено."
+    }
+  }
+}

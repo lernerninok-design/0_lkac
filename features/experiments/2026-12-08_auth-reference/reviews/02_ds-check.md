@@ -5,7 +5,7 @@ DS snapshot at: 2026-12-08
 Date: 2026-12-08
 
 ## MATCH (used DS correctly)
-- Montserrat regular/semibold embedded from `design-system/font/`.
+- Montserrat regular/semibold embedded from `design-system/font/`. At audit time; superseded by the Google Fonts migration on 2026-12-09 (see the design system changelog).
 - Background, accent, white, border, field, placeholder, muted text, eye, checkbox and footer colors use `tokens.css` values.
 - 12px/16px radii, 10px/12px/14px/20px font sizes, field/button dimensions and styles map to the existing auth components.
 

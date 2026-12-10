@@ -17,8 +17,8 @@ is the job of `brief-validating`, not you.
 Progress:
 - [ ] Step 0: `python scripts/preflight.py` → PREFLIGHT: OK
 - [ ] Step 1: Read the user's raw message and derive a slug
-- [ ] Step 2: Create a unique feature branch from `main`, then create
-              `features/experiments/YYYY-MM-DD_<slug>/` with subfolders
+- [ ] Step 2: Set mode and target under [publication policy](../../knowledge/publication.md), then create
+              the dated task folder under features/experiments/.
 - [ ] Step 3: Write `brief.md` in canonical shape
 - [ ] Step 4: Report path back to user, hand off to `brief-validating`
 - [ ] Step 5: `python scripts/validate.py --feature <folder>` → VALIDATE: OK
@@ -33,11 +33,10 @@ Progress:
 
 Compute date as UTC today, `YYYY-MM-DD`.
 
-**Step 2.** Before writing, check for unrelated uncommitted changes and
-start from the latest local `main`. Create branch
-`feature/YYYY-MM-DD_<slug>`; if that name exists, use the same numeric
-suffix as the collision-free folder name. Never reuse a historical branch.
-Then create the folder tree on that branch:
+**Step 2.** Check for unrelated local edits and use [publication policy](../../knowledge/publication.md) to
+determine the task mode and target. Preserve unrelated work; the folder
+below is created for either mode and does not itself create a branch.
+Record the mode and target in the brief.
 ```
 features/experiments/YYYY-MM-DD_<slug>/
 ├── brief.md
@@ -101,13 +100,13 @@ for `VALIDATE: OK` before considering this step complete.
 - See generic rules in `../../core/rules.md`.
 
 ### Outputs
-- Location: `features/experiments/YYYY-MM-DD_<slug>/` on branch
-  `feature/YYYY-MM-DD_<slug>`.
+- Location: features/experiments/YYYY-MM-DD_<slug>/. Publication target:
+  the branch recorded at intake under [publication policy](../../knowledge/publication.md).
 - Files created:
   - `brief.md` (canonical skeleton, sections filled where possible)
   - empty `research/`, `prototype/`, `reviews/` directories
   - placeholder `solutions.md` and `handoff.md`
-- Without `VALIDATE: OK` the result is not shown to the user.
+- Do not claim validation passed without current evidence; see [check policy](../../knowledge/check-results.md).
 
 ### Examples
 - Raw brief "I want a login screen with email + code" → slug

@@ -11,46 +11,49 @@ the generic solution-exploration order for a finished visual reference.
 ### Workflow
 - [ ] 0. Run `python3 scripts/preflight.py`; require `PREFLIGHT: OK`.
 - [ ] 1. Save the supplied reference, target viewport and task brief in one dated
-      experiment folder. Reuse that folder and branch for every correction.
+      experiment folder. Set its page-target.json once to the exact
+      product HTML path, e.g. {"page": "features/main/learning-entry.html"}.
+      Reuse that page, folder and working branch for every correction.
 - [ ] 2. Build only the visible page in the existing candidate HTML; no actions,
       form logic or interactive states. Copy it to the experiment snapshot.
-- [ ] 3. Open by local HTTP, compare against the reference at its viewport,
-      document color, type, geometry and spacing differences, then fix them.
-- [ ] 4. Run `validate.py --phase visual --feature <folder>`; share the HTTP
+- [ ] 3. Compare the rendered HTML to the user-supplied screenshot using
+      [browser and font rules](../../knowledge/browser-typography.md#browser-preview-and-typography).
+- [ ] 4. Run `validate.py --phase visual --feature <folder> --page <product-html>`; share the HTTP
       link. Apply user corrections to the same HTML until visual approval.
-- [ ] 5. Run `inventory.py`; curate colors, typography, spacing, radii and
+- [ ] 5. Run `inventory.py --html <product-html>`; curate colors, typography, spacing, radii and
       components in `reviews/reference-inventory.md`.
-- [ ] 6. For each needed component, check `design-system/components.json`,
-      local code and the authoritative Figma node. Match tokens and states
-      exactly; add only this component's needed interaction.
-- [ ] 7. Cache confirmed Figma tokens/components in `design-system/` as
-      `tokens.css`, component HTML/CSS, assets and JSON index; update the
-      changelog. If a state is absent, tell the user and follow checkpoints.
-- [ ] 8. Compare the integrated page with the reference again and correct
-      local deltas; run `validate.py --phase integrated --feature <folder>`.
+- [ ] 6. Return the approved visual copy and inventory to the main agent
+      for [Frontend review and ownership](../../knowledge/frontend-review.md#frontend-review-and-ownership).
+- [ ] 7. Compare the reviewed browser page with the same supplied screenshot and validate:
+      `validate.py --phase integrated --feature <folder> --page <product-html>`.
 - [ ] 9. Share the updated HTTP link; iterate in place until user approval.
-- [ ] 10. Run project task-fit, DS, states and browser checks; write handoff
-       and run `validate.py --phase handoff --feature <folder>`.
+- [ ] 10. Attach task-fit, DS, states and browser evidence to handoff and run
+       `validate.py --phase handoff --feature <folder> --page <product-html>`.
 - [ ] 11. Show the selected diff; publish only after approval under the
        current repository instructions. No new task or branch per correction.
 
 ### Rules
-- Figma is authoritative; local tokens/code/JSON are a synchronized cache.
-  Report missing components; never label an invented value as a Figma match.
+- Figma is authoritative for components and DS token values, not the final
+  browser rendering. Report missing components; never label a guessed value
+  as a Figma match.
 - Edit only affected elements on corrections. Preserve unrelated behavior and
   page regions. Keep the candidate and dated snapshot byte-identical.
 - User approval gates separate visual, integrated and publication stages.
   Validation scripts check artifacts, not pixel fidelity or user approval.
+- The main agent coordinates the shared frontend workflow.
 - Use the Figma connector for node inspection and approved Figma edits; if
   access fails, stop the dependent DS step and state the blocker.
 
 ### Outputs
-- `features/main/index.html`, same tested
-  `features/experiments/<folder>/prototype/index.html`.
+- The actual HTML under features/main/ and its permanent snapshot at
+  features/experiments/<folder>/prototype/index.html. The experiment's
+  page-target.json binds the two; no implicit login page or temporary copy.
+  Select the work mode and branch under [publication policy](../../knowledge/publication.md); the validator is
+  the same for both.
 - `brief.md`, `reviews/reference-visual.md`,
   `reviews/reference-inventory.md`, `reviews/reference-integrated.md`,
   ordinary project reviews and `handoff.md`.
-- No result shown without the relevant `VALIDATE: OK`.
+- Do not claim validation passed without current evidence; see [check policy](../../knowledge/check-results.md).
 
 ### Examples
 - “Сверстай эту страницу по картинке” → visual phase first.

@@ -85,7 +85,7 @@ with the user's feedback.
 ### Outputs
 - Location: `features/experiments/<folder>/solutions.md`.
 - Trace entry.
-- Without `VALIDATE: OK` the result is not shown to the user.
+- Do not claim validation passed without current evidence; see [check policy](../../knowledge/check-results.md).
 
 ### Examples
 - Feature "share link" → Variant A: single primary button + toast;

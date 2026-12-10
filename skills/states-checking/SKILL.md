@@ -85,9 +85,9 @@ record each patch in the "Applied fixes" section with a short diff description.
 
 ### Outputs
 - Location: `features/experiments/<folder>/reviews/03_states.md` plus possible edits
-  to both matching HTML files on the feature branch.
+  to the actual product HTML and its matching dated snapshot.
 - Trace entry.
-- Without `VALIDATE: OK` the result is not shown to the user.
+- Do not claim validation passed without current evidence; see [check policy](../../knowledge/check-results.md).
 
 ### Examples
 - Empty state missing → propose "Add a friendly empty-state block when

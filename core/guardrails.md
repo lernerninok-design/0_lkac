@@ -11,7 +11,7 @@
 - Do not improvise instead of calling a script.
 - Do not read a file of ≥ 50 non-empty lines in bulk — this is an error, see
   `core/rules.md`.
-- Do not show the result to the user without `VALIDATE: OK`.
+- Do not present an unverified result as accepted. Report a blocker or show a clearly labelled preview when allowed by the [check policy](../knowledge/check-results.md).
 
 ## Soft prohibitions (require human confirmation)
 - Do not write to `memory/` without a properly formed incident record.

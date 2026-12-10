@@ -68,7 +68,7 @@ proceed on ambiguous replies.
 ### Outputs
 - Location: `features/experiments/<folder>/brief.md` (edited in place).
 - Trace entry noting stage 2 completion.
-- Without `VALIDATE: OK` the result is not shown to the user.
+- Do not claim validation passed without current evidence; see [check policy](../../knowledge/check-results.md).
 
 ### Examples
 - `Success criteria: TODO` → "How will we know this feature works? Pick

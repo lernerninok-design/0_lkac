@@ -38,7 +38,7 @@ flow when this branch changes an accepted prototype.
 
 **Step 3.** Walk the story. At each step:
   - screenshot (`computer` action `screenshot`)
-  - note what is on screen and whether it matches expectation
+  - record factual behavior observations; for visual matching use only the user's screenshot per [browser and font rules](../../knowledge/browser-typography.md#browser-preview-and-typography)
 
 **Step 4.** Additionally poke:
   - a couple of `MISSING` states from `03_states.md` if visible
@@ -60,12 +60,10 @@ Date: YYYY-MM-DD
 2. ...
 
 ## Issues found
-- <severity: high/medium/low> — <what> — <where> — <screenshot ref>
-
-## Overall
-- Visual pass: yes / no
+- <observed issue> — <where> — <screenshot ref>
 ```
 
+Keep this evidence internal for existing checks; present the final browser HTML without a visual status.
 Save screenshots in the same folder as the review, named
 `NN_<short-name>.png`.
 
@@ -83,7 +81,7 @@ Save screenshots in the same folder as the review, named
 - Location: `features/experiments/<folder>/reviews/04_visual-test.md` plus
   screenshots in the same folder.
 - Trace entry.
-- Without `VALIDATE: OK` the result is not shown to the user.
+- Do not claim validation passed without current evidence; see [check policy](../../knowledge/check-results.md).
 
 ### Examples
 - "Step 2 — clicked Submit — expected toast — got nothing. Screenshot

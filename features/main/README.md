@@ -1,8 +1,6 @@
 # Main prototype
 
-`index.html` here is the integrated product. On `main` it represents only
-approved work. On a feature branch it is a proposed update to that product.
-
-There is no `index.html` yet: the first approved feature will create it.
-Find prior accepted states in Git history and hypothesis snapshots under
-`features/experiments/` on their respective branches.
+The HTML files here are the integrated product. Validate and publish the
+actual page being edited. Prior snapshots are in the dated task folders
+under features/experiments/. See [publication policy](../../knowledge/publication.md) for branch and publication
+rules.

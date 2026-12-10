@@ -1,5 +1,8 @@
 # Knowledge Base — project level
 
+[Оглавление действующих правил](knowledge_base.md).
+Не дублируй проектные правила в скиллах; детали одного навыка остаются на его уровне.
+
 Accumulated rules, patterns, canonical wordings and positive examples that
 the agent must respect on every run.
 

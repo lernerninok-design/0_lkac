@@ -10,6 +10,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import subprocess
 import sys
 from pathlib import Path
 
@@ -41,9 +42,15 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--feature", default=None,
                         help="Feature folder produced by this skill.")
-    _ = parser.parse_args()
+    args = parser.parse_args()
 
     failures = check_self()
+    if args.feature and not failures:
+        checker = REPO_ROOT / "design-system/scripts/check_cache.py"
+        if not checker.is_file():
+            failures.append("design-system cache checker is missing")
+        elif subprocess.run([sys.executable, str(checker)], check=False).returncode:
+            failures.append("design-system cache differs; see DS-CACHE output")
     if failures:
         print("VALIDATE: FAIL", file=sys.stderr)
         for f in failures:
