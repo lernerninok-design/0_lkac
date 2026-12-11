@@ -24,7 +24,8 @@ Communication style:
 ## 2. Product model
 
 - **One product, many features.** `features/main/` holds the integrated
-  prototype; `features/experiments/` holds dated hypothesis folders.
+  prototype; `features/experiments/` holds dated task records, including
+  explicitly requested hypotheses.
 - **One design system, product-wide.** Figma is the design source of truth.
   `design-system/` is the local code cache: `components.json` indexes states
   and Figma nodes; copy markup/CSS from `components/` and `tokens.css`.
@@ -36,10 +37,11 @@ Communication style:
 - **Task history:** each page task or explicit hypothesis has one dated
   folder under features/experiments/ for its brief, reviews and snapshot.
   A dated folder is a record, not a reason to create a Git branch.
-- **One page task, one branch and folder.** Visual corrections, component
-  replacements and state changes for that page update the same files; they
-  never start a new task or branch. Patch affected regions rather than
-  rebuilding an approved page.
+- **One page task, one folder.** Work on product pages in the local `main`
+  branch and publish them to the repository's `main`. Create a separate branch
+  only when the user explicitly calls the work a new hypothesis. Visual
+  corrections, component replacements and state changes update the same files
+  and task folder. Patch affected regions rather than rebuilding an approved page.
 
 ## 3. Feature anatomy
 
@@ -114,6 +116,9 @@ Keep one folder per task, and edit the actual HTML under features/main/.
 Follow §10 for the publication target. Do not use output/.
 
 ## 10. Version control and publication
+The local checkout and publication target for all ordinary product pages are
+`main` in `lernerninok-design/0_lkac`. A dated folder does not create a branch.
+Only an explicit user request for a new hypothesis starts a separate branch.
 Follow the project [publication policy](knowledge/publication.md).
 Do not infer publication approval from review or local edits.
 

@@ -1,8 +1,8 @@
 # WORKFLOW.md
 
 The pipeline that turns a raw feature brief into a working single-file HTML
-prototype saved in the local project folder, with publication through the
-GitHub plugin after approval. Each stage is delegated to a matching skill
+prototype saved in the local project folder, with publication to GitHub
+after approval. Each stage is delegated to a matching skill
 in `skills/`. Do not skip stages. Do not merge stages.
 
 ## Step 0. Initialization (once per session)
@@ -20,6 +20,8 @@ in `skills/`. Do not skip stages. Do not merge stages.
 ## Step 1. Feature start
 - User sends a raw brief into the chat.
 - Identify the accepted product page and keep unrelated local edits out.
+  Ordinary page work starts in the local `main` checkout and targets remote
+  `main`. Create a separate branch only for a user-declared new hypothesis.
   Record the target from the [publication policy](../knowledge/publication.md).
 - Create the local feature folder: `features/experiments/YYYY-MM-DD_<slug>/`.
   - `<slug>` = short kebab-case name derived from the brief; confirm with
@@ -124,8 +126,9 @@ under the [review policy](../knowledge/frontend-review.md).
   the [publication policy](../knowledge/publication.md). Show the exact repository,
   branch and selected diff against the intended base, limited to this task's
   candidate, dated folder and approved associated changes.
-- After explicit approval use the GitHub plugin as directed by the selected
-  mode. Publication is separate from local editing and validation.
+- After explicit approval publish by the method in the
+  [publication policy](../knowledge/publication.md), then synchronize local
+  `main` when safe. Publication is separate from local editing and validation.
 - Output before approval: saved local files and a diff summary. After
   publication: verified GitHub branch and commit link, plus a PR URL if
   the user approved opening a PR.
